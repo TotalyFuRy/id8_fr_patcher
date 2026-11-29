@@ -179,15 +179,16 @@ def main():
         sys.exit(f'« {a.jeu} » ne semble pas être le dossier du jeu (pas de sous-dossier data/).')
     z = zipfile.ZipFile(a.patch)
     man = json.loads(z.read('manifest.json'))
-    n_ok = n_deja = n_ko = 0
+    n_ok = n_deja = n_ko = exe_vus = 0
     for f in man['fichiers']:
         rel = f['chemin']
         if f['exe']:
+            # plusieurs dumps de l'exécutable existent (_redumped_, _dumped_) : chacun présent
+            # dans le dossier est traduit ; une variante absente n'est pas une erreur
             nom = trouver_exe(a.jeu, f)
             if not nom:
-                print(f'  ? exécutable du jeu (version SBZZ attendue) introuvable : non traduit')
-                n_ko += 1
                 continue
+            exe_vus += 1
             rel = nom
         p = os.path.join(a.jeu, *rel.split('/'))
         e = etat(p, f)
@@ -211,6 +212,9 @@ def main():
         else:
             n_ko += 1
             print(f'  ? {rel} : version inconnue, laissé tel quel')
+    if not exe_vus:
+        print('  ? exécutable du jeu (version SBZZ attendue) introuvable : les messages système, '
+              'titres et répliques resteront en japonais')
     if not (a.verifier or a.restaurer):
         print(f'\n{n_ok} fichiers traduits, {n_deja} déjà à jour, {n_ko} ignorés.')
         if n_ko:

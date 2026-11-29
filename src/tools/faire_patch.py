@@ -108,6 +108,33 @@ def cibles(build, exe='InitialD8_GLW_RE_SBZZ_redumped_.exe'):
     return t
 
 
+# Autre dump de l'exécutable, lancé par certaines versions de TeknoParrot (Windows) :
+# InitialD8_GLW_RE_SBZZ_dumped_.exe, 4 Ko de moins (pas de section .rsrc), mêmes octets aux
+# endroits traduits. Sa version traduite = mêmes modifications que l'exe de référence.
+VARIANTES_EXE = {25673728: 'InitialD8_GLW_RE_SBZZ_dumped_.exe'}
+
+
+def variante_exe(jeu, a, f):
+    """(nom, original, traduit) de la variante présente dans le dossier du jeu, ou None."""
+    for nom in sorted(os.listdir(jeu)):
+        p = os.path.join(jeu, nom)
+        if not nom.lower().endswith('.exe') or os.path.getsize(p) not in VARIANTES_EXE:
+            continue
+        src = p + '.orig' if os.path.exists(p + '.orig') else p
+        d = open(src, 'rb').read()
+        n = min(len(a), len(d))
+        out = bytearray(d)
+        for i in range(0, n, 4096):
+            if a[i:i + 4096] != f[i:i + 4096]:
+                for j in range(i, min(i + 4096, n)):
+                    if a[j] != f[j]:
+                        assert d[j] == a[j], f'{nom} : octet {hex(j)} différent, variante incompatible'
+                        out[j] = f[j]
+        assert a[n:] == f[n:] or len(a) <= len(d), 'modifications hors de la variante'
+        return nom, d, bytes(out)
+    return None
+
+
 def main(jeu, build, sortie, exe='InitialD8_GLW_RE_SBZZ_redumped_.exe'):
     man = {'version': 2, 'fichiers': []}
     tot_lit = tot_cop = 0
@@ -135,6 +162,22 @@ def main(jeu, build, sortie, exe='InitialD8_GLW_RE_SBZZ_redumped_.exe'):
             tot_lit += fx.n_lit; tot_cop += fx.n_copie
             if not rel.endswith(('.bln', '.txt')):
                 print(f'{rel} : {fx.n_copie // 1024} Ko copiés de l\'original, {fx.n_lit // 1024} Ko nouveaux', flush=True)
+        # variante de l'exécutable (autre dump) si elle est dans le dossier du jeu
+        src_exe = os.path.join(jeu, exe + '.orig') if os.path.exists(os.path.join(jeu, exe + '.orig')) else os.path.join(jeu, exe)
+        v = variante_exe(jeu, open(src_exe, 'rb').read(), open(os.path.join(build, exe), 'rb').read())
+        if v:
+            nom, d, d2 = v
+            fx = Flux()
+            delta(d, d2, 0, fx)
+            z.writestr('o_var.xz', lzma.compress(bytes(fx.ops)))
+            z.writestr('d_var.xz', lzma.compress(bytes(fx.lit), preset=6))
+            man['fichiers'].append({
+                'chemin': nom, 'exe': True, 'archive': False, 'ops': 'o_var.xz', 'donnees': 'd_var.xz',
+                'sha_orig': hashlib.sha256(d).hexdigest(), 'taille_orig': len(d),
+                'sha_fr': hashlib.sha256(d2).hexdigest(), 'taille_fr': len(d2)})
+            print(f'variante {nom} : {fx.n_lit // 1024} Ko nouveaux')
+        else:
+            print('  (variante _dumped_ de l\'exécutable absente du dossier du jeu : non incluse)')
         z.writestr('manifest.json', json.dumps(man, ensure_ascii=False, indent=0))
     print(f'{len(man["fichiers"])} fichiers ; {tot_cop // 2**20} Mo repris chez le joueur, '
           f'{tot_lit // 2**20} Mo nouveaux -> {sortie} ({os.path.getsize(sortie) // 2**20} Mo)')
