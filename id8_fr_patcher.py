@@ -26,21 +26,23 @@ def sha(chemin):
     return h.hexdigest()
 
 
-def trouver_exe(jeu, f):
-    """L'exécutable change de nom selon les dumps (_redumped_, _dumped_) : on le cherche par
-    son empreinte (ou celle de sa sauvegarde .orig, ou celle du résultat traduit)."""
+def trouver_exes(jeu, f):
+    """Tous les exécutables du jeu (InitialD8_GLW_RE_SBZZ*.exe, quel que soit le suffixe :
+    _redumped_, _dumped_, aucun…) dont l'empreinte correspond à cette version : celle du
+    fichier, de sa sauvegarde .orig, ou du résultat traduit."""
+    noms = []
     for nom in sorted(os.listdir(jeu)):
-        if not nom.lower().endswith('.exe'):
+        if not (nom.lower().startswith('initiald8_glw_re_sbzz') and nom.lower().endswith('.exe')):
             continue
         p = os.path.join(jeu, nom)
         if os.path.getsize(p) not in (f['taille_orig'], f['taille_fr']):
             continue
         if os.path.exists(p + '.orig') and os.path.getsize(p + '.orig') == f['taille_orig'] \
                 and sha(p + '.orig') == f['sha_orig']:
-            return nom
-        if sha(p) in (f['sha_orig'], f['sha_fr']):
-            return nom
-    return None
+            noms.append(nom)
+        elif sha(p) in (f['sha_orig'], f['sha_fr']):
+            noms.append(nom)
+    return noms
 
 
 def etat(p, f):
@@ -180,16 +182,16 @@ def main():
     z = zipfile.ZipFile(a.patch)
     man = json.loads(z.read('manifest.json'))
     n_ok = n_deja = n_ko = exe_vus = 0
+    taches = []
     for f in man['fichiers']:
-        rel = f['chemin']
         if f['exe']:
-            # plusieurs dumps de l'exécutable existent (_redumped_, _dumped_) : chacun présent
-            # dans le dossier est traduit ; une variante absente n'est pas une erreur
-            nom = trouver_exe(a.jeu, f)
-            if not nom:
-                continue
-            exe_vus += 1
-            rel = nom
+            # l'exécutable existe sous plusieurs noms et en deux dumps : chaque
+            # InitialD8_GLW_RE_SBZZ*.exe reconnu est traduit ; une variante absente n'est pas une erreur
+            for nom in trouver_exes(a.jeu, f):
+                taches.append((nom, f)); exe_vus += 1
+        else:
+            taches.append((f['chemin'], f))
+    for rel, f in taches:
         p = os.path.join(a.jeu, *rel.split('/'))
         e = etat(p, f)
         if a.verifier:

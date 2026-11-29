@@ -64,10 +64,10 @@ Elles marchent aussi avec l'exécutable :
 **Sécurité :**
 - Chaque fichier modifié est d'abord sauvegardé en `<fichier>.orig`, et cette sauvegarde n'est jamais écrasée.
 - Le patch ne s'applique qu'aux fichiers d'origine reconnus (empreinte SHA-256). Un fichier d'une autre version est laissé tel quel et signalé.
-- L'exécutable est reconnu par son contenu, quel que soit son nom (`InitialD8_GLW_RE_SBZZ_redumped_.exe`, `…_dumped_.exe`).
+- L'exécutable est reconnu par son contenu, quel que soit son nom. Tous les `InitialD8_GLW_RE_SBZZ*.exe` du dossier (`InitialD8_GLW_RE_SBZZ.exe`, `…_dumped_.exe`, `…_redumped_.exe`) qui correspondent à l'une des deux versions connues sont traduits.
 
 **Fichiers modifiés :**
-- l'exécutable ;
+- l'exécutable (ou les exécutables) ;
 - `data/ACROBATA.xaf`, `data/ACROBATA_PATCH.xaf` ;
 - `data/DEMO/balloon.efo` et les bulles `data/DEMO/*/SCENE_*.bln` ;
 - `data/CAR/info_csv/utf8_jp_*_car_tuning_info.txt` ;
