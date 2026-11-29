@@ -132,6 +132,17 @@ Avec la version Python, ou l'exécutable Linux :
 - **La démo d'attraction** (attract mode) est volontairement laissée en japonais.
 - Sur PC, le jeu cale sa vitesse sur la fréquence de l'écran : jouez en **60 Hz**, sinon tout va trop vite.
 
+## Dépannage
+
+**Les menus sont en français, mais les messages système, les titres ou les répliques restent en japonais.**
+C'est l'exécutable du jeu qui n'est pas traduit, en général parce que TeknoParrot lance la **sauvegarde** `….exe.orig`, qui est l'exécutable japonais d'origine. Dans TeknoParrot, vérifiez le chemin du jeu (*Game Settings* → *Game Executable*) : il doit pointer vers `InitialD8_GLW_RE_SBZZ…exe`, sans `.orig` à la fin. Lancez ensuite **Vérifier** dans le patcher : l'exécutable doit apparaître comme « traduit ».
+
+**Un fichier est signalé « version inconnue ».**
+Il ne correspond pas à la version japonaise SBZZ attendue : autre version du jeu, ou fichier déjà modifié par un autre patch. Il est laissé tel quel.
+
+**Le jeu va beaucoup trop vite.**
+Le jeu cale sa vitesse sur la fréquence de l'écran : passez l'écran en 60 Hz.
+
 ## Signaler un problème
 
 Ouvrez une [*issue*](https://github.com/TotalyFuRy/id8_fr_patcher/issues) avec une capture d'écran du texte non traduit ou mal placé.
