@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Patch de traduction française d'Initial D Arcade Stage 8 Infinity (version japonaise SBZZ).
 
-Exécutable Windows / Linux (patch intégré) : placez-le dans le dossier du jeu et lancez-le
-(double-clic sous Windows), ou indiquez le dossier du jeu en argument.
+Exécutable Windows / Linux (patch intégré) : lancé sans argument (double-clic), il ouvre une
+fenêtre (choix du dossier, Installer / Vérifier / Restaurer). Avec des arguments, il fonctionne
+en ligne de commande comme le script.
 
 Utilisation en script (Python 3.8 ou plus récent, aucune dépendance) :
 
@@ -158,12 +159,73 @@ def patch_par_defaut():
     return 'id8_fr.id8patch'
 
 
-def dossier_par_defaut():
-    """Sans argument : le dossier de l'exécutable s'il contient le jeu, sinon on le demande."""
+def dossier_par_defaut(demander=True):
+    """Le dossier de l'exécutable (ou le dossier courant) s'il contient le jeu, sinon on le demande."""
     for d in (os.path.dirname(os.path.abspath(sys.argv[0])), os.getcwd()):
         if os.path.isdir(os.path.join(d, 'data')):
             return d
+    if not demander:
+        return ''
     return input('Dossier du jeu (celui qui contient data\\ et l\'exécutable) : ').strip().strip('"')
+
+
+def executer(jeu, patch, mode='installer', log=print, progres=None):
+    """mode : 'installer', 'verifier' ou 'restaurer'. log(texte) ; progres(fait, total).
+    Renvoie (traduits, déjà à jour, ignorés, exécutables trouvés)."""
+    if not os.path.isdir(os.path.join(jeu, 'data')):
+        raise ValueError(f'« {jeu} » ne semble pas être le dossier du jeu (pas de sous-dossier data).')
+    z = zipfile.ZipFile(patch)
+    man = json.loads(z.read('manifest.json'))
+    n_ok = n_deja = n_ko = exe_vus = 0
+    taches = []
+    for f in man['fichiers']:
+        if f['exe']:
+            # l'exécutable existe sous plusieurs noms et en deux dumps : chaque
+            # InitialD8_GLW_RE_SBZZ*.exe reconnu est traduit ; une variante absente n'est pas une erreur
+            for nom in trouver_exes(jeu, f):
+                taches.append((nom, f)); exe_vus += 1
+        else:
+            taches.append((f['chemin'], f))
+    for k, (rel, f) in enumerate(taches):
+        if progres:
+            progres(k, len(taches))
+        p = os.path.join(jeu, *rel.split('/'))
+        if mode == 'restaurer':
+            if os.path.exists(p + '.orig'):
+                shutil.copy2(p + '.orig', p)
+                log(f'Restauré : {rel}')
+            continue
+        e = etat(p, f)
+        if mode == 'verifier':
+            log(f'{rel} : {e}')
+            n_deja += e == 'traduit'
+            continue
+        if e == 'traduit':
+            n_deja += 1
+            continue
+        if e == 'absent':
+            log(f'  ? {rel} : absent'); n_ko += 1
+            continue
+        if appliquer(z, p, f):
+            n_ok += 1
+            log(f'Traduit : {rel}')
+        else:
+            n_ko += 1
+            log(f'  ? {rel} : version inconnue, laissé tel quel')
+    if progres:
+        progres(len(taches), len(taches))
+    if not exe_vus:
+        log('  ? exécutable du jeu (version SBZZ attendue) introuvable : les messages système, '
+            'titres et répliques resteront en japonais')
+    if mode == 'installer':
+        log(f'\n{n_ok} fichiers traduits, {n_deja} déjà à jour, {n_ko} ignorés.')
+        if n_ko:
+            log('Les fichiers ignorés ne correspondent pas à la version japonaise SBZZ attendue.')
+    elif mode == 'verifier':
+        log(f'\n{n_deja} / {len(taches)} fichiers traduits.')
+    else:
+        log('\nFichiers japonais d\'origine remis en place.')
+    return n_ok, n_deja, n_ko, exe_vus
 
 
 def main():
@@ -176,62 +238,116 @@ def main():
     a = ap.parse_args()
     a.jeu = a.jeu or dossier_par_defaut()
     print(f'Dossier du jeu : {a.jeu}')
+    try:
+        executer(a.jeu, a.patch, 'restaurer' if a.restaurer else 'verifier' if a.verifier else 'installer')
+    except ValueError as e:
+        sys.exit(str(e))
 
-    if not os.path.isdir(os.path.join(a.jeu, 'data')):
-        sys.exit(f'« {a.jeu} » ne semble pas être le dossier du jeu (pas de sous-dossier data/).')
-    z = zipfile.ZipFile(a.patch)
-    man = json.loads(z.read('manifest.json'))
-    n_ok = n_deja = n_ko = exe_vus = 0
-    taches = []
-    for f in man['fichiers']:
-        if f['exe']:
-            # l'exécutable existe sous plusieurs noms et en deux dumps : chaque
-            # InitialD8_GLW_RE_SBZZ*.exe reconnu est traduit ; une variante absente n'est pas une erreur
-            for nom in trouver_exes(a.jeu, f):
-                taches.append((nom, f)); exe_vus += 1
-        else:
-            taches.append((f['chemin'], f))
-    for rel, f in taches:
-        p = os.path.join(a.jeu, *rel.split('/'))
-        e = etat(p, f)
-        if a.verifier:
-            print(f'{rel} : {e}')
-            continue
-        if a.restaurer:
-            if os.path.exists(p + '.orig'):
-                shutil.copy2(p + '.orig', p)
-                print(f'Restauré : {rel}')
-            continue
-        if e == 'traduit':
-            n_deja += 1
-            continue
-        if e == 'absent':
-            print(f'  ? {rel} : absent'); n_ko += 1
-            continue
-        if appliquer(z, p, f):
-            n_ok += 1
-            print(f'Traduit : {rel}')
-        else:
-            n_ko += 1
-            print(f'  ? {rel} : version inconnue, laissé tel quel')
-    if not exe_vus:
-        print('  ? exécutable du jeu (version SBZZ attendue) introuvable : les messages système, '
-              'titres et répliques resteront en japonais')
-    if not (a.verifier or a.restaurer):
-        print(f'\n{n_ok} fichiers traduits, {n_deja} déjà à jour, {n_ko} ignorés.')
-        if n_ko:
-            print('Les fichiers ignorés ne correspondent pas à la version japonaise SBZZ attendue.')
+
+# --- interface graphique (double-clic, sans argument) ---------------------------------------
+
+def interface():
+    import queue, threading, tkinter as tk
+    from tkinter import ttk, filedialog, scrolledtext
+
+    fen = tk.Tk()
+    fen.title("Initial D 8 Infinity — traduction française")
+    fen.geometry('720x520')
+    fen.minsize(560, 400)
+    q = queue.Queue()
+
+    cadre = ttk.Frame(fen, padding=12)
+    cadre.pack(fill='both', expand=True)
+    ttk.Label(cadre, text="Traduction française d'Initial D Arcade Stage 8 Infinity",
+              font=('TkDefaultFont', 13, 'bold')).pack(anchor='w')
+    ttk.Label(cadre, text="Version japonaise SBZZ. Les fichiers d'origine sont sauvegardés en .orig "
+                          "et peuvent être remis à tout moment.", wraplength=680).pack(anchor='w', pady=(2, 10))
+
+    ligne = ttk.Frame(cadre); ligne.pack(fill='x')
+    ttk.Label(ligne, text='Dossier du jeu :').pack(side='left')
+    dossier = tk.StringVar(value=dossier_par_defaut(demander=False))
+    ttk.Entry(ligne, textvariable=dossier).pack(side='left', fill='x', expand=True, padx=6)
+
+    def parcourir():
+        d = filedialog.askdirectory(title='Dossier du jeu (celui qui contient data)', initialdir=dossier.get() or None)
+        if d:
+            dossier.set(d)
+    ttk.Button(ligne, text='Parcourir…', command=parcourir).pack(side='left')
+
+    boutons = ttk.Frame(cadre); boutons.pack(fill='x', pady=10)
+    barre = ttk.Progressbar(cadre, mode='determinate'); barre.pack(fill='x')
+    journal = scrolledtext.ScrolledText(cadre, height=16, state='disabled', wrap='word')
+    journal.pack(fill='both', expand=True, pady=(8, 0))
+
+    def ecrire(texte):
+        journal.configure(state='normal'); journal.insert('end', texte + '\n'); journal.see('end')
+        journal.configure(state='disabled')
+
+    actions = []
+
+    def lancer(mode):
+        jeu = dossier.get().strip().strip('"')
+        journal.configure(state='normal'); journal.delete('1.0', 'end'); journal.configure(state='disabled')
+        for b in actions:
+            b.configure(state='disabled')
+        barre['value'] = 0
+
+        def travail():
+            try:
+                executer(jeu, patch_par_defaut(), mode, log=lambda t: q.put(('log', t)),
+                         progres=lambda a, b: q.put(('prog', (a, b))))
+            except Exception as e:                       # message clair plutôt qu'une trace
+                q.put(('log', f'Erreur : {e}'))
+            q.put(('fin', None))
+        threading.Thread(target=travail, daemon=True).start()
+
+    for texte, mode in (('Installer la traduction', 'installer'), ('Vérifier', 'verifier'),
+                        ('Restaurer le japonais', 'restaurer')):
+        b = ttk.Button(boutons, text=texte, command=lambda m=mode: lancer(m))
+        b.pack(side='left', padx=(0, 8))
+        actions.append(b)
+
+    def relever():
+        try:
+            while True:
+                genre, val = q.get_nowait()
+                if genre == 'log':
+                    ecrire(val)
+                elif genre == 'prog':
+                    barre['maximum'] = max(1, val[1]); barre['value'] = val[0]
+                else:
+                    for b in actions:
+                        b.configure(state='normal')
+        except queue.Empty:
+            pass
+        fen.after(100, relever)
+    relever()
+    if not dossier.get():
+        ecrire('Choisissez le dossier du jeu (celui qui contient data et InitialD8_GLW_RE_SBZZ…exe).')
+    fen.mainloop()
+
+
+def interface_possible():
+    if os.name != 'nt' and not (os.environ.get('DISPLAY') or os.environ.get('WAYLAND_DISPLAY')):
+        return False
+    try:
+        import tkinter  # noqa: F401
+        return True
+    except ImportError:
+        return False
 
 
 if __name__ == '__main__':
-    try:
-        main()
-    finally:
-        # double-clic sous Windows (exécutable, sans argument, console interactive) :
-        # garder la fenêtre ouverte pour lire le résultat
-        if getattr(sys, 'frozen', False) and os.name == 'nt' and len(sys.argv) == 1 \
-                and sys.stdin and sys.stdin.isatty():
-            try:
-                input('\nAppuyez sur Entrée pour fermer.')
-            except EOFError:
-                pass
+    if len(sys.argv) == 1 and interface_possible():
+        interface()
+    else:
+        try:
+            main()
+        finally:
+            # exécutable console lancé par double-clic sous Windows : garder la fenêtre ouverte
+            if getattr(sys, 'frozen', False) and os.name == 'nt' and len(sys.argv) == 1 \
+                    and sys.stdin and sys.stdin.isatty():
+                try:
+                    input('\nAppuyez sur Entrée pour fermer.')
+                except EOFError:
+                    pass

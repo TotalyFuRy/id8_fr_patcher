@@ -22,8 +22,10 @@ jobs:
         include:
           - os: windows-latest
             nom: id8_fr_patcher.exe
+            mode: --windowed          # fenêtre graphique, sans console noire au double-clic
           - os: ubuntu-22.04          # glibc ancienne = compatible avec plus de distributions
             nom: id8_fr_patcher-linux
+            mode: --console
     runs-on: ${{ matrix.os }}
     defaults:
       run:
@@ -48,7 +50,7 @@ jobs:
         run: |
           pip install pyinstaller
           SEP=$([ "$RUNNER_OS" = Windows ] && echo ";" || echo ":")
-          pyinstaller --onefile --console --name "${{ matrix.nom }}" \
+          pyinstaller --onefile ${{ matrix.mode }} --name "${{ matrix.nom }}" \
             --add-data "id8_fr.id8patch${SEP}." id8_fr_patcher.py
           ls -la dist/
 

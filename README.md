@@ -31,8 +31,13 @@ Ces liens pointent toujours vers la dernière version. Version actuelle : **v0.9
 3. Lancez-le :
    - sous Windows, double-clic ;
    - sous Linux, `chmod +x id8_fr_patcher-linux && ./id8_fr_patcher-linux`.
+4. Une fenêtre s'ouvre :
+   - le dossier du jeu est pré-rempli si le patcher est posé dedans, sinon choisissez-le avec **Parcourir…** ;
+   - cliquez sur **Installer la traduction** ; la barre de progression et le journal indiquent chaque fichier traduit ;
+   - **Vérifier** affiche l'état de chaque fichier, sans rien modifier ;
+   - **Restaurer le japonais** remet les fichiers d'origine.
 
-Le patcher indique chaque fichier traduit. Sous Windows, il attend un appui sur Entrée avant de fermer la fenêtre.
+Sous Linux sans affichage graphique, ou avec des arguments, le patcher fonctionne en ligne de commande.
 
 Windows peut afficher un avertissement SmartScreen (« Windows a protégé votre ordinateur »), car l'exécutable n'est pas signé. Cliquez sur *Informations complémentaires* puis *Exécuter quand même*. Si vous préférez, utilisez la version Python ci-dessous : son code est lisible.
 
@@ -52,9 +57,9 @@ id8_fr_patcher.exe "C:\chemin\vers\Initial D 8"
    python id8_fr_patcher.py "C:\chemin\vers\Initial D 8"
    ```
 
-### Autres commandes
+### En ligne de commande
 
-Elles marchent aussi avec l'exécutable :
+Avec la version Python, ou l'exécutable Linux :
 
 | Commande | Effet |
 |---|---|
