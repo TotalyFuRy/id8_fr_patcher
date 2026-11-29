@@ -8,13 +8,21 @@ Le patch **ne contient aucune donnée du jeu**. Il ne contient que :
 
 Il faut donc posséder le jeu.
 
-**Téléchargement : [page des Releases](https://github.com/TotalyFuRy/id8_fr_patcher/releases)**. Version actuelle : **v0.9** (version de test).
+## Téléchargement (dernière version)
+
+| Système | Lien direct |
+|---|---|
+| **Windows** | [id8_fr_patcher.exe](https://github.com/TotalyFuRy/id8_fr_patcher/releases/latest/download/id8_fr_patcher.exe) |
+| **Linux** | [id8_fr_patcher-linux](https://github.com/TotalyFuRy/id8_fr_patcher/releases/latest/download/id8_fr_patcher-linux) |
+| Python (tous systèmes) | [id8_fr_patcher.py](https://github.com/TotalyFuRy/id8_fr_patcher/releases/latest/download/id8_fr_patcher.py) + [id8_fr.id8patch](https://github.com/TotalyFuRy/id8_fr_patcher/releases/latest/download/id8_fr.id8patch) |
+
+Ces liens pointent toujours vers la dernière version. Version actuelle : **v0.9**. Les anciennes versions et les notes de version sont sur la [page des Releases](https://github.com/TotalyFuRy/id8_fr_patcher/releases).
 
 ## Installation
 
 ### Le plus simple : l'exécutable (Windows ou Linux)
 
-1. Dans les [Releases](https://github.com/TotalyFuRy/id8_fr_patcher/releases), téléchargez :
+1. Téléchargez (liens directs ci-dessus) :
    - `id8_fr_patcher.exe` (Windows), ou
    - `id8_fr_patcher-linux` (Linux).
 
@@ -37,7 +45,7 @@ id8_fr_patcher.exe "C:\chemin\vers\Initial D 8"
 ### Avec Python
 
 1. Installez [Python 3](https://www.python.org/downloads/) (3.8 ou plus récent). Aucune autre dépendance.
-2. Téléchargez `id8_fr_patcher.py` et `id8_fr.id8patch` (dans les *Releases*), et placez-les dans le même dossier.
+2. Téléchargez [id8_fr_patcher.py](https://github.com/TotalyFuRy/id8_fr_patcher/releases/latest/download/id8_fr_patcher.py) et [id8_fr.id8patch](https://github.com/TotalyFuRy/id8_fr_patcher/releases/latest/download/id8_fr.id8patch), et placez-les dans le même dossier.
 3. Lancez :
 
    ```
@@ -253,7 +261,7 @@ Polices utilisées pour les textures (non fournies) : Komika dans `src/fonts/`, 
 
 1. Régénérez le patch : `python src/generer.py "<dossier du jeu>"` (produit `src/id8_fr.id8patch`).
 2. Mettez à jour la liste « Ce qui est traduit » ci-dessus et la version en haut de ce fichier, puis poussez.
-3. Créez la Release **en y joignant `id8_fr.id8patch` avant de la publier**. Par exemple, avec `gh` :
+3. Créez la Release **en y joignant `id8_fr.id8patch` avant de la publier**. Ne la marquez pas comme pré-version : les liens « dernière version » du README ignorent les pré-versions. Par exemple, avec `gh` :
 
    ```
    gh release create v1.0 src/id8_fr.id8patch id8_fr_patcher.py --title "Traduction FR v1.0" --notes "…"
