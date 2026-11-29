@@ -123,6 +123,71 @@ Elles marchent aussi avec l'exécutable :
 
 Ouvrez une [*issue*](https://github.com/TotalyFuRy/id8_fr_patcher/issues) avec une capture d'écran du texte non traduit ou mal placé.
 
+## Proposer une correction de traduction
+
+Une faute, une tournure maladroite, un texte qui dépasse ? Vous pouvez proposer la correction directement, sans savoir programmer.
+
+### 1. Trouver le texte
+
+Toutes les traductions sont dans `src/`. Le plus simple est de chercher le texte français actuel, tel qu'il apparaît en jeu :
+- sur GitHub, avec la recherche du dépôt (touche `/` puis `repo:TotalyFuRy/id8_fr_patcher "texte"`) ;
+- ou en local : `git grep -n "Défi du Kanto"`.
+
+Les textes des fichiers de l'exécutable n'ont pas d'accents (voir les règles plus bas). Cherchez donc sans accents si besoin, par exemple « Defi du Kanto ».
+
+### 2. Modifier le bon fichier
+
+| Ce que vous voyez en jeu | Fichier | Format |
+|---|---|---|
+| Textes des menus et écrans | `src/ui_fr.json` | `"ja"` original, `"fr"` traduction (`""` = garder l'original) |
+| Messages et popups système | `src/exe_fr.json` | `"ja"` / `"fr"` |
+| Bulles du mode histoire | `src/bulles_fr.json` | `\|` = retour à la ligne ; garder les marques `{!}`, `{…}` |
+| Titres de pilote | `src/titres_fr.tsv` | `numéro<TAB>texte` (le japonais est dans `titres_sjis.json`) |
+| Répliques en duel | `src/appels_fr.tsv` | `id<TAB>ligne 1<TAB>ligne 2` |
+| Commentaires des rivaux après la course | `src/commentaires_fr.tsv` | `numéro<TAB>ligne 1<TAB>ligne 2…` |
+| Statut, défis, préfectures… | `src/tools/exe_sjis.py` (`TEXTES`, `PREFECTURES`) | `offset: ('japonais', 'français')` |
+| Préparations du garage | `src/csv_fr.json` | `"japonais": "français"` ; `$n` = retour à la ligne |
+| Missions | `src/ini_fr.json` | `textes` et `regles` |
+| Textes dessinés dans les images | `src/tools/tex_titres.py`, `src/tools/tex_etiquettes.py` | chaînes en clair dans le code (`TITRES`, `SURCOUCHES`, `EPISODES`, `HUD_MODES`…) |
+
+**Règles à respecter :**
+- **Place limitée.** Le texte doit tenir dans la place du japonais, surtout pour les fichiers de l'exécutable (titres, répliques, commentaires, `exe_sjis.py`). Un texte trop long n'est pas appliqué : le japonais reste. Le script de génération le signale.
+- **Pas d'accents dans les textes de l'exécutable.** Titres, répliques, commentaires et `exe_sjis.py` sont en Shift-JIS, qui n'a pas de lettres accentuées. Les accents y sont retirés automatiquement. Partout ailleurs, les accents s'affichent.
+- **Codes à conserver.** Gardez `%s`, `%d`, `$n` et `{…}` dans le même ordre.
+- **Même nombre de lignes.** Dans les `.tsv`, gardez le même nombre de lignes, séparées par des tabulations, que la version actuelle.
+- **Pas de virgule ni de point-virgule** dans `csv_fr.json` : ce sont des séparateurs pour le jeu.
+- **Glossaire.** Cols en romaji (Akina, Usui, Myogi, Lac Akina…). Noms de modes et de services gardés : Time Attack, Tag Battle, My Chara, D Coin, Initial D.NET… Le ton est arcade : vouvoiement pour les messages du système, tutoiement entre pilotes.
+
+### 3. Tester (facultatif, il faut le jeu)
+
+```
+python src/generer.py "<dossier du jeu>"
+python id8_fr_patcher.py "<copie du dossier du jeu>" --patch src/id8_fr.id8patch
+```
+
+Le premier script reconstruit le patch avec vos modifications. Le second l'applique ; préférez une copie du jeu. Pour les textes dessinés dans les images, il faut aussi les polices (voir « Sources et outils »).
+
+### 4. Proposer la modification (pull request)
+
+**Directement sur GitHub** (le plus simple, pour un ou deux textes) :
+1. Ouvrez le fichier sur GitHub, puis cliquez sur le crayon (*Edit this file*). GitHub crée automatiquement votre copie (*fork*).
+2. Faites la correction.
+3. Cliquez sur *Commit changes…*, puis *Propose changes*.
+4. Cliquez sur *Create pull request*.
+
+**En local :**
+```
+gh repo fork TotalyFuRy/id8_fr_patcher --clone
+cd id8_fr_patcher
+git switch -c correction-titres
+# … modifications …
+git commit -am "Titres : correction de « Defi du Kanto »"
+git push -u origin correction-titres
+gh pr create --fill
+```
+
+Dans la description de la pull request, indiquez l'écran concerné. Si possible, joignez une capture avant / après. Une modification par sujet facilite la relecture.
+
 ## Sources et outils
 
 Le dossier `src/` contient le code des outils de traduction : lecture et écriture des formats du jeu, textures, exécutable, bulles, fabrication du patch. Il ne contient aucune donnée du jeu.
