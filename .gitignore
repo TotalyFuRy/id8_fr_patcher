@@ -1,0 +1,12 @@
+id8_fr.id8patch
+*.orig
+build/
+dist/
+__pycache__/
+*.spec
+# extractions depuis le jeu : ne jamais versionner
+src/extracted/
+src/textures/
+src/tex_fr/
+src/build/
+src/fonts/

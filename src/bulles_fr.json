@@ -1,0 +1,3418 @@
+[
+ {
+  "id": "AKG01/AKG01_1B_001_001.bln#0",
+  "modele": "N3x10.DDS",
+  "voix": "AKG01_1B0010",
+  "ja": "いよいよ始まるのか{…}|たのむから無事に|麓までおりてくれよ|",
+  "fr": "C'est parti…|Pourvu qu'il|arrive entier"
+ },
+ {
+  "id": "AKG01/AKG01_1B_001_001.bln#1",
+  "modele": "X1x8.DDS",
+  "voix": "NOVOICE",
+  "ja": "無茶はするな{!}",
+  "fr": "Pas de folie{!}"
+ },
+ {
+  "id": "AKG01/AKG01_1B_001_001.bln#2",
+  "modele": "N2x10.DDS",
+  "voix": "AKG01_1B0020",
+  "ja": "まってたぜ|必ず来てくれるとは|思ってたけどな|",
+  "fr": "Te voilà.|Je savais que|tu viendrais"
+ },
+ {
+  "id": "AKG01/AKG01_1B_001_001.bln#3",
+  "modele": "N2x10.DDS",
+  "voix": "AKG01_1B0030",
+  "ja": "久しぶりに走り屋としての|血がさわぐ{…}|",
+  "fr": "Mon sang de|pilote bout,|comme avant…"
+ },
+ {
+  "id": "AKG01/AKG01_1B_001_001.bln#4",
+  "modele": "X2x7.DDS",
+  "voix": "NOVOICE",
+  "ja": "この勝負{…}絶対に勝つ{!}",
+  "fr": "Ce duel…|je le gagne{!}"
+ },
+ {
+  "id": "AKG02/AKG02_1B_001_001.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "AKG02_1B0010",
+  "ja": "速いクルマが一台追ってくる{…}|少し待ってみるか|",
+  "fr": "Une voiture|rapide me suit|Attendons-la"
+ },
+ {
+  "id": "AKG02/AKG02_1B_001_001.bln#1",
+  "modele": "K2x13.DDS",
+  "voix": "AKG02_1B0020",
+  "ja": "フッ{…}|あれからどれほど変わったか|試してみるか|",
+  "fr": "Heh…|Voyons combien|il a progressé"
+ },
+ {
+  "id": "AKG02/AKG02_1B_001_001.bln#2",
+  "modele": "X1x11.DDS",
+  "voix": "AKG02_1B0030",
+  "ja": "ついて来れるもんなら|ついて来てみな{!}|",
+  "fr": "Suis-moi|si tu peux{!}"
+ },
+ {
+  "id": "AKG03/AKG03_1B_001_001.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "AKG03_1B0010",
+  "ja": "こいつの１軍昇格テスト{…}|啓介さん達がやらないなら|オレにやらせてくださいよ|",
+  "fr": "Son test pour|l'équipe A ?|Laissez-le-moi"
+ },
+ {
+  "id": "AKG03/AKG03_1B_001_001.bln#1",
+  "modele": "N3x10.DDS",
+  "voix": "AKG03_1B0020",
+  "ja": "雨の下りとなりゃ|純粋に技術と技術の|バトルができるぜ{…}|",
+  "fr": "Descente sous|la pluie : du|pur pilotage…"
+ },
+ {
+  "id": "AKG03/AKG03_1B_001_001.bln#2",
+  "modele": "X2x7.DDS",
+  "voix": "AKG03_1B0030",
+  "ja": "もって来て並べろよ|おまえのクルマをよォ{!}|",
+  "fr": "Amène ta|caisse, qu'on|se compare{!}"
+ },
+ {
+  "id": "AKG04/AKG04_1B_001_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "AKG04_1B0010",
+  "ja": "知ってると思うけど|例のランエボのチームが|来週来るらしいぜ{…}|",
+  "fr": "Tu le sais :|l'équipe Evo|arrive bientôt"
+ },
+ {
+  "id": "AKG04/AKG04_1B_001_001.bln#1",
+  "modele": "N2x13.DDS",
+  "voix": "AKG04_1B0020",
+  "ja": "群馬エリアを|総ナメにするとか|ふざけたことぬかしてた|らしいけどな{…}|",
+  "fr": "Ils disent|vouloir rafler|tout Gunma…"
+ },
+ {
+  "id": "AKG04/AKG04_1B_001_001.bln#2",
+  "modele": "N2x13.DDS",
+  "voix": "AKG04_1B0030",
+  "ja": "クソなまいきな|エンペラーのハナっぱしらは|オレがへしおってやる{…}|",
+  "fr": "Ces Emperor|arrogants… Je|vais les mater"
+ },
+ {
+  "id": "AKG04/AKG04_1B_001_001.bln#3",
+  "modele": "N2x13.DDS",
+  "voix": "AKG04_1B0040",
+  "ja": "おまえならＦＤの|調整相手にもってこいだ|つきあってもらうぜ{!}|",
+  "fr": "Tu es parfait|pour régler ma|FD. Suis-moi{!}"
+ },
+ {
+  "id": "AKG05/AKG05_1B_001_001.bln#0",
+  "modele": "N1x11.DDS",
+  "voix": "AKG05_1B0010",
+  "ja": "追っかける標的を|ようやくめっけたぜ{…}|",
+  "fr": "J'ai enfin|ma cible…"
+ },
+ {
+  "id": "AKG05/AKG05_1B_001_001.bln#1",
+  "modele": "M3x10.DDS",
+  "voix": "AKG05_1B0020",
+  "ja": "群馬エリアまで来て|正解だった|",
+  "fr": "Venir à Gunma,|bon choix"
+ },
+ {
+  "id": "AKG05/AKG05_1B_001_001.bln#2",
+  "modele": "M3x13.DDS",
+  "voix": "AKG05_1B0030",
+  "ja": "このハチロクターボを全開で|フッとばせるステージと|競争相手がほしかったんだ{!}|",
+  "fr": "Il fallait un|terrain et des|rivaux à ma|86 turbo{!}"
+ },
+ {
+  "id": "AKG05/AKG05_1B_001_001.bln#3",
+  "modele": "M1x8.DDS",
+  "voix": "AKG05_1B0040",
+  "ja": "比べてみようぜ{…}|",
+  "fr": "Comparons…"
+ },
+ {
+  "id": "AKG05/AKG05_1B_001_001.bln#4",
+  "modele": "X3x10.DDS",
+  "voix": "NOVOICE",
+  "ja": "速いモノ同士じゃなきゃ|わからないことがあるだろ{!}",
+  "fr": "Seuls les|rapides se|comprennent{!}"
+ },
+ {
+  "id": "AKG06/AKG06_1B_001_001.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "AKG06_1B0010",
+  "ja": "速くなるためには|知識が必要だと自分でも|気がつきはじめて|いるんじゃないか？|",
+  "fr": "Tu le sens :|la vitesse,|ça s'apprend"
+ },
+ {
+  "id": "AKG06/AKG06_1B_001_001.bln#1",
+  "modele": "N1x11.DDS",
+  "voix": "AKG06_1B0020",
+  "ja": "天性の才能に|理論が加われば|無敵だぜ{…}{!}|",
+  "fr": "Don + théorie|= invincible…{!}"
+ },
+ {
+  "id": "AKG06/AKG06_1B_001_001.bln#2",
+  "modele": "K2x13.DDS",
+  "voix": "AKG06_1B0030",
+  "ja": "そういうのは|走りの現場で体験しながら|覚えることが一番なんだ|",
+  "fr": "Ça s'apprend|sur la route,|en roulant"
+ },
+ {
+  "id": "AKG06/AKG06_1B_001_001.bln#3",
+  "modele": "N3x10.DDS",
+  "voix": "AKG06_1B0040",
+  "ja": "おまえなら　カベをこえて|さらに上の領域へ|向かえるはずだ{…}{!}|",
+  "fr": "Tu peux passer|ce cap et|monter…{!}"
+ },
+ {
+  "id": "AKG07/AKG07_1B_001_001.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "AKG07_1B0010",
+  "ja": "レッドサンズの奴ら{…}|オレ達が走り出すと一台も|コースからいなくなった|",
+  "fr": "Les Red Suns…|Quand on roule|ils s'effacent"
+ },
+ {
+  "id": "AKG07/AKG07_1B_001_001.bln#1",
+  "modele": "N2x13.DDS",
+  "voix": "AKG07_1B0020",
+  "ja": "うす気味わるいぐらいだぜ{…}|走りやすくて|助かることは助かるがな|",
+  "fr": "C'est louche…|Mais la route|est libre"
+ },
+ {
+  "id": "AKG07/AKG07_1B_001_001.bln#2",
+  "modele": "N2x13.DDS",
+  "voix": "AKG07_1B0030",
+  "ja": "敵に塩を送ってる|つもりなんだろう|いかにも涼介らしい発想だぜ|",
+  "fr": "Il aide|l'ennemi… Du|pur Ryosuke"
+ },
+ {
+  "id": "AKG07/AKG07_1B_001_001.bln#3",
+  "modele": "N2x10.DDS",
+  "voix": "AKG07_1B0040",
+  "ja": "よし{…}|次の１本でラストにする{…}|",
+  "fr": "Bon…|Une dernière|descente…"
+ },
+ {
+  "id": "AKG07/AKG07_1B_001_001.bln#4",
+  "modele": "X1x5.DDS",
+  "voix": "NOVOICE",
+  "ja": "行くぞ{!}",
+  "fr": "Go{!}"
+ },
+ {
+  "id": "AKG08/AKG08_1B_001_001.bln#2",
+  "modele": "N1x8.DDS",
+  "voix": "AKG08_1B0010",
+  "ja": "すまん京一{…}|",
+  "fr": "Désolé,|Kyoichi…"
+ },
+ {
+  "id": "AKG08/AKG08_1B_001_001.bln#3",
+  "modele": "N1x5.DDS",
+  "voix": "AKG08_1B0020",
+  "ja": "なに{…}？",
+  "fr": "Quoi{!?}"
+ },
+ {
+  "id": "AKG08/AKG08_1B_001_001.bln#4",
+  "modele": "N2x10.DDS",
+  "voix": "NOVOICE",
+  "ja": "おまえが高橋啓介の相手を|するだと{!?}",
+  "fr": "Toi, contre|Keisuke{!?}"
+ },
+ {
+  "id": "AKG08/AKG08_1B_001_001.bln#6",
+  "modele": "N1x11.DDS",
+  "voix": "NOVOICE",
+  "ja": "よし{…}いいだろう|",
+  "fr": "Bon… d'accord"
+ },
+ {
+  "id": "AKG08/AKG08_1B_001_001.bln#7",
+  "modele": "X2x12.DDS",
+  "voix": "AKG08_1B0040",
+  "ja": "シミュレーション③で行け{…}|しくじるなよ{!}|",
+  "fr": "Simulation ③…|Pas d'erreur{!}"
+ },
+ {
+  "id": "AKG71/AKG71_1B_003_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "AKG71_1B0010",
+  "ja": "フン　こんなのは|ただのパフォーマンスだ{…}|",
+  "fr": "Pff… Tout ça,|du cinéma…"
+ },
+ {
+  "id": "AKG71/AKG71_1B_004_001.bln#0",
+  "modele": "N3x10.DDS",
+  "voix": "AKG71_1B0020",
+  "ja": "あいつらを負かすのは|レッドサンズの|高橋兄弟しかいねえ|",
+  "fr": "Seuls les|Takahashi les|battront"
+ },
+ {
+  "id": "AKG71/AKG71_1B_005_001.bln#0",
+  "modele": "M3x10.DDS",
+  "voix": "AKG71_1B0030",
+  "ja": "早くこい{…}|こんなに血がさわぐのは|久しぶりだぜ{!}|",
+  "fr": "Viens vite…|Mon sang bout|comme jamais{!}"
+ },
+ {
+  "id": "AKG71/AKG71_1B_006_001.bln#0",
+  "modele": "N3x10.DDS",
+  "voix": "AKG71_1B0040",
+  "ja": "不利な敵地で勝つことは|口で言うほど簡単じゃない{…}|おまえはどう攻略するかな？|",
+  "fr": "Gagner chez|l'ennemi, dur…|Ton plan ?"
+ },
+ {
+  "id": "AKG71/AKG71_1B_006_001.bln#1",
+  "modele": "N2x10.DDS",
+  "voix": "AKG71_1B0050",
+  "ja": "始めるか{…}|楽しい夜に{…}なりそうだぜ|",
+  "fr": "Allons-y…|Belle nuit|en vue…"
+ },
+ {
+  "id": "AKG71/AKG71_1B_007_001.bln#0",
+  "modele": "N3x10.DDS",
+  "voix": "AKG71_1B0060",
+  "ja": "オレ達が地元で走ったら|どんなにすごいか|わかってねえらしいな|",
+  "fr": "Ils ignorent|ce qu'on vaut|chez nous"
+ },
+ {
+  "id": "AKG71/AKG71_1B_007_001.bln#1",
+  "modele": "X2x12.DDS",
+  "voix": "AKG71_1B0070",
+  "ja": "群馬エリア最強の|ＦＲ軍団の実力を|思い知らせてやるぜ{!}",
+  "fr": "La meilleure|armée FR de|Gunma{!}"
+ },
+ {
+  "id": "AKK01/AKK01_1B_001_001.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "AKK01_1B0010",
+  "ja": "オレは秋名スピードスターズの|リーダーで池谷っていうもんだ",
+  "fr": "Moi, Iketani,|chef des Speed|Stars d'Akina"
+ },
+ {
+  "id": "AKK01/AKK01_1B_001_001.bln#1",
+  "modele": "N2x10.DDS",
+  "voix": "NOVOICE",
+  "ja": "あんた{…}ウチのチームに|入りたいんだって？|",
+  "fr": "Il paraît que|tu veux nous|rejoindre ?"
+ },
+ {
+  "id": "AKK01/AKK01_1B_001_001.bln#2",
+  "modele": "N2x10.DDS",
+  "voix": "AKK01_1B0020",
+  "ja": "まずはどれだけ走れるか|見せてもらいたいな|",
+  "fr": "Commence par|me montrer ce|que tu vaux"
+ },
+ {
+  "id": "AKK01/AKK01_1B_001_001.bln#3",
+  "modele": "N2x13.DDS",
+  "voix": "AKK01_1B0030",
+  "ja": "イツキと走ってみたらどうだ|テストするならちょうど|いいんじゃねーか|",
+  "fr": "Et contre|Itsuki ? Ça|ferait un test"
+ },
+ {
+  "id": "AKK01/AKK01_1B_001_001.bln#4",
+  "modele": "X1x5.DDS",
+  "voix": "AKK01_1B0040",
+  "ja": "よーし{!}|",
+  "fr": "Ouais{!}"
+ },
+ {
+  "id": "AKK01/AKK01_1B_001_001.bln#5",
+  "modele": "N2x10.DDS",
+  "voix": "NOVOICE",
+  "ja": "オレで良ければ相手になるよ",
+  "fr": "Si tu veux,|je serai ton|adversaire !"
+ },
+ {
+  "id": "AKK01/AKK01_1B_001_001.bln#6",
+  "modele": "X1x8.DDS",
+  "voix": "NOVOICE",
+  "ja": "ハチゴーレビン|出動だぁ{!}",
+  "fr": "En piste, la|Levin 85{!}"
+ },
+ {
+  "id": "AKK71/AKK71_1B_001_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "AKK71_1B0020",
+  "ja": "ほえー{…}どっちも|速そうなクルマじゃないの{…}|",
+  "fr": "Waouh… Elles|ont l'air|rapides…"
+ },
+ {
+  "id": "AKK71/AKK71_1B_001_001.bln#1",
+  "modele": "N2x13.DDS",
+  "voix": "AKK71_1B0030",
+  "ja": "ふっふっふ{…}|でも１５０馬力になったオレの|レビンならヒケはとらないですよ|",
+  "fr": "Héhéhé… Ma|Levin fait 150|ch : ça ira !"
+ },
+ {
+  "id": "AKK71/AKK71_1B_001_001.bln#2",
+  "modele": "MM1x8.DDS",
+  "voix": "AKK71_1B0040",
+  "ja": "つってもおまえ|ハチゴーじゃねえか{…}|",
+  "fr": "Ça reste|une 85…"
+ },
+ {
+  "id": "AKK71/AKK71_1B_002_001.bln#0",
+  "modele": "X1x8.DDS",
+  "voix": "AKK71_1B0010",
+  "ja": "現われましたよォオ{!}|健二先輩{…}{!}",
+  "fr": "Les voilà{!}|Kenji…{!}"
+ },
+ {
+  "id": "AKK71/AKK71_1B_003_001.bln#0",
+  "modele": "N1x11.DDS",
+  "voix": "AKK71_1B0050",
+  "ja": "キミがオレの相手かァ{…}",
+  "fr": "C'est toi|mon rival ?"
+ },
+ {
+  "id": "AKK71/AKK71_1B_003_001.bln#1",
+  "modele": "X1x8.DDS",
+  "voix": "AKK71_1B0060",
+  "ja": "ここで決めなきゃ|男じゃないぜ{!}|",
+  "fr": "Faut gagner,|là{!}"
+ },
+ {
+  "id": "AKK71/AKK71_1B_003_001.bln#2",
+  "modele": "X1x8.DDS",
+  "voix": "NOVOICE",
+  "ja": "くーっ{!}|緊張してきたー{!}",
+  "fr": "Aïe{!}|J'ai le trac{!}"
+ },
+ {
+  "id": "AKK71/AKK71_1B_004_001.bln#0",
+  "modele": "N3x10.DDS",
+  "voix": "AKK71_1B0070",
+  "ja": "イツキのヤツ{…}|あんな調子で|どうなることやら{…}|",
+  "fr": "Itsuki…|Si tendu…|Ça promet…"
+ },
+ {
+  "id": "AKK71/AKK71_1B_004_001.bln#1",
+  "modele": "N2x10.DDS",
+  "voix": "AKK71_1B0080",
+  "ja": "悪ィ待たせちまったな|オレらも始めようぜ{!}|",
+  "fr": "Désolé pour|l'attente. On|y va aussi{!}"
+ },
+ {
+  "id": "AKN01/AKN01_1B_001_001.bln#0",
+  "modele": "N3x10.DDS",
+  "voix": "AKN01_1B0010",
+  "ja": "オレの後輩の話なんだけど|水をいれた紙コップを|カンホルダーに置いてさ|",
+  "fr": "Un pote met|un verre d'eau|dans sa caisse"
+ },
+ {
+  "id": "AKN01/AKN01_1B_001_001.bln#1",
+  "modele": "N3x10.DDS",
+  "voix": "AKN01_1B0020",
+  "ja": "その水をこぼさずに|ドリフトができるって言う|ヤツがいるんだけど{…}|",
+  "fr": "Il drifte sans|en renverser|une goutte…"
+ },
+ {
+  "id": "AKN01/AKN01_1B_001_001.bln#2",
+  "modele": "N2x10.DDS",
+  "voix": "AKN01_1B0030",
+  "ja": "おまえなら同じことが|できるんじゃないか？|",
+  "fr": "Tu pourrais|faire pareil ?"
+ },
+ {
+  "id": "AKN01/AKN01_1B_001_001.bln#3",
+  "modele": "X1x8.DDS",
+  "voix": "NOVOICE",
+  "ja": "なー頼むよー|試してみようぜ{!}",
+  "fr": "Allez, stp|Essaie{!}"
+ },
+ {
+  "id": "AKN02/AKN02_1B_001_001.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "AKN02_1B0010",
+  "ja": "ムカつくぜ|あいつが秋名の代表で|出てくると思ったのにな{…}|",
+  "fr": "Ça m'énerve…|J'attendais|l'as d'Akina…"
+ },
+ {
+  "id": "AKN02/AKN02_1B_001_001.bln#1",
+  "modele": "N2x10.DDS",
+  "voix": "AKN02_1B0020",
+  "ja": "とんだ見当ちがいで|拍子抜けだ{…}|",
+  "fr": "Raté sur|toute la ligne"
+ },
+ {
+  "id": "AKN02/AKN02_1B_001_001.bln#2",
+  "modele": "N2x10.DDS",
+  "voix": "AKN02_1B0030",
+  "ja": "こうなりゃ|大差をつけて勝って|大恥かかせてやらなきゃ　",
+  "fr": "Alors je vais|l'écraser et|l'humilier"
+ },
+ {
+  "id": "AKN02/AKN02_1B_001_001.bln#3",
+  "modele": "X2x7.DDS",
+  "voix": "NOVOICE",
+  "ja": "気がおさまらねぇぜ{!}",
+  "fr": "Sinon, ça ne|passera pas{!}"
+ },
+ {
+  "id": "AKN03/AKN03_1B_001_001.bln#0",
+  "modele": "X1x11.DDS",
+  "voix": "AKN03_1B0010",
+  "ja": "おまえに頼みがあるんだ{!}",
+  "fr": "Rends-moi|un service{!}"
+ },
+ {
+  "id": "AKN03/AKN03_1B_001_001.bln#1",
+  "modele": "N2x13.DDS",
+  "voix": "NOVOICE",
+  "ja": "オレをナビシートに乗せて|秋名の下りを|攻めてみてくれないか{!?}",
+  "fr": "Prends-moi en|passager pour|la descente{!?}"
+ },
+ {
+  "id": "AKN03/AKN03_1B_001_001.bln#2",
+  "modele": "N2x13.DDS",
+  "voix": "AKN03_1B0020",
+  "ja": "池谷ー　拓海の時みたいに|また気を失うんじゃねーぞー|",
+  "fr": "Iketani, ne|tombe pas dans|les pommes !"
+ },
+ {
+  "id": "AKN03/AKN03_1B_001_001.bln#4",
+  "modele": "N2x10.DDS",
+  "voix": "AKN03_1B0030",
+  "ja": "うるせーな　わかってるって",
+  "fr": "Ça va, je sais"
+ },
+ {
+  "id": "AKN03/AKN03_1B_001_001.bln#5",
+  "modele": "N2x10.DDS",
+  "voix": "NOVOICE",
+  "ja": "よし　さっそく頼むぜ",
+  "fr": "Bon, vas-y"
+ },
+ {
+  "id": "AKN03/AKN03_1B_001_001.bln#6",
+  "modele": "X1x5.DDS",
+  "voix": "NOVOICE",
+  "ja": "全開でな{!}",
+  "fr": "À fond{!}"
+ },
+ {
+  "id": "AKN04/AKN04_1B_001_001.bln#0",
+  "modele": "M3x10.DDS",
+  "voix": "AKN04_1B0010",
+  "ja": "気がつかなかったぜ{…}|いつのまにか後ろに一台{!}",
+  "fr": "Pas vu venir…|Il me colle{!}"
+ },
+ {
+  "id": "AKN04/AKN04_1B_001_001.bln#1",
+  "modele": "N2x10.DDS",
+  "voix": "AKN04_1B0020",
+  "ja": "こいつは{…}{!?}|オレとバトルする気なのか{!?}|",
+  "fr": "Lui…{!?}|Il me défie{!?}"
+ },
+ {
+  "id": "AKN04/AKN04_1B_001_001.bln#2",
+  "modele": "N2x10.DDS",
+  "voix": "AKN04_1B0030",
+  "ja": "そこまでやられちゃ|ゆずりたくねえな{…}|",
+  "fr": "Alors là, je|ne lâche rien…"
+ },
+ {
+  "id": "AKN04/AKN04_1B_001_001.bln#3",
+  "modele": "X1x8.DDS",
+  "voix": "AKN04_1B0040",
+  "ja": "抜けるもんなら|行ってみろォ{!}|",
+  "fr": "Double-moi|si tu peux{!}"
+ },
+ {
+  "id": "AKN05/AKN05_1B_001_001.bln#0",
+  "modele": "N1x11.DDS",
+  "voix": "AKN05_1B0010",
+  "ja": "拓海ぃ|来てくれたのか{…}あ{…}|",
+  "fr": "Takumi…|Tu es venu…"
+ },
+ {
+  "id": "AKN05/AKN05_1B_001_001.bln#1",
+  "modele": "N2x13.DDS",
+  "voix": "AKN05_1B0020",
+  "ja": "走り屋はクルマで挑戦されたら|受けて立たなきゃ|いけないんだろう？|",
+  "fr": "Un pilote|défié relève|le gant, non ?"
+ },
+ {
+  "id": "AKN05/AKN05_1B_001_001.bln#2",
+  "modele": "X1x5.DDS",
+  "voix": "AKN05_1B0030",
+  "ja": "拓海～|",
+  "fr": "Takumi~"
+ },
+ {
+  "id": "AKN05/AKN05_1B_001_002.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "AKN05_1B0040",
+  "ja": "オレの技術が|どこまで通用するのか{…}|試してみたいんだ{!}|",
+  "fr": "Je veux voir|ce que vaut|mon pilotage{!}"
+ },
+ {
+  "id": "AKN06/AKN06_1B_001_001.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "AKN06_1B0010",
+  "ja": "あいつ{…}{!}|この交流戦に|参加してるってことは{…}|",
+  "fr": "Lui…{!}|S'il est là,|alors…"
+ },
+ {
+  "id": "AKN06/AKN06_1B_001_001.bln#1",
+  "modele": "N2x10.DDS",
+  "voix": "NOVOICE",
+  "ja": "レッドサンズに入ったのか？",
+  "fr": "Il est chez|les Red Suns ?"
+ },
+ {
+  "id": "AKN06/AKN06_1B_001_001.bln#2",
+  "modele": "N2x13.DDS",
+  "voix": "AKN06_1B0020",
+  "ja": "おもしれえ{…}{!}|ひさびさにあの走りを|見せてもらおーじゃん|",
+  "fr": "Génial…{!}|Je vais revoir|son pilotage"
+ },
+ {
+  "id": "AKN06/AKN06_1B_001_001.bln#3",
+  "modele": "X2x7.DDS",
+  "voix": "AKN06_1B0030",
+  "ja": "ケツについていって|テクニックを|ぬすんでやるぜ{!}|",
+  "fr": "Je le colle|et je lui vole|sa technique{!}"
+ },
+ {
+  "id": "AKN07/AKN07_1B_001_001.bln#0",
+  "modele": "N1x8.DDS",
+  "voix": "AKN07_1B0010",
+  "ja": "また　あんたか{…}|",
+  "fr": "Encore toi…"
+ },
+ {
+  "id": "AKN07/AKN07_1B_001_001.bln#1",
+  "modele": "M3x10.DDS",
+  "voix": "AKN07_1B0020",
+  "ja": "弱いんだよな{…}|こういう　あつい奴に{…}|",
+  "fr": "Je craque…|pour les fous|de ton genre"
+ },
+ {
+  "id": "AKN07/AKN07_1B_001_001.bln#3",
+  "modele": "M3x10.DDS",
+  "voix": "AKN07_1B0030",
+  "ja": "イカン|血がさわいできちまった|",
+  "fr": "Zut… Ça me|reprend"
+ },
+ {
+  "id": "AKN07/AKN07_1B_001_001.bln#4",
+  "modele": "N1x11.DDS",
+  "voix": "AKN07_1B0040",
+  "ja": "しょうがねえ|一度だけ走ってやる{…}|",
+  "fr": "Bon, soit.|Une fois…"
+ },
+ {
+  "id": "AKN71/AKN71_1B_001_001.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "AKN71_1B0010",
+  "ja": "うちのチームは一応|秋名山最速を宣言してるんだ|",
+  "fr": "On se dit les|plus rapides|d'Akina"
+ },
+ {
+  "id": "AKN71/AKN71_1B_001_001.bln#1",
+  "modele": "N2x13.DDS",
+  "voix": "AKN71_1B0020",
+  "ja": "あんたらの実力は知ってるけど|逃げるわけにはいかないな{…}|",
+  "fr": "Vous êtes bons|mais je ne|fuirai pas…"
+ },
+ {
+  "id": "AKN71/AKN71_1B_001_001.bln#2",
+  "modele": "N1x8.DDS",
+  "voix": "AKN71_1B0030",
+  "ja": "やるのか{…}池谷|",
+  "fr": "Tu y vas,|Iketani ?"
+ },
+ {
+  "id": "AKN71/AKN71_1B_001_001.bln#3",
+  "modele": "N2x10.DDS",
+  "voix": "AKN71_1B0040",
+  "ja": "健二{…}おまえも|チームの看板しょって|死ぬ気で攻めてくれ|",
+  "fr": "Kenji… Toi|aussi, donne|tout pour nous"
+ },
+ {
+  "id": "AKN71/AKN71_1B_002_001.bln#0",
+  "modele": "N1x11.DDS",
+  "voix": "AKN71_1B0050",
+  "ja": "オレはここで育った|走り屋だから{…}|",
+  "fr": "J'ai grandi|ici…"
+ },
+ {
+  "id": "AKN71/AKN71_1B_002_001.bln#1",
+  "modele": "X1x11.DDS",
+  "voix": "AKN71_1B0060",
+  "ja": "秋名の走り屋のプライドを|守るために全力で走るぜ{!}|",
+  "fr": "Pour l'honneur|d'Akina, tout|à fond{!}"
+ },
+ {
+  "id": "AKN71/AKN71_1B_003_001.bln#0",
+  "modele": "N1x11.DDS",
+  "voix": "AKN71_1B0070",
+  "ja": "気おくれすることねーぜ|",
+  "fr": "N'aie pas peur"
+ },
+ {
+  "id": "AKN71/AKN71_1B_003_001.bln#1",
+  "modele": "X3x10.DDS",
+  "voix": "AKN71_1B0080",
+  "ja": "これでも|スピードスターズじゃ|トップスリーにはいる|実力なんだ{!}|",
+  "fr": "Je suis dans|le top 3 des|Speed Stars{!}"
+ },
+ {
+  "id": "AKS71/AKS71_1B_001_001.bln#0",
+  "modele": "M3x10.DDS",
+  "voix": "AKS71_1B0010",
+  "ja": "スノーロードを走りこめ{…}|",
+  "fr": "Roule sur|la neige…"
+ },
+ {
+  "id": "AKS71/AKS71_1B_001_001.bln#1",
+  "modele": "M3x13.DDS",
+  "voix": "AKS71_1B0020",
+  "ja": "ズルズルすべる路面を|頭の中をカラッポにして|走りまくるだけでいい|",
+  "fr": "Ça glisse ?|Vide ta tête|et roule"
+ },
+ {
+  "id": "AKS71/AKS71_1B_001_001.bln#2",
+  "modele": "M3x13.DDS",
+  "voix": "AKS71_1B0030",
+  "ja": "感覚がとぎすまされて|劇的に洗練された走りが|できるようになる|",
+  "fr": "Tes sens|s'aiguisent,|ton style|s'affine"
+ },
+ {
+  "id": "AKS71/AKS71_1B_001_001.bln#3",
+  "modele": "M3x13.DDS",
+  "voix": "AKS71_1B0040",
+  "ja": "雪はハンデなんかじゃなく{…}|最高のトレーニングパートナー|なんだ{…}|",
+  "fr": "La neige ?|Pas un frein…|Un vrai coach…"
+ },
+ {
+  "id": "AKS71/AKS71_1B_001_001.bln#4",
+  "modele": "M2x12.DDS",
+  "voix": "AKS71_1B0050",
+  "ja": "冬を制する者は|夏を制する{…}{!}|",
+  "fr": "Qui domine|l'hiver domine|l'été…{!}"
+ },
+ {
+  "id": "HKN01/HKN01_1B_001_001.bln#2",
+  "modele": "M3x10.DDS",
+  "voix": "HKN01_1B0010",
+  "ja": "フン{…}|運の強いヤツだぜ{…}|",
+  "fr": "Pff… Il a de la chance, ce type…"
+ },
+ {
+  "id": "HKN01/HKN01_1B_001_001.bln#3",
+  "modele": "N1x8.DDS",
+  "voix": "HKN01_1B0020",
+  "ja": "だが{…}|",
+  "fr": "Mais…"
+ },
+ {
+  "id": "HKN01/HKN01_1B_001_001.bln#4",
+  "modele": "X1x8.DDS",
+  "voix": "HKN01_1B0030",
+  "ja": "その強運がどこまで|続くかな{…}{!?}|",
+  "fr": "Jusqu'où ira sa chance… ?!"
+ },
+ {
+  "id": "HKN02/HKN02_1B_001_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "HKN02_1B0010",
+  "ja": "あのゲームでは明確な|敵意をもって|後ろを走っていた{…}|",
+  "fr": "L'autre fois, il me suivait avec une hostilité évidente…"
+ },
+ {
+  "id": "HKN02/HKN02_1B_001_001.bln#1",
+  "modele": "N2x10.DDS",
+  "voix": "HKN02_1B0020",
+  "ja": "なぜそんなに|しれっとしていられる？|",
+  "fr": "Comment peux-tu rester aussi détaché ?"
+ },
+ {
+  "id": "HKN02/HKN02_1B_001_001.bln#2",
+  "modele": "X1x8.DDS",
+  "voix": "HKN02_1B0030",
+  "ja": "甘いぜ{…}|ねぼけてるんなら|目をさませ{…}{!}|",
+  "fr": "Trop naïf… Si tu dors encore, réveille-toi… !"
+ },
+ {
+  "id": "HKN02/HKN02_1B_001_001.bln#3",
+  "modele": "N1x11.DDS",
+  "voix": "HKN02_1B0040",
+  "ja": "オレとのバトルを|選んだことを|後悔してもらう{…}|",
+  "fr": "Tu vas regretter de m'avoir défié…"
+ },
+ {
+  "id": "HKN02/HKN02_1B_001_001.bln#4",
+  "modele": "X1x11.DDS",
+  "voix": "HKN02_1B0050",
+  "ja": "今度こそ逃げ場はない{…}{!}|",
+  "fr": "Cette fois, pas d'échappatoire… !"
+ },
+ {
+  "id": "HKN03/HKN03_1B_001_001.bln#0",
+  "modele": "M3x10.DDS",
+  "voix": "HKN03_1B0010",
+  "ja": "うまいな{…}|これほどの芸当が|できる奴だったか{…}|",
+  "fr": "Pas mal… Je ne le croyais pas capable d'un tel exploit…"
+ },
+ {
+  "id": "HKN03/HKN03_1B_001_001.bln#1",
+  "modele": "M3x10.DDS",
+  "voix": "HKN03_1B0020",
+  "ja": "それにしても|なんとまぁ{…}|気持ちよさそうに|走るクルマだ{…}{!}|",
+  "fr": "Quand même… Cette voiture a l'air de prendre un sacré plaisir à rouler… !"
+ },
+ {
+  "id": "HKN03/HKN03_1B_001_001.bln#2",
+  "modele": "K1x8.DDS",
+  "voix": "HKN03_1B0030",
+  "ja": "フッ{…}",
+  "fr": "Heh…"
+ },
+ {
+  "id": "HKN03/HKN03_1B_001_001.bln#3",
+  "modele": "N1x11.DDS",
+  "voix": "NOVOICE",
+  "ja": "あれこれ考えるのは|もうやめだ{…}",
+  "fr": "Assez réfléchi…"
+ },
+ {
+  "id": "HKN03/HKN03_1B_001_001.bln#4",
+  "modele": "X3x10.DDS",
+  "voix": "HKN03_1B0040",
+  "ja": "オレはいつものように自分の|速さを見せつけるだけだ{…}{!}",
+  "fr": "Je vais juste lui montrer ma vitesse, comme d'habitude… !"
+ },
+ {
+  "id": "HKN03/HKN03_1B_001_001.bln#5",
+  "modele": "X1x8.DDS",
+  "voix": "NOVOICE",
+  "ja": "このＮＳＸで{…}{!}|",
+  "fr": "Avec cette NSX… !"
+ },
+ {
+  "id": "HPO01/HPO01_1B_001_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "HPO01_1B0010",
+  "ja": "京一{…}|まずいんじゃないか{…}？",
+  "fr": "Kyoichi… C'est pas risqué… ?"
+ },
+ {
+  "id": "HPO01/HPO01_1B_001_001.bln#1",
+  "modele": "N2x10.DDS",
+  "voix": "NOVOICE",
+  "ja": "なぜここを遠征先に|選んだんだ{…}{!?}",
+  "fr": "Pourquoi avoir choisi ce coin pour notre expédition… ?!"
+ },
+ {
+  "id": "HPO01/HPO01_1B_001_001.bln#2",
+  "modele": "N1x11.DDS",
+  "voix": "HPO01_1B0020",
+  "ja": "言いたいことはわかる{…}|",
+  "fr": "Je vois ce que tu veux dire…"
+ },
+ {
+  "id": "HPO01/HPO01_1B_001_001.bln#3",
+  "modele": "K2x13.DDS",
+  "voix": "NOVOICE",
+  "ja": "東堂塾とぶつかることだけは|さけてきたからな{…}",
+  "fr": "On a toujours évité d'affronter l'école Todo…"
+ },
+ {
+  "id": "HPO01/HPO01_1B_001_001.bln#4",
+  "modele": "N2x13.DDS",
+  "voix": "HPO01_1B0030",
+  "ja": "だが　今のエンペラーは|あの猛者達と互角以上に|わたりあえるほど|成長している{…}{!}|",
+  "fr": "Mais l'Emperor d'aujourd'hui a assez progressé pour rivaliser avec ces cadors, et même mieux… !"
+ },
+ {
+  "id": "HPO01/HPO01_1B_001_001.bln#5",
+  "modele": "X1x11.DDS",
+  "voix": "HPO01_1B0040",
+  "ja": "オレはそれを証明するために|このステージを選んだんだ{!}|",
+  "fr": "J'ai choisi ce terrain pour le prouver !"
+ },
+ {
+  "id": "HPO02/HPO02_1B_001_001.bln#0",
+  "modele": "K2x13.DDS",
+  "voix": "HPO02_1B0010",
+  "ja": "舘智幸{…}東堂塾では|オレと同期だった奴だけど|あいつだけは別格なんだ{!}|",
+  "fr": "Tomoyuki Tachi… On était de la même promo à l'école Todo, mais lui, c'est une autre classe !"
+ },
+ {
+  "id": "HPO02/HPO02_1B_001_001.bln#1",
+  "modele": "N2x10.DDS",
+  "voix": "HPO02_1B0020",
+  "ja": "いくらなんでも|プロが出てくるなんて|理不尽だぜ{…}|",
+  "fr": "Quand même, envoyer un pro, c'est injuste…"
+ },
+ {
+  "id": "HPO02/HPO02_1B_001_001.bln#2",
+  "modele": "N2x7.DDS",
+  "voix": "HPO02_1B0030",
+  "ja": "おまえが出ろ{…}|",
+  "fr": "C'est toi qui y vas…"
+ },
+ {
+  "id": "HPO02/HPO02_1B_001_001.bln#3",
+  "modele": "N2x13.DDS",
+  "voix": "HPO02_1B0040",
+  "ja": "舞台が公道であるかぎり{…}|わずかな可能性が|あるとしたら|おまえが走ることだ{!}|",
+  "fr": "Tant que ça se joue sur route ouverte… notre seule petite chance, c'est que tu cours !"
+ },
+ {
+  "id": "HPO03/HPO03_1B_001_001.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "HPO03_1B0010",
+  "ja": "酒井だ{…}|オレたちに正面きって|挑戦してきた走り屋なんて|これがはじめてだぜ|",
+  "fr": "Moi, c'est Sakai… C'est bien la première fois qu'un pilote nous défie en face."
+ },
+ {
+  "id": "HPO03/HPO03_1B_001_001.bln#1",
+  "modele": "K2x13.DDS",
+  "voix": "HPO03_1B0020",
+  "ja": "ワクワクしてきたよ|こんなことめったに|ないことだしな{…}|",
+  "fr": "Ça m'excite. Ça n'arrive pas souvent…"
+ },
+ {
+  "id": "HPO03/HPO03_1B_001_001.bln#2",
+  "modele": "N2x7.DDS",
+  "voix": "HPO03_1B0030",
+  "ja": "ついて来いよ{…}|",
+  "fr": "Suis-moi…"
+ },
+ {
+  "id": "HPO03/HPO03_1B_001_001.bln#3",
+  "modele": "X1x11.DDS",
+  "voix": "NOVOICE",
+  "ja": "あいさつがわりに東堂塾の|かけひきを教えてやる{!}",
+  "fr": "En guise de bienvenue, je vais t'apprendre la tactique de l'école Todo !"
+ },
+ {
+  "id": "HPO04/HPO04_1B_001_001.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "HPO04_1B0010",
+  "ja": "酒井さんがおまえを|誘ったって聞いた時は|少なからずショックだったぜ|",
+  "fr": "Quand j'ai su que Sakai-san t'avait invité, ça m'a fait un choc."
+ },
+ {
+  "id": "HPO04/HPO04_1B_001_001.bln#1",
+  "modele": "N2x13.DDS",
+  "voix": "HPO04_1B0020",
+  "ja": "ムカつくんだよ{…}|おまえみたいな|チャラチャラしたノリは{…}|",
+  "fr": "Tu m'énerves… avec ton attitude de frimeur…"
+ },
+ {
+  "id": "HPO04/HPO04_1B_001_001.bln#2",
+  "modele": "N2x10.DDS",
+  "voix": "HPO04_1B0030",
+  "ja": "東堂塾生の|ドラテクをなめるなよ{…}|",
+  "fr": "Ne sous-estime pas le pilotage des élèves de l'école Todo…"
+ },
+ {
+  "id": "HPO04/HPO04_1B_001_001.bln#3",
+  "modele": "X1x11.DDS",
+  "voix": "NOVOICE",
+  "ja": "あっさりと|ブチ抜いてやるぜ{!}",
+  "fr": "Je vais te doubler sans forcer !"
+ },
+ {
+  "id": "HPO05/HPO05_1B_001_001.bln#0",
+  "modele": "N1x11.DDS",
+  "voix": "HPO05_1B0010",
+  "ja": "おまえのクルマ{…}|まだ限界を出せてる|わけじゃないぜ{…}|",
+  "fr": "Ta voiture… n'est pas encore poussée à ses limites…"
+ },
+ {
+  "id": "HPO05/HPO05_1B_001_001.bln#1",
+  "modele": "N3x10.DDS",
+  "voix": "HPO05_1B0020",
+  "ja": "自分で考えて|次のステップに|つなげていくのが|東堂塾の精神だ{…}|",
+  "fr": "Réfléchir par soi-même pour passer à l'étape suivante : c'est l'esprit de l'école Todo…"
+ },
+ {
+  "id": "HPO05/HPO05_1B_001_001.bln#2",
+  "modele": "X1x11.DDS",
+  "voix": "NOVOICE",
+  "ja": "今できる最高の仕事を|オレに見せてみな{…}{!}",
+  "fr": "Montre-moi le meilleur de ce que tu sais faire… !"
+ },
+ {
+  "id": "HPO06/HPO06_1B_001_001.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "HPO06_1B0010",
+  "ja": "あらゆるタイプの|コーナーがそろっている|タフなコースだぜ{…}|",
+  "fr": "Une course exigeante, avec tous les types de virages…"
+ },
+ {
+  "id": "HPO06/HPO06_1B_001_001.bln#1",
+  "modele": "M3x13.DDS",
+  "voix": "HPO06_1B0020",
+  "ja": "このバトルが{…}後に控える|プロドライバーと戦うための|重要なデータになる{…}{!}|",
+  "fr": "Ce duel… nous donnera des données précieuses pour affronter le pilote pro qui suit… !"
+ },
+ {
+  "id": "HPO06/HPO06_1B_001_001.bln#2",
+  "modele": "M3x10.DDS",
+  "voix": "HPO06_1B0030",
+  "ja": "どんな相手だろうと|絶対に逃げない{…}",
+  "fr": "Quel que soit l'adversaire, on ne fuit jamais…"
+ },
+ {
+  "id": "HPO06/HPO06_1B_001_001.bln#3",
+  "modele": "X1x11.DDS",
+  "voix": "NOVOICE",
+  "ja": "それがプロジェクトＤの|モットーだ{!}",
+  "fr": "C'est la devise du Project D !"
+ },
+ {
+  "id": "HPO71/HPO71_1B_001_001.bln#0",
+  "modele": "N1x11.DDS",
+  "voix": "HPO71_1B0010",
+  "ja": "社長がバトルしてこいって|走り屋はこいつらか{…}|",
+  "fr": "Ce sont eux, les pilotes que le patron veut qu'on affronte… ?"
+ },
+ {
+  "id": "HPO71/HPO71_1B_001_001.bln#1",
+  "modele": "N3x10.DDS",
+  "voix": "HPO71_1B0020",
+  "ja": "チャラチャラしやがって{…}|いい気になってんのが|ミエミエですよ|",
+  "fr": "Ces frimeurs… On voit bien qu'ils prennent la grosse tête."
+ },
+ {
+  "id": "HPO71/HPO71_1B_001_001.bln#2",
+  "modele": "N2x10.DDS",
+  "voix": "HPO71_1B0030",
+  "ja": "いれこむなよ{…}大輝|気持ちきりかえてやれよ{…}|",
+  "fr": "Calme-toi… Daiki. Change d'état d'esprit…"
+ },
+ {
+  "id": "HPO71/HPO71_1B_002_001.bln#0",
+  "modele": "M2x12.DDS",
+  "voix": "HPO71_1B0040",
+  "ja": "ほ{…}う{…}|こいつは思ってたほど|ちょろい相手じゃない{…}|",
+  "fr": "Tiens… Celui-là n'est pas aussi facile que je pensais…"
+ },
+ {
+  "id": "HPO71/HPO71_1B_002_001.bln#1",
+  "modele": "N3x10.DDS",
+  "voix": "HPO71_1B0050",
+  "ja": "どれだけのことができるか|見せてもらうぜ{…}|",
+  "fr": "Voyons de quoi tu es capable…"
+ },
+ {
+  "id": "HPO71/HPO71_1B_002_001.bln#2",
+  "modele": "X1x8.DDS",
+  "voix": "NOVOICE",
+  "ja": "さあ{…}はじめようか{!}",
+  "fr": "Allez… on commence !"
+ },
+ {
+  "id": "HPO71/HPO71_1B_003_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "HPO71_1B0060",
+  "ja": "クリーンにスピードを|競うだけがバトルじゃない|",
+  "fr": "Un duel, ce n'est pas qu'une course de vitesse propre."
+ },
+ {
+  "id": "HPO71/HPO71_1B_003_001.bln#1",
+  "modele": "N1x11.DDS",
+  "voix": "HPO71_1B0070",
+  "ja": "東堂塾のいやらしさを|見せてやる{…}{!}|",
+  "fr": "Je vais te montrer la vicieuse école Todo… !"
+ },
+ {
+  "id": "IRH01/IRH01_1B_001_001.bln#0",
+  "modele": "N1x11.DDS",
+  "voix": "IRH01_1B0010",
+  "ja": "そんなに甘い相手|じゃないぜ？|須藤京一は{…}|",
+  "fr": "Il n'est pas si facile, tu sais ? Kyoichi Sudo…"
+ },
+ {
+  "id": "IRH01/IRH01_1B_001_001.bln#1",
+  "modele": "N2x13.DDS",
+  "voix": "IRH01_1B0020",
+  "ja": "そう言わずに思う存分|走らせてやろう{…}|こいつは何かを試したくて|いろは坂まで来たんだ|",
+  "fr": "Ne dis pas ça. Laissons-le rouler à fond… Il est venu jusqu'à Irohazaka pour tester quelque chose."
+ },
+ {
+  "id": "IRH01/IRH01_1B_001_001.bln#2",
+  "modele": "N3x10.DDS",
+  "voix": "IRH01_1B0030",
+  "ja": "ここの下りはすごいぞ|これほどダイナミックな|急坂下りは他にない|",
+  "fr": "La descente ici est incroyable. Nulle part ailleurs on ne trouve une pente aussi raide et spectaculaire."
+ },
+ {
+  "id": "IRH01/IRH01_1B_001_001.bln#3",
+  "modele": "N3x10.DDS",
+  "voix": "IRH01_1B0040",
+  "ja": "関東エリア一番の|ダウンヒルステージだと|オレは思っている{…}|",
+  "fr": "Pour moi, c'est la meilleure descente de tout le Kanto…"
+ },
+ {
+  "id": "IRH01/IRH01_1B_001_001.bln#4",
+  "modele": "N2x10.DDS",
+  "voix": "IRH01_1B0050",
+  "ja": "なまはんかなマシンは|通用しないぜ",
+  "fr": "Une machine moyenne n'a aucune chance ici."
+ },
+ {
+  "id": "IRH01/IRH01_1B_001_001.bln#5",
+  "modele": "X1x8.DDS",
+  "voix": "NOVOICE",
+  "ja": "はじめるぞ{…}{!}",
+  "fr": "On commence… !"
+ },
+ {
+  "id": "IRH02/IRH02_1B_001_001.bln#1",
+  "modele": "N1x8.DDS",
+  "voix": "IRH02_1B0010",
+  "ja": "またおまえか{…}|",
+  "fr": "Encore toi…"
+ },
+ {
+  "id": "IRH02/IRH02_1B_001_001.bln#2",
+  "modele": "N2x10.DDS",
+  "voix": "IRH02_1B0020",
+  "ja": "いや{…}今夜はあんた達に|からむ気はないんだ{…}|",
+  "fr": "Non… Ce soir, je ne viens pas vous chercher des noises…"
+ },
+ {
+  "id": "IRH02/IRH02_1B_001_001.bln#3",
+  "modele": "N1x11.DDS",
+  "voix": "IRH02_1B0030",
+  "ja": "オレはおまえと|勝負してみたい{…}|",
+  "fr": "C'est toi que je veux affronter…"
+ },
+ {
+  "id": "IRH02/IRH02_1B_001_001.bln#4",
+  "modele": "N2x13.DDS",
+  "voix": "IRH02_1B0040",
+  "ja": "おもしろそうな|とりあわせじゃないか{…}|どういう結果になるか|興味津々だぜ{!}|",
+  "fr": "Voilà une affiche intéressante… J'ai hâte de voir le résultat !"
+ },
+ {
+  "id": "IRH02/IRH02_1B_001_001.bln#5",
+  "modele": "N2x10.DDS",
+  "voix": "IRH02_1B0050",
+  "ja": "そんなわけで思いきり|やらせてもらうよ{…}|",
+  "fr": "Alors je vais y aller à fond…"
+ },
+ {
+  "id": "IRH02/IRH02_1B_001_001.bln#6",
+  "modele": "X1x11.DDS",
+  "voix": "NOVOICE",
+  "ja": "いろは坂の本当の攻め方を|見せてやる{!}",
+  "fr": "Je vais te montrer comment on attaque vraiment Irohazaka !"
+ },
+ {
+  "id": "IRH03/IRH03_1B_001_001.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "IRH03_1B0010",
+  "ja": "峠のバトルは|マシンとドラテクの|すべてを総動員して戦う|奥の深いゲームなんだ|",
+  "fr": "Un duel en montagne, c'est un jeu profond où l'on mobilise tout : la machine et le pilotage."
+ },
+ {
+  "id": "IRH03/IRH03_1B_001_001.bln#1",
+  "modele": "N1x8.DDS",
+  "voix": "IRH03_1B0020",
+  "ja": "おまえなら{…}|",
+  "fr": "Toi…"
+ },
+ {
+  "id": "IRH03/IRH03_1B_001_001.bln#2",
+  "modele": "N2x13.DDS",
+  "voix": "NOVOICE",
+  "ja": "バトルを繰り返すことで|今まで気がつかなかったことが|見えてくるはずだ{!}",
+  "fr": "À force de duels, tu vas voir des choses que tu ne remarquais pas jusqu'ici !"
+ },
+ {
+  "id": "IRH71/IRH71_1B_001_001.bln#0",
+  "modele": "X1x11.DDS",
+  "voix": "IRH71_1B0010",
+  "ja": "てめえらなんざ|アウト・オブ・眼中{!}|たのまれたって|バトルなんかしねえよ",
+  "fr": "Vous, vous n'existez même pas ! Même si on nous suppliait, on ne ferait pas la course avec vous !"
+ },
+ {
+  "id": "IRH71/IRH71_1B_001_001.bln#1",
+  "modele": "N2x10.DDS",
+  "voix": "IRH71_1B0020",
+  "ja": "それぐらいにしとけ{…}|不必要なテンション作るな|",
+  "fr": "Ça suffit… Pas besoin de faire monter la pression."
+ },
+ {
+  "id": "IRH71/IRH71_1B_001_001.bln#2",
+  "modele": "N1x11.DDS",
+  "voix": "IRH71_1B0030",
+  "ja": "つれはああ言ってるが|挑戦はうけてやる|",
+  "fr": "Mon pote dit ça, mais on relève le défi."
+ },
+ {
+  "id": "IRH71/IRH71_1B_001_001.bln#3",
+  "modele": "N2x10.DDS",
+  "voix": "IRH71_1B0040",
+  "ja": "オレの指示どおりにやれよ|清次{!}|",
+  "fr": "Fais exactement ce que je dis, Seiji !"
+ },
+ {
+  "id": "IRH71/IRH71_1B_001_001.bln#4",
+  "modele": "N2x10.DDS",
+  "voix": "IRH71_1B0050",
+  "ja": "ああ{…}わかってるぜ|京一{!}|",
+  "fr": "Ouais… Compris, Kyoichi !"
+ },
+ {
+  "id": "IRH71/IRH71_1B_002_001.bln#0",
+  "modele": "X2x7.DDS",
+  "voix": "IRH71_1B0060",
+  "ja": "手加減はしない{…}|全力でいくことが|オレ流の礼儀だ{!}|",
+  "fr": "Je ne retiendrai pas mes coups… Tout donner, c'est ma façon de te respecter !"
+ },
+ {
+  "id": "IRH71/IRH71_1B_003_001.bln#0",
+  "modele": "X2x12.DDS",
+  "voix": "IRH71_1B0070",
+  "ja": "見せつけてやるよ|エボ{0018ff29}􏼶のすごさじゃなく{!}|オレのテクニックの|すごさをなァ{!}|",
+  "fr": "Je vais te montrer : pas la puissance de l'Evo IX, mais celle de ma technique !"
+ },
+ {
+  "id": "MJL01/MJL01_1B_001_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "MJL01_1B0010",
+  "ja": "こいつらが次の標的だ{…}|下りはおまえに任せるぜ{!}|",
+  "fr": "Voilà nos prochaines cibles… Je te laisse la descente !"
+ },
+ {
+  "id": "MJL01/MJL01_1B_001_001.bln#1",
+  "modele": "N1x8.DDS",
+  "voix": "MJL01_1B0020",
+  "ja": "末次トオルだ{…}|よろしく|",
+  "fr": "Toru Suetsugu… Enchanté."
+ },
+ {
+  "id": "MJL01/MJL01_1B_001_001.bln#2",
+  "modele": "N2x13.DDS",
+  "voix": "MJL01_1B0030",
+  "ja": "セブンスターリーフの|代表として|みっともねえ走りは|絶対しねえからな{…}|",
+  "fr": "En tant que représentant des Seven Star Leaf, pas question de rouler comme un manche…"
+ },
+ {
+  "id": "MJL01/MJL01_1B_001_001.bln#3",
+  "modele": "X1x11.DDS",
+  "voix": "MJL01_1B0040",
+  "ja": "さあて{…}|ボチボチおっぱじめると|するかァ{!}|",
+  "fr": "Bon… On s'y met tranquillement !"
+ },
+ {
+  "id": "MJL02/MJL02_1B_001_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "MJL02_1B0010",
+  "ja": "セブンスターリーフに|入りてえ{…}か{…}|おもしれーじゃん|",
+  "fr": "Tu veux entrer chez les Seven Star Leaf… ? Intéressant."
+ },
+ {
+  "id": "MJL02/MJL02_1B_001_001.bln#1",
+  "modele": "N2x13.DDS",
+  "voix": "MJL02_1B0020",
+  "ja": "前にバトルした時から|おまえのテクニックを間近で|見てえと思ってた{!}|",
+  "fr": "Depuis notre dernier duel, je voulais voir ta technique de près !"
+ },
+ {
+  "id": "MJL02/MJL02_1B_001_001.bln#2",
+  "modele": "K2x13.DDS",
+  "voix": "MJL02_1B0030",
+  "ja": "オレのホームコースを|どんなふうに攻めて|オレとどこがちがうのか{…}|",
+  "fr": "Comment tu attaques mon tracé, et ce qui te différencie de moi…"
+ },
+ {
+  "id": "MJL02/MJL02_1B_001_001.bln#3",
+  "modele": "X1x8.DDS",
+  "voix": "MJL02_1B0040",
+  "ja": "おまえの実力|見せてもらうぜ{!}|",
+  "fr": "Montre-moi ce que tu vaux !"
+ },
+ {
+  "id": "MJL03/MJL03_1B_001_001.bln#2",
+  "modele": "K2x13.DDS",
+  "voix": "MJL03_1B0030",
+  "ja": "思ったよりはやるねぇ|地元の走り屋も{…}|",
+  "fr": "Ils se débrouillent mieux que prévu, les pilotes du coin…"
+ },
+ {
+  "id": "MJL03/MJL03_1B_001_001.bln#3",
+  "modele": "N1x11.DDS",
+  "voix": "MJL03_1B0040",
+  "ja": "でも楽勝で|ついて行けるからね|",
+  "fr": "Mais je les suis sans problème."
+ },
+ {
+  "id": "MJL03/MJL03_1B_001_001.bln#4",
+  "modele": "X2x7.DDS",
+  "voix": "MJL03_1B0050",
+  "ja": "上りだろうが下りだろうが|サーキットできたえた|ボクが{…}",
+  "fr": "En montée comme en descente, moi qui me suis formé sur circuit…"
+ },
+ {
+  "id": "MJL03/MJL03_1B_001_001.bln#5",
+  "modele": "X1x8.DDS",
+  "voix": "NOVOICE",
+  "ja": "負けるわけないじゃん{!}",
+  "fr": "Je ne peux pas perdre !"
+ },
+ {
+  "id": "MJL04/MJL04_1B_001_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "MJL04_1B0010",
+  "ja": "他のエリアが|どれほどのもんか|知らねーけど{…}|",
+  "fr": "Je ne sais pas ce que valent les autres régions…"
+ },
+ {
+  "id": "MJL04/MJL04_1B_001_001.bln#1",
+  "modele": "N2x13.DDS",
+  "voix": "MJL04_1B0020",
+  "ja": "オレ達をなめてかかると|いたい目にあうってことを|教えてやろうぜ{…}|",
+  "fr": "Mais montrons-leur qu'on ne nous prend pas de haut impunément…"
+ },
+ {
+  "id": "MJL04/MJL04_1B_001_001.bln#2",
+  "modele": "N2x10.DDS",
+  "voix": "MJL04_1B0030",
+  "ja": "相手をふりきれなくたって|あせることはねえんだぞ|",
+  "fr": "Même si tu ne le sèmes pas, pas de panique."
+ },
+ {
+  "id": "MJL04/MJL04_1B_001_001.bln#3",
+  "modele": "N2x10.DDS",
+  "voix": "MJL04_1B0040",
+  "ja": "自分のドラテクと|手塩にかけたクルマを|信じていけ{!}|",
+  "fr": "Fais confiance à ton pilotage et à la voiture que tu as préparée avec soin !"
+ },
+ {
+  "id": "MJL05/MJL05_1B_001_001.bln#0",
+  "modele": "K1x8.DDS",
+  "voix": "MJL05_1B0010",
+  "ja": "本当に来るのか？|プロジェクトＤ{…}|",
+  "fr": "Ils viennent vraiment ? Le Project D…"
+ },
+ {
+  "id": "MJL05/MJL05_1B_001_001.bln#1",
+  "modele": "N2x13.DDS",
+  "voix": "MJL05_1B0020",
+  "ja": "下りはオレがやるからさ{…}|上りの方はおまえの{0018ff13}􏼔に|まかせるよ淳郎|",
+  "fr": "Je prends la descente… La montée, je la laisse à ton 86, Atsuro."
+ },
+ {
+  "id": "MJL05/MJL05_1B_001_001.bln#2",
+  "modele": "N2x10.DDS",
+  "voix": "MJL05_1B0030",
+  "ja": "ああ{…}オレも|そのつもりだった{…}|",
+  "fr": "Ouais… C'est ce que je comptais faire…"
+ },
+ {
+  "id": "MJL05/MJL05_1B_001_001.bln#3",
+  "modele": "N2x13.DDS",
+  "voix": "MJL05_1B0040",
+  "ja": "相手をしてくれないか？|あんたとならクルマを早く|仕上げられる気がするんだ|",
+  "fr": "Tu veux bien m'affronter ? Avec toi, je sens que je finirai vite de régler ma voiture."
+ },
+ {
+  "id": "MJL05/MJL05_1B_001_001.bln#4",
+  "modele": "X1x5.DDS",
+  "voix": "NOVOICE",
+  "ja": "{…}頼むぜ{!}",
+  "fr": "…Je compte sur toi !"
+ },
+ {
+  "id": "MJL06/MJL06_1B_001_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "MJL06_1B0010",
+  "ja": "負けちまった{…}|ホントにすげーやつだぜ|",
+  "fr": "J'ai perdu… Ce type est vraiment balèze."
+ },
+ {
+  "id": "MJL06/MJL06_1B_001_001.bln#1",
+  "modele": "N1x11.DDS",
+  "voix": "MJL06_1B0020",
+  "ja": "おまえ{…}|このハチロクと|やる気なのか{!?}|",
+  "fr": "Toi… tu veux affronter cette 86 ?!"
+ },
+ {
+  "id": "MJL06/MJL06_1B_001_001.bln#2",
+  "modele": "N1x11.DDS",
+  "voix": "MJL06_1B0030",
+  "ja": "だったらひとつだけ|アドバイスしておく|",
+  "fr": "Alors, un seul conseil."
+ },
+ {
+  "id": "MJL06/MJL06_1B_001_001.bln#3",
+  "modele": "N2x13.DDS",
+  "voix": "MJL06_1B0040",
+  "ja": "いいか{…}|フタのない側溝の区間{…}|あそこは絶対イン開けないで|インベタで行け{!}|",
+  "fr": "Écoute… Dans la portion avec le caniveau sans grille… ne laisse surtout pas l'intérieur ouvert : colle à la corde !"
+ },
+ {
+  "id": "MJL06/MJL06_1B_001_001.bln#4",
+  "modele": "N2x7.DDS",
+  "voix": "MJL06_1B0050",
+  "ja": "それだけだ{…}|抜かれんなよ{!}|",
+  "fr": "C'est tout… Ne te fais pas doubler !"
+ },
+ {
+  "id": "MJL71/MJL71_1B_001_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "MJL71_1B0010",
+  "ja": "こいつら{…}|やるかもしれねえぞ{…}|淳郎{…}{!}|",
+  "fr": "Ces types… pourraient bien être forts… Atsuro… !"
+ },
+ {
+  "id": "MJL71/MJL71_1B_001_001.bln#1",
+  "modele": "N2x10.DDS",
+  "voix": "NOVOICE",
+  "ja": "オレ達|セブンスターリーフって|いうんだけど",
+  "fr": "Nous, on s'appelle les Seven Star Leaf."
+ },
+ {
+  "id": "MJL71/MJL71_1B_001_001.bln#2",
+  "modele": "N2x13.DDS",
+  "voix": "MJL71_1B0030",
+  "ja": "一応ここのコースをメインに|走ってるチームなんで|相手させてもらうよ{…}|",
+  "fr": "Ce tracé, c'est un peu notre terrain, alors on accepte le duel…"
+ },
+ {
+  "id": "MJL71/MJL71_1B_002_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "MJL71_1B0040",
+  "ja": "チーム結成して２年{…}|今までここを千本は|走りこんできたんだ{…}|",
+  "fr": "L'équipe existe depuis deux ans… On a dû passer ici un bon millier de fois…"
+ },
+ {
+  "id": "MJL71/MJL71_1B_002_001.bln#1",
+  "modele": "N2x10.DDS",
+  "voix": "MJL71_1B0050",
+  "ja": "無理についてくるなら|どうなっても知らねーぜ|",
+  "fr": "Si tu forces pour me suivre, je ne réponds de rien."
+ },
+ {
+  "id": "MJL71/MJL71_1B_002_001.bln#2",
+  "modele": "X1x11.DDS",
+  "voix": "NOVOICE",
+  "ja": "命が惜しけりゃひくんだな{!}",
+  "fr": "Si tu tiens à la vie, laisse tomber !"
+ },
+ {
+  "id": "MJL71/MJL71_1B_003_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "MJL71_1B0060",
+  "ja": "どれほどの実力か|しらねーが{…}|かんたんには負けねーぞ|",
+  "fr": "Je ne sais pas ce que tu vaux… mais je ne vais pas perdre facilement."
+ },
+ {
+  "id": "MJL71/MJL71_1B_003_001.bln#1",
+  "modele": "X1x11.DDS",
+  "voix": "MJL71_1B0070",
+  "ja": "見せてやるぜ{…}|４００馬力の|全開ヒルクライム{!}|",
+  "fr": "Regarde bien… Une montée à fond avec 400 chevaux !"
+ },
+ {
+  "id": "MYG01/MYG01_1B_001_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "MYG01_1B0010",
+  "ja": "ナイトキッズの中里だ{…}|そっちの名前は？|",
+  "fr": "Nakazato, des Night Kids… Et toi, c'est quoi ton nom ?"
+ },
+ {
+  "id": "MYG01/MYG01_1B_001_001.bln#1",
+  "modele": "N2x10.DDS",
+  "voix": "MYG01_1B0020",
+  "ja": "{…}覚えとくぞ　その名前|さっそく始めるとすっか|",
+  "fr": "…Je retiens ce nom. Bon, on commence."
+ },
+ {
+  "id": "MYG01/MYG01_1B_001_001.bln#2",
+  "modele": "X1x8.DDS",
+  "voix": "MYG01_1B0030",
+  "ja": "勝負は下り一本{!}|トコトンつっ走るぜ|",
+  "fr": "Un seul duel, en descente ! On va rouler à fond."
+ },
+ {
+  "id": "MYG01/MYG01_1B_001_001.bln#3",
+  "modele": "X2x7.DDS",
+  "voix": "NOVOICE",
+  "ja": "どこまでついて来れる{!?}",
+  "fr": "Jusqu'où tu pourras me suivre ?!"
+ },
+ {
+  "id": "MYG02/MYG02_1B_001_001.bln#0",
+  "modele": "N1x11.DDS",
+  "voix": "MYG02_1B0010",
+  "ja": "ナイトキッズに|入りたいって奴は|おまえか{…}？|",
+  "fr": "C'est toi qui veux entrer chez les Night Kids… ?"
+ },
+ {
+  "id": "MYG02/MYG02_1B_001_001.bln#1",
+  "modele": "N2x13.DDS",
+  "voix": "MYG02_1B0020",
+  "ja": "オレ達のルールで|勝負して勝てたら許可して|やってもいいけどなァ|",
+  "fr": "Si tu gagnes un duel avec nos règles, on veut bien t'accepter."
+ },
+ {
+  "id": "MYG02/MYG02_1B_001_001.bln#2",
+  "modele": "N2x10.DDS",
+  "voix": "MYG02_1B0030",
+  "ja": "たいしたことじゃねーさ{…}",
+  "fr": "Rien de bien méchant…"
+ },
+ {
+  "id": "MYG02/MYG02_1B_001_001.bln#3",
+  "modele": "K2x13.DDS",
+  "voix": "NOVOICE",
+  "ja": "ちょっとした小道具を使って|バトルを楽しくするための|ルールだ{…}|",
+  "fr": "Juste une règle avec un petit accessoire, pour pimenter le duel…"
+ },
+ {
+  "id": "MYG02/MYG02_1B_001_001.bln#4",
+  "modele": "N2x10.DDS",
+  "voix": "MYG02_1B0040",
+  "ja": "いきなりでこなせるほど|甘くねーぜ{…}|",
+  "fr": "Ce n'est pas si facile du premier coup…"
+ },
+ {
+  "id": "MYG02/MYG02_1B_001_001.bln#5",
+  "modele": "X1x11.DDS",
+  "voix": "NOVOICE",
+  "ja": "いくつコーナーをクリア|できるか見せてみろよ{!}",
+  "fr": "Voyons combien de virages tu passes !"
+ },
+ {
+  "id": "MYG03/MYG03_1B_001_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "MYG03_1B0010",
+  "ja": "ヨォ{…}誰かと思えば|新しいメンバーってのは|おまえだったのか|",
+  "fr": "Tiens… Alors c'est toi, le nouveau membre."
+ },
+ {
+  "id": "MYG03/MYG03_1B_001_001.bln#1",
+  "modele": "N2x10.DDS",
+  "voix": "MYG03_1B0020",
+  "ja": "慎吾がうれしそうに|誉めちぎっていたぜ|",
+  "fr": "Shingo n'arrêtait pas de chanter tes louanges."
+ },
+ {
+  "id": "MYG03/MYG03_1B_001_001.bln#2",
+  "modele": "N2x13.DDS",
+  "voix": "MYG03_1B0030",
+  "ja": "オレも興味あるんだ|どうすればそれほどの技術が|身につくのか{…}|",
+  "fr": "Moi aussi, je me demande comment on acquiert une telle technique…"
+ },
+ {
+  "id": "MYG03/MYG03_1B_001_001.bln#3",
+  "modele": "N2x10.DDS",
+  "voix": "MYG03_1B0040",
+  "ja": "あっちこっちで|バトルをしかけてみな",
+  "fr": "Va défier des pilotes un peu partout."
+ },
+ {
+  "id": "MYG03/MYG03_1B_001_001.bln#4",
+  "modele": "X1x8.DDS",
+  "voix": "NOVOICE",
+  "ja": "見せてもらうぜ{…}|速さの秘密を{!}",
+  "fr": "Montre-moi… le secret de ta vitesse !"
+ },
+ {
+  "id": "MYG04/MYG04_1B_001_001.bln#0",
+  "modele": "X1x5.DDS",
+  "voix": "MYG04_1B0010",
+  "ja": "ああっ|",
+  "fr": "Aaah !"
+ },
+ {
+  "id": "MYG04/MYG04_1B_001_002.bln#0",
+  "modele": "X1x8.DDS",
+  "voix": "MYG04_1B0030",
+  "ja": "なんてことしやがる{!}|",
+  "fr": "Qu'est-ce que tu fais ?!"
+ },
+ {
+  "id": "MYG04/MYG04_1B_001_002.bln#1",
+  "modele": "N2x10.DDS",
+  "voix": "MYG04_1B0040",
+  "ja": "負けた奴が何を言っても|むなしいもんだなァ|",
+  "fr": "Ce que dit un perdant ne vaut pas grand-chose…"
+ },
+ {
+  "id": "MYG04/MYG04_1B_001_002.bln#2",
+  "modele": "N2x10.DDS",
+  "voix": "MYG04_1B0050",
+  "ja": "へっ{…}少しは歯ごたえが|ありそうだな|",
+  "fr": "Heh… Toi, tu as l'air d'avoir du répondant."
+ },
+ {
+  "id": "MYG04/MYG04_1B_001_002.bln#3",
+  "modele": "N1x11.DDS",
+  "voix": "MYG04_1B0060",
+  "ja": "いつでも好きな|タイミングで出な{…}|",
+  "fr": "Lance-toi quand tu veux…"
+ },
+ {
+  "id": "MYG04/MYG04_1B_001_002.bln#4",
+  "modele": "X1x8.DDS",
+  "voix": "NOVOICE",
+  "ja": "相手になってやるぜ{!}",
+  "fr": "Je serai ton adversaire !"
+ },
+ {
+  "id": "MYG05/MYG05_1B_001_001.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "MYG05_1B0010",
+  "ja": "どうする？　アニキ|こいつにタイムトライアル|やらせてみるか{…}？|",
+  "fr": "Qu'est-ce qu'on fait, Aniki ? On lui fait faire un contre-la-montre… ?"
+ },
+ {
+  "id": "MYG05/MYG05_1B_001_001.bln#1",
+  "modele": "N2x10.DDS",
+  "voix": "MYG05_1B0020",
+  "ja": "そうだな{…}|それもおもしろいかも|しれない{…}|",
+  "fr": "Oui… Ça pourrait être intéressant…"
+ },
+ {
+  "id": "MYG05/MYG05_1B_001_001.bln#2",
+  "modele": "N2x10.DDS",
+  "voix": "MYG05_1B0030",
+  "ja": "おまえほどのウデがあれば",
+  "fr": "Avec ton niveau,"
+ },
+ {
+  "id": "MYG05/MYG05_1B_001_001.bln#3",
+  "modele": "K2x13.DDS",
+  "voix": "NOVOICE",
+  "ja": "ギャラリーサービスには|もってこいだ|",
+  "fr": "tu es parfait pour faire le spectacle."
+ },
+ {
+  "id": "MYG05/MYG05_1B_001_001.bln#4",
+  "modele": "N2x13.DDS",
+  "voix": "MYG05_1B0040",
+  "ja": "レッドサンズとして|満足できるような結果を|期待してるぜ{…}|",
+  "fr": "J'attends un résultat digne des Red Suns…"
+ },
+ {
+  "id": "MYG71/MYG71_1B_001_001.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "MYG71_1B0010",
+  "ja": "オレは別におまえと組みたくて|組んでるわけじゃねえからな|",
+  "fr": "C'est pas par plaisir que je fais équipe avec toi."
+ },
+ {
+  "id": "MYG71/MYG71_1B_001_001.bln#1",
+  "modele": "N2x10.DDS",
+  "voix": "MYG71_1B0020",
+  "ja": "いいか{…}|そこんとこカン違いすんなよ|",
+  "fr": "Compris… ? Va pas te faire d'idées."
+ },
+ {
+  "id": "MYG71/MYG71_1B_001_001.bln#2",
+  "modele": "N2x10.DDS",
+  "voix": "MYG71_1B0030",
+  "ja": "{…}相変わらず|気にくわねーヤローだぜ|",
+  "fr": "…Toujours aussi insupportable, celui-là."
+ },
+ {
+  "id": "MYG71/MYG71_1B_002_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "MYG71_1B0060",
+  "ja": "負けらんねえ{…}|ここはオレ達の地元だぜ|",
+  "fr": "On ne peut pas perdre… On est chez nous ici."
+ },
+ {
+  "id": "MYG71/MYG71_1B_002_001.bln#1",
+  "modele": "X2x7.DDS",
+  "voix": "MYG71_1B0070",
+  "ja": "このバトル絶対勝つぞ{…}{!}|得意の上りで決めてやる{!}|",
+  "fr": "Ce duel, on le gagne… ! Je vais trancher dans la montée, mon point fort !"
+ },
+ {
+  "id": "MYG71/MYG71_1B_003_001.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "MYG71_1B0080",
+  "ja": "不本意ながら{…}|ナイトキッズっていう|チームが初めてひとつに|まとまったんだ{…}|",
+  "fr": "À contrecœur… mais pour la première fois, les Night Kids sont soudés…"
+ },
+ {
+  "id": "MYG71/MYG71_1B_003_001.bln#1",
+  "modele": "X3x10.DDS",
+  "voix": "MYG71_1B0090",
+  "ja": "妙義最速の|プライドにかけて{…}|下りでぜったい|負けやしねえ{!}|",
+  "fr": "Sur l'honneur du plus rapide de Myogi… je ne perdrai pas en descente !"
+ },
+ {
+  "id": "NGO01/NGO01_1B_001_001.bln#0",
+  "modele": "N1x11.DDS",
+  "voix": "NGO01_1B0010",
+  "ja": "今日はいろは坂での|借りを返しにきたぜ|",
+  "fr": "Je viens prendre ma revanche d'Irohazaka."
+ },
+ {
+  "id": "NGO01/NGO01_1B_001_001.bln#1",
+  "modele": "K2x13.DDS",
+  "voix": "NGO01_1B0020",
+  "ja": "そのクルマもおまえも|進化していると思うが{…}|",
+  "fr": "Ta voiture et toi avez dû progresser…"
+ },
+ {
+  "id": "NGO01/NGO01_1B_001_001.bln#2",
+  "modele": "N2x10.DDS",
+  "voix": "NGO01_1B0030",
+  "ja": "今のオレにとっては|ミステリアスなもの|なんかじゃない{…}|",
+  "fr": "mais pour moi, vous n'avez plus rien de mystérieux…"
+ },
+ {
+  "id": "NGO01/NGO01_1B_001_001.bln#3",
+  "modele": "X1x8.DDS",
+  "voix": "NGO01_1B0040",
+  "ja": "今度こそ|引導を渡してやるぜ{!}|",
+  "fr": "Cette fois, je vais t'achever !"
+ },
+ {
+  "id": "NGO02/NGO02_1B_001_001.bln#0",
+  "modele": "N3x13.DDS",
+  "voix": "NGO02_1B0010",
+  "ja": "まさかおまえと|チームメイトになるなんてな|皆川さんが認めたその実力|さっそく発揮してもらおうか|",
+  "fr": "Qui aurait cru qu'on serait coéquipiers… Montre-moi vite le talent que Minagawa-san a reconnu."
+ },
+ {
+  "id": "NGO02/NGO02_1B_001_001.bln#1",
+  "modele": "N2x10.DDS",
+  "voix": "NGO02_1B0020",
+  "ja": "こうした超低速ステージ|攻略の基本はひたすらミスを|しないことだ|",
+  "fr": "Sur un tracé aussi lent, la base, c'est de ne faire aucune erreur."
+ },
+ {
+  "id": "NGO02/NGO02_1B_001_001.bln#2",
+  "modele": "K2x13.DDS",
+  "voix": "NGO02_1B0030",
+  "ja": "重箱のすみをつつくように|タイムをけずり落としていく|地味な作業さ{…}|",
+  "fr": "Un travail ingrat : grappiller du temps dans les moindres recoins…"
+ },
+ {
+  "id": "NGO02/NGO02_1B_001_001.bln#3",
+  "modele": "N2x13.DDS",
+  "voix": "NGO02_1B0040",
+  "ja": "時計という名の絶対神が|支配するシビアな世界に{…}|どこまで攻めきれるかな？|",
+  "fr": "Dans ce monde impitoyable régi par ce dieu absolu qu'est le chrono… jusqu'où iras-tu ?"
+ },
+ {
+  "id": "NGO03/NGO03_1B_001_001.bln#0",
+  "modele": "M3x10.DDS",
+  "voix": "NGO03_1B0010",
+  "ja": "意外と{…}|こしゃくだな{…}|牽制してやがる|",
+  "fr": "Pas mal… Il est malin… Il me surveille."
+ },
+ {
+  "id": "NGO03/NGO03_1B_001_001.bln#1",
+  "modele": "M3x10.DDS",
+  "voix": "NGO03_1B0020",
+  "ja": "けど忘れてもらっちゃ|ムカつくぜ{…}|",
+  "fr": "Mais il oublie un détail, et ça m'énerve…"
+ },
+ {
+  "id": "NGO03/NGO03_1B_001_001.bln#2",
+  "modele": "M2x12.DDS",
+  "voix": "NGO03_1B0030",
+  "ja": "オレはスピードで|メシを食っているという|事実を{…}|",
+  "fr": "La vitesse, c'est mon gagne-pain…"
+ },
+ {
+  "id": "NGO03/NGO03_1B_001_001.bln#3",
+  "modele": "X1x8.DDS",
+  "voix": "NGO03_1B0040",
+  "ja": "来てみろや{!}|どっからでもォ{!}|",
+  "fr": "Viens ! D'où tu veux !"
+ },
+ {
+  "id": "NGO04/NGO04_1B_001_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "NGO04_1B0010",
+  "ja": "ここんとこ死神さんが|チラホラと出没してる|らしいですな{…}|",
+  "fr": "Il paraît que le Dieu de la mort rôde dans le coin ces temps-ci…"
+ },
+ {
+  "id": "NGO04/NGO04_1B_001_001.bln#1",
+  "modele": "N2x13.DDS",
+  "voix": "NGO04_1B0020",
+  "ja": "今はよけいなストレスを|かかえないで自分の仕事に|集中したいんだ{…}|ちがうか　久保さん？|",
+  "fr": "Pour l'instant, je veux me concentrer sur mon travail sans stress inutile… Pas vrai, Kubo-san ?"
+ },
+ {
+  "id": "NGO04/NGO04_1B_001_001.bln#2",
+  "modele": "N3x10.DDS",
+  "voix": "NGO04_1B0030",
+  "ja": "{…}見ろよ|今回の決戦にむけて|かなりいじってきたの|かもしれないぜ{…}|",
+  "fr": "…Regarde. Ils ont dû pas mal modifier leur voiture pour ce duel décisif…"
+ },
+ {
+  "id": "NGO04/NGO04_1B_001_001.bln#3",
+  "modele": "N2x10.DDS",
+  "voix": "NGO04_1B0040",
+  "ja": "こっちだって何が何でも|勝つつもりで|準備をしてきたんだ{…}",
+  "fr": "Nous aussi, on s'est préparés pour gagner coûte que coûte…"
+ },
+ {
+  "id": "NGO04/NGO04_1B_001_001.bln#4",
+  "modele": "X1x11.DDS",
+  "voix": "NOVOICE",
+  "ja": "オレは絶対に負けない{!}",
+  "fr": "Je ne perdrai pas !"
+ },
+ {
+  "id": "NGO71/NGO71_1B_001_001.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "NGO71_1B0010",
+  "ja": "さすがに北関東を|勝ち抜いてきただけのことは|あるみたいですよ{…}|皆川さん|",
+  "fr": "Ils n'ont pas gagné tout le nord du Kanto par hasard, on dirait… Minagawa-san."
+ },
+ {
+  "id": "NGO71/NGO71_1B_001_001.bln#1",
+  "modele": "N3x10.DDS",
+  "voix": "NGO71_1B0020",
+  "ja": "同感だが{…}|オレ達の担当する|第二防衛ラインで|すべては終わる{…}|",
+  "fr": "D'accord… mais tout s'arrêtera à notre deuxième ligne de défense…"
+ },
+ {
+  "id": "NGO71/NGO71_1B_001_001.bln#2",
+  "modele": "N1x11.DDS",
+  "voix": "NGO71_1B0030",
+  "ja": "悪いがここまでだ{…}|",
+  "fr": "Désolé, c'est terminé pour toi…"
+ },
+ {
+  "id": "NGO71/NGO71_1B_002_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "NGO71_1B0040",
+  "ja": "しょせんシロウトには|クルマの限界は|引き出せていない{…}|",
+  "fr": "Un amateur ne tire jamais le maximum de sa voiture…"
+ },
+ {
+  "id": "NGO71/NGO71_1B_002_001.bln#1",
+  "modele": "X1x8.DDS",
+  "voix": "NGO71_1B0050",
+  "ja": "完膚なきまでに|たたきのめしてやる{!}|",
+  "fr": "Je vais l'écraser sans pitié !"
+ },
+ {
+  "id": "NGO71/NGO71_1B_003_001.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "NGO71_1B0060",
+  "ja": "何かをたくらんでいるんだろ{…}|オレにはわかるんだ{…}|",
+  "fr": "Tu prépares quelque chose… Je le sens…"
+ },
+ {
+  "id": "NGO71/NGO71_1B_003_001.bln#1",
+  "modele": "X1x8.DDS",
+  "voix": "NGO71_1B0070",
+  "ja": "どんな勝負だろうと|うけてたつぜ{!}|",
+  "fr": "Quel que soit le duel, je relève le défi !"
+ },
+ {
+  "id": "NNM01/NNM01_1B_001_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "NNM01_1B0010",
+  "ja": "大宮さん{…}|こいつが例の走り屋ですよ|",
+  "fr": "Omiya-san… C'est lui, le fameux pilote."
+ },
+ {
+  "id": "NNM01/NNM01_1B_001_001.bln#2",
+  "modele": "N2x10.DDS",
+  "voix": "NNM01_1B0030",
+  "ja": "インチキくさいにおいが|プンプンするけどなァ{…}|",
+  "fr": "Ça sent l'arnaque à plein nez…"
+ },
+ {
+  "id": "NNM01/NNM01_1B_001_001.bln#3",
+  "modele": "X1x11.DDS",
+  "voix": "NNM01_1B0040",
+  "ja": "神奈川で通用するかどうかは|オレが見定めてやる{…}{!}|",
+  "fr": "C'est moi qui vais juger s'il tient la route à Kanagawa… !"
+ },
+ {
+  "id": "NNM02/NNM02_1B_001_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "NNM02_1B0010",
+  "ja": "公道のバトルってやつは|絶対有利だと思える時ほど|オレはイヤだね{…}|",
+  "fr": "Sur route ouverte, c'est quand je me sens sûr de gagner que j'ai le plus peur…"
+ },
+ {
+  "id": "NNM02/NNM02_1B_001_001.bln#1",
+  "modele": "K2x13.DDS",
+  "voix": "NNM02_1B0020",
+  "ja": "何が起こるのか終わって|みるまでわからないのが|峠というステージの|恐ろしさだからな{…}|",
+  "fr": "En montagne, on ne sait jamais ce qui peut arriver avant la fin. C'est ça qui est terrifiant…"
+ },
+ {
+  "id": "NNM02/NNM02_1B_001_001.bln#2",
+  "modele": "N2x13.DDS",
+  "voix": "NNM02_1B0030",
+  "ja": "いいか{…}|ドライブするのはおまえだけど|これはチーム全員の戦いだ{!}|",
+  "fr": "Écoute… C'est toi qui conduis, mais c'est le combat de toute l'équipe !"
+ },
+ {
+  "id": "NNM02/NNM02_1B_001_001.bln#3",
+  "modele": "N1x11.DDS",
+  "voix": "NNM02_1B0040",
+  "ja": "オレたちが全力で|サポートするからな{…}{!}|",
+  "fr": "On te soutient à fond… !"
+ },
+ {
+  "id": "NNM02/NNM02_1B_001_001.bln#4",
+  "modele": "X1x8.DDS",
+  "voix": "NOVOICE",
+  "ja": "勝とうぜえ{!}",
+  "fr": "On va gagner !"
+ },
+ {
+  "id": "NNM03/NNM03_1B_001_001.bln#0",
+  "modele": "N1x11.DDS",
+  "voix": "NNM03_1B0010",
+  "ja": "よう{…}ゼロのにいさん|今日はよろしく頼むぜ|",
+  "fr": "Salut… monsieur Zero. Content de courir avec toi aujourd'hui."
+ },
+ {
+  "id": "NNM03/NNM03_1B_001_001.bln#1",
+  "modele": "N2x10.DDS",
+  "voix": "NNM03_1B0020",
+  "ja": "２４６の熱血アニキ|こいつはどんな|ドライバーだい？|",
+  "fr": "Grand frère passionné du 246, quel genre de pilote est-ce ?"
+ },
+ {
+  "id": "NNM03/NNM03_1B_001_001.bln#2",
+  "modele": "N2x13.DDS",
+  "voix": "NNM03_1B0030",
+  "ja": "まるでブラックホール{…}|なんでも貪欲に吸収する|スペースの広さがある{…}|それこそが本質だ|",
+  "fr": "Un vrai trou noir… Il absorbe tout avec avidité, il a une place immense en lui… C'est ça, sa nature."
+ },
+ {
+  "id": "NNM03/NNM03_1B_001_001.bln#3",
+  "modele": "N1x8.DDS",
+  "voix": "NNM03_1B0040",
+  "ja": "ほーお{…}|絶賛じゃないか|",
+  "fr": "Oh ? Tu ne taris pas d'éloges…"
+ },
+ {
+  "id": "NNM03/NNM03_1B_001_001.bln#5",
+  "modele": "X1x8.DDS",
+  "voix": "NNM03_1B0050",
+  "ja": "そろそろ時間だな{…}|始めよう{…}{!}|",
+  "fr": "C'est l'heure… On y va… !"
+ },
+ {
+  "id": "NNM04/NNM04_1B_001_001.bln#1",
+  "modele": "N2x13.DDS",
+  "voix": "NNM04_1B0010",
+  "ja": "新入りか|小柏からウワサは聞いてるぜ|速いんだってな|",
+  "fr": "Le nouveau, hein ? Kogashiwa m'a parlé de toi. Il paraît que t'es rapide."
+ },
+ {
+  "id": "NNM04/NNM04_1B_001_001.bln#2",
+  "modele": "N2x13.DDS",
+  "voix": "NNM04_1B0020",
+  "ja": "２４６の小早川あたりなら{…}|足さえキチッと決めてあれば|それだけで十分だろう|",
+  "fr": "Contre Kobayakawa du 246… des suspensions bien réglées suffiront…"
+ },
+ {
+  "id": "NNM04/NNM04_1B_001_001.bln#3",
+  "modele": "N2x13.DDS",
+  "voix": "NNM04_1B0030",
+  "ja": "単なるスピード自慢の|走り屋じゃないってことを|証明してみろや{!}|",
+  "fr": "Prouve que tu n'es pas qu'un frimeur qui ne sait que foncer !"
+ },
+ {
+  "id": "NNM04/NNM04_1B_001_001.bln#4",
+  "modele": "N3x13.DDS",
+  "voix": "NOVOICE",
+  "ja": "あんたはいいドライバーだと|思うが{…}|すなおに認める気には|ならないね{…}",
+  "fr": "Tu es un bon pilote, je crois… mais je n'ai pas envie de l'admettre…"
+ },
+ {
+  "id": "NNM04/NNM04_1B_001_001.bln#5",
+  "modele": "N2x10.DDS",
+  "voix": "NNM04_1B0050",
+  "ja": "そっちのハラは読めてるんだ{…}|",
+  "fr": "Je vois clair dans ton jeu…"
+ },
+ {
+  "id": "NNM04/NNM04_1B_001_001.bln#6",
+  "modele": "X1x11.DDS",
+  "voix": "NOVOICE",
+  "ja": "瞬発力ならどんなクルマにも|エボは負けないぜ{!}",
+  "fr": "Pour la reprise, mon Evo ne craint aucune voiture !"
+ },
+ {
+  "id": "NNM05/NNM05_1B_001_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "NNM05_1B0010",
+  "ja": "死神ＧＴ‐Ｒ{…}|峠のルールをこわす|存在はだんじて許さん|",
+  "fr": "La GT-R du Dieu de la mort… Je ne tolérerai jamais qu'on piétine les règles de la montagne."
+ },
+ {
+  "id": "NNM05/NNM05_1B_001_001.bln#1",
+  "modele": "N2x10.DDS",
+  "voix": "NNM05_1B0020",
+  "ja": "ああいった負の感情は|ドライバーを正しくは|導かないものなんだ{…}|",
+  "fr": "Ce genre de sentiment négatif ne mène jamais un pilote sur la bonne voie…"
+ },
+ {
+  "id": "NNM05/NNM05_1B_001_001.bln#2",
+  "modele": "N1x11.DDS",
+  "voix": "NNM05_1B0030",
+  "ja": "おまえにとって|走ることとは何だ{…}？|",
+  "fr": "Pour toi, que signifie rouler… ?"
+ },
+ {
+  "id": "NNM05/NNM05_1B_001_001.bln#3",
+  "modele": "N3x10.DDS",
+  "voix": "NNM05_1B0040",
+  "ja": "{…}いや|その答えは走りで|確かめさせて|もらうとしよう{…}{!}|",
+  "fr": "…Non. Ta réponse, je la verrai à ton pilotage… !"
+ },
+ {
+  "id": "NNM06/NNM06_1B_001_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "NNM06_1B0010",
+  "ja": "おまえがゼロの理論を|どれだけ実践できるように|なったのか{…}|",
+  "fr": "Jusqu'où arrives-tu à appliquer la théorie du Zero…"
+ },
+ {
+  "id": "NNM06/NNM06_1B_001_001.bln#1",
+  "modele": "N2x7.DDS",
+  "voix": "NNM06_1B0020",
+  "ja": "それが試される|最高の舞台だぜ|",
+  "fr": "voilà le meilleur endroit pour le vérifier."
+ },
+ {
+  "id": "NNM06/NNM06_1B_001_001.bln#2",
+  "modele": "K2x13.DDS",
+  "voix": "NNM06_1B0030",
+  "ja": "いいか{…}|怖いと感じたら|アクセルを抜いて|冷静さをとりもどせ{…}|",
+  "fr": "Écoute… Si tu as peur, lâche l'accélérateur et retrouve ton calme…"
+ },
+ {
+  "id": "NNM06/NNM06_1B_001_001.bln#3",
+  "modele": "N2x13.DDS",
+  "voix": "NNM06_1B0040",
+  "ja": "戦うべきはバトルを|している相手ではなく|自分の心に住んでいる|弱い自分なんだ{…}{!}|",
+  "fr": "Ton vrai adversaire n'est pas celui d'en face, mais la faiblesse qui vit dans ton cœur… !"
+ },
+ {
+  "id": "NNM07/NNM07_1B_001_001.bln#0",
+  "modele": "N1x11.DDS",
+  "voix": "NNM07_1B0010",
+  "ja": "奥山のクルマの戦闘力は|たいしたもんや{…}|",
+  "fr": "La voiture d'Okuyama est vraiment redoutable…"
+ },
+ {
+  "id": "NNM07/NNM07_1B_001_001.bln#1",
+  "modele": "N2x13.DDS",
+  "voix": "NNM07_1B0020",
+  "ja": "ドライコンディションでの|対決ならば{…}|多少苦しいバトルに|なるやろう{…}|",
+  "fr": "Sur le sec… ce sera un duel un peu difficile…"
+ },
+ {
+  "id": "NNM07/NNM07_1B_001_001.bln#2",
+  "modele": "N3x10.DDS",
+  "voix": "NNM07_1B0030",
+  "ja": "おっと{…}|元スパイラルの|あんたには言うまでも|ありませんでしたな{…}|",
+  "fr": "Oh… Pas besoin de vous le dire, à vous, l'ancien de Spiral…"
+ },
+ {
+  "id": "NNM07/NNM07_1B_001_001.bln#4",
+  "modele": "N1x8.DDS",
+  "voix": "NNM07_1B0040",
+  "ja": "やる気かよ{…}|このオレと|",
+  "fr": "Tu veux te battre… contre moi ?"
+ },
+ {
+  "id": "NNM07/NNM07_1B_001_001.bln#5",
+  "modele": "N1x11.DDS",
+  "voix": "NNM07_1B0050",
+  "ja": "足元すくわれるような|マネはしねえ{…}",
+  "fr": "Je ne me ferai pas avoir bêtement…"
+ },
+ {
+  "id": "NNM07/NNM07_1B_001_001.bln#6",
+  "modele": "X2x7.DDS",
+  "voix": "NOVOICE",
+  "ja": "アクセルを踏みこむだけで|オレの勝ちは決まりだ{!}",
+  "fr": "Il me suffit d'appuyer sur l'accélérateur pour gagner !"
+ },
+ {
+  "id": "NNM71/NNM71_1B_001_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "NNM71_1B0010",
+  "ja": "つまんねーことが|多すぎる世の中だけど|今日だけはお祭りだ|",
+  "fr": "Le monde est plein de trucs ennuyeux, mais aujourd'hui, c'est la fête."
+ },
+ {
+  "id": "NNM71/NNM71_1B_001_001.bln#1",
+  "modele": "X1x5.DDS",
+  "voix": "NNM71_1B0020",
+  "ja": "勝とうぜえ|小早川っ{!}|",
+  "fr": "On va gagner, Kobayakawa !"
+ },
+ {
+  "id": "NNM71/NNM71_1B_002_001.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "NNM71_1B0030",
+  "ja": "ドライブするのは|オレ達だけど|これはチーム全員の戦いだ|",
+  "fr": "C'est nous qui conduisons, mais c'est le combat de toute l'équipe."
+ },
+ {
+  "id": "NNM71/NNM71_1B_002_001.bln#1",
+  "modele": "X1x11.DDS",
+  "voix": "NNM71_1B0040",
+  "ja": "チーム２４６は|小細工なしでうけて立つ{!}|",
+  "fr": "La Team 246 relève le défi, sans coups tordus !"
+ },
+ {
+  "id": "NNM71/NNM71_1B_003_001.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "NNM71_1B0050",
+  "ja": "いいドライバーだと思うが{…}|オレと比べて特に|すぐれているとも思えねえ{…}|",
+  "fr": "C'est un bon pilote… mais je ne le trouve pas meilleur que moi…"
+ },
+ {
+  "id": "NNM71/NNM71_1B_003_001.bln#1",
+  "modele": "X2x7.DDS",
+  "voix": "NNM71_1B0060",
+  "ja": "だったらオレが負ける|わけにはいかねえだろ{!}|",
+  "fr": "Alors je ne peux pas perdre !"
+ },
+ {
+  "id": "NNM72/NNM72_1B_001_001.bln#0",
+  "modele": "N1x11.DDS",
+  "voix": "NNM72_1B0010",
+  "ja": "まったくハラ立たしいぜ|今日の雨は{…}|",
+  "fr": "Elle m'énerve, cette pluie aujourd'hui…"
+ },
+ {
+  "id": "NNM72/NNM72_1B_001_001.bln#1",
+  "modele": "N2x7.DDS",
+  "voix": "NNM72_1B0020",
+  "ja": "池田は例によって|瞑想中かよ{…}|",
+  "fr": "Ikeda médite encore, comme d'habitude…"
+ },
+ {
+  "id": "NNM72/NNM72_1B_002_001.bln#0",
+  "modele": "N1x8.DDS",
+  "voix": "NNM72_1B0030",
+  "ja": "もう時間か{…}|",
+  "fr": "Déjà l'heure…"
+ },
+ {
+  "id": "NNM72/NNM72_1B_003_001.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "NNM72_1B0040",
+  "ja": "あいにくのコンディションだが|こればかりはしかたないからな{…}|",
+  "fr": "Conditions pas idéales, mais on n'y peut rien…"
+ },
+ {
+  "id": "NNM72/NNM72_1B_003_001.bln#1",
+  "modele": "N1x8.DDS",
+  "voix": "NNM72_1B0050",
+  "ja": "始めよう{…}{!}|",
+  "fr": "Allons-y… !"
+ },
+ {
+  "id": "NNM72/NNM72_1B_004_001.bln#0",
+  "modele": "N1x11.DDS",
+  "voix": "NNM72_1B0060",
+  "ja": "負けない走りを|つづけていれば|最後には勝てる|",
+  "fr": "Si je continue à rouler sans faute, je finirai par gagner."
+ },
+ {
+  "id": "NNM72/NNM72_1B_004_001.bln#1",
+  "modele": "X2x7.DDS",
+  "voix": "NNM72_1B0070",
+  "ja": "そこまでのクルマに{…}|仕上げてあるんだ{!}|",
+  "fr": "C'est pour ça que j'ai préparé ma voiture… !"
+ },
+ {
+  "id": "SDM01/SDM01_1B_001_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "SDM01_1B0010",
+  "ja": "ここはクセのある|コーナーばっかりだよ|",
+  "fr": "Ici, il n'y a que des virages traîtres."
+ },
+ {
+  "id": "SDM01/SDM01_1B_001_001.bln#1",
+  "modele": "N2x10.DDS",
+  "voix": "SDM01_1B0020",
+  "ja": "他から来たヒトが|あたしらと同じペースで|走れるかな？|",
+  "fr": "Quelqu'un d'ailleurs pourrait-il rouler à notre rythme ?"
+ },
+ {
+  "id": "SDM01/SDM01_1B_001_001.bln#2",
+  "modele": "N3x10.DDS",
+  "voix": "SDM01_1B0030",
+  "ja": "はじめて走るコースでも|短い時間で適応できる|方法があるのかもな{…}|",
+  "fr": "Peut-être qu'il sait s'adapter vite, même sur un tracé inconnu…"
+ },
+ {
+  "id": "SDM01/SDM01_1B_001_001.bln#3",
+  "modele": "N2x13.DDS",
+  "voix": "SDM01_1B0040",
+  "ja": "どう攻略するつもりなのか|オレが相手になって|見とどけさせてもらうよ|",
+  "fr": "Je serai ton adversaire, pour voir comment tu comptes t'y prendre."
+ },
+ {
+  "id": "SDM02/SDM02_1B_001_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "SDM02_1B0010",
+  "ja": "延彦{…}おねがいがあるの|やりたいようにやらせて|",
+  "fr": "Nobuhiko… J'ai une faveur à te demander. Laisse-moi faire à ma façon."
+ },
+ {
+  "id": "SDM02/SDM02_1B_001_001.bln#1",
+  "modele": "N1x5.DDS",
+  "voix": "NOVOICE",
+  "ja": "恭子{…}",
+  "fr": "Kyoko…"
+ },
+ {
+  "id": "SDM02/SDM02_1B_001_001.bln#2",
+  "modele": "N2x10.DDS",
+  "voix": "SDM02_1B0020",
+  "ja": "わかったよ{…}|自分が思うとおりに|やればいいさ{…}|",
+  "fr": "D'accord… Fais comme tu le sens…"
+ },
+ {
+  "id": "SDM02/SDM02_1B_001_001.bln#3",
+  "modele": "N2x10.DDS",
+  "voix": "SDM02_1B0030",
+  "ja": "あたし{…}自分を|おさえきれないくらい|ワクワクしてるよ{…}",
+  "fr": "Je… suis tellement excitée que je n'arrive plus à me retenir…"
+ },
+ {
+  "id": "SDM02/SDM02_1B_001_001.bln#4",
+  "modele": "X1x8.DDS",
+  "voix": "NOVOICE",
+  "ja": "さあ　はじめよう{!}|",
+  "fr": "Allez, on commence !"
+ },
+ {
+  "id": "SDM03/SDM03_1B_001_001.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "SDM03_1B0010",
+  "ja": "まってたぜ{…}|チームに入ってもらって|すぐで悪いが|力を貸してくれないか？|",
+  "fr": "Je t'attendais… Désolé, tu viens d'entrer dans l'équipe, mais tu veux bien nous aider ?"
+ },
+ {
+  "id": "SDM03/SDM03_1B_001_001.bln#1",
+  "modele": "N2x13.DDS",
+  "voix": "SDM03_1B0020",
+  "ja": "プロジェクトＤとの|埼玉決戦に勝つためには|いろんな走行データの|サンプルが必要なんだ{…}|",
+  "fr": "Pour gagner le duel de Saitama contre le Project D, il nous faut toutes sortes de données de course…"
+ },
+ {
+  "id": "SDM03/SDM03_1B_001_001.bln#2",
+  "modele": "N2x7.DDS",
+  "voix": "SDM03_1B0030",
+  "ja": "ありがとう{…}",
+  "fr": "Merci…"
+ },
+ {
+  "id": "SDM03/SDM03_1B_001_001.bln#3",
+  "modele": "X1x11.DDS",
+  "voix": "NOVOICE",
+  "ja": "止めてみせるぜ{…}|プロジェクトＤを{!}",
+  "fr": "On va l'arrêter… le Project D !"
+ },
+ {
+  "id": "SDM04/SDM04_1B_001_001.bln#0",
+  "modele": "N1x11.DDS",
+  "voix": "SDM04_1B0010",
+  "ja": "よォー|待ってたぜ|首をながくしてさ|",
+  "fr": "Ah, te voilà ! Je t'attendais avec impatience."
+ },
+ {
+  "id": "SDM04/SDM04_1B_001_001.bln#1",
+  "modele": "N2x10.DDS",
+  "voix": "SDM04_1B0020",
+  "ja": "今日はちょっと|オレにつきあってもらうぜ|",
+  "fr": "Aujourd'hui, tu vas m'accompagner un peu."
+ },
+ {
+  "id": "SDM04/SDM04_1B_001_001.bln#2",
+  "modele": "N2x10.DDS",
+  "voix": "SDM04_1B0030",
+  "ja": "本番まで日があるからな{…}|慣らしがてら|遠征しようと思うんだ|",
+  "fr": "Il reste du temps avant le grand jour… Je pensais partir en expédition pour me roder."
+ },
+ {
+  "id": "SDM04/SDM04_1B_001_001.bln#3",
+  "modele": "X1x11.DDS",
+  "voix": "SDM04_1B0040",
+  "ja": "地元の走り屋相手に|ストリートファイトと|シャレこもうぜ{!}|",
+  "fr": "On va s'offrir un combat de rue contre les pilotes du coin !"
+ },
+ {
+  "id": "SDM05/SDM05_1B_001_001.bln#0",
+  "modele": "N1x8.DDS",
+  "voix": "SDM05_1B0010",
+  "ja": "ちーす{…}|悪いな　雨の中|",
+  "fr": "Salut… Désolé, sous la pluie."
+ },
+ {
+  "id": "SDM05/SDM05_1B_001_001.bln#1",
+  "modele": "N2x13.DDS",
+  "voix": "SDM05_1B0020",
+  "ja": "渉にのせられちまって|プロジェクトＤとやることに|なったけどさ{…}|",
+  "fr": "Wataru m'a embobiné, et me voilà à affronter le Project D…"
+ },
+ {
+  "id": "SDM05/SDM05_1B_001_001.bln#2",
+  "modele": "N2x13.DDS",
+  "voix": "SDM05_1B0030",
+  "ja": "オレはラリーストだからよ|専門じゃないっていうか{…}|抜いたり抜かれたりの|かけひきにはうとい{…}|",
+  "fr": "Moi, je suis pilote de rallye… Les dépassements et la tactique de duel, c'est pas trop mon truc…"
+ },
+ {
+  "id": "SDM05/SDM05_1B_001_001.bln#3",
+  "modele": "N2x10.DDS",
+  "voix": "SDM05_1B0040",
+  "ja": "正直いうと相手ありきで|一度走っときたいんだ|",
+  "fr": "Franchement, je voudrais rouler une fois contre quelqu'un."
+ },
+ {
+  "id": "SDM05/SDM05_1B_001_001.bln#4",
+  "modele": "X1x8.DDS",
+  "voix": "NOVOICE",
+  "ja": "よろしく頼むわ{!}",
+  "fr": "Je compte sur toi !"
+ },
+ {
+  "id": "SDM06/SDM06_1B_001_001.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "SDM06_1B0010",
+  "ja": "プロジェクトＤとの決戦{…}|下りのコーディネートは|延彦にまかせた{…}|",
+  "fr": "Le duel contre le Project D… J'ai confié la descente à Nobuhiko…"
+ },
+ {
+  "id": "SDM06/SDM06_1B_001_001.bln#1",
+  "modele": "N2x13.DDS",
+  "voix": "SDM06_1B0020",
+  "ja": "こいつは|前のターボのころよりも|確実に速いクルマに|仕上がっているんだ|",
+  "fr": "Cette voiture est clairement plus rapide qu'à l'époque du turbo."
+ },
+ {
+  "id": "SDM06/SDM06_1B_001_001.bln#2",
+  "modele": "N2x13.DDS",
+  "voix": "SDM06_1B0030",
+  "ja": "このハチロクを使って|気がすむまで徹底的に|おまえとバトルしたい{…}|",
+  "fr": "Avec cette 86, je veux me battre contre toi jusqu'à plus soif…"
+ },
+ {
+  "id": "SDM06/SDM06_1B_001_001.bln#3",
+  "modele": "X1x8.DDS",
+  "voix": "SDM06_1B0040",
+  "ja": "相手にとって|不足はないぜ",
+  "fr": "Un adversaire à ma mesure."
+ },
+ {
+  "id": "SDM06/SDM06_1B_001_001.bln#4",
+  "modele": "X3x10.DDS",
+  "voix": "NOVOICE",
+  "ja": "おたがい満足するまで|トコトンやろうや{!}",
+  "fr": "On y va à fond, jusqu'à ce qu'on soit satisfaits tous les deux !"
+ },
+ {
+  "id": "SDM07/SDM07_1B_001_001.bln#0",
+  "modele": "N1x8.DDS",
+  "voix": "NOVOICE",
+  "ja": "誰だ　おまえは{…}",
+  "fr": "T'es qui, toi… ?"
+ },
+ {
+  "id": "SDM07/SDM07_1B_001_001.bln#1",
+  "modele": "N1x11.DDS",
+  "voix": "SDM07_1B0010",
+  "ja": "さてはオレたち|プロジェクトＤの|おっかけだな{…}？|",
+  "fr": "Un fan du Project D, je parie… ?"
+ },
+ {
+  "id": "SDM07/SDM07_1B_001_001.bln#2",
+  "modele": "X1x8.DDS",
+  "voix": "SDM07_1B0020",
+  "ja": "おっと　まってくれ{…}|",
+  "fr": "Oh, attends…"
+ },
+ {
+  "id": "SDM07/SDM07_1B_001_001.bln#3",
+  "modele": "N2x13.DDS",
+  "voix": "SDM07_1B0030",
+  "ja": "ドリフトくらい|朝めし前なんだけど|リーダーの涼介に|止められてるんだよね{…}|",
+  "fr": "Drifter, c'est trop facile pour moi, mais Ryosuke, le chef, me l'interdit…"
+ },
+ {
+  "id": "SDM07/SDM07_1B_001_001.bln#4",
+  "modele": "N1x8.DDS",
+  "voix": "SDM07_1B0040",
+  "ja": "そうそう{…}|",
+  "fr": "Voilà…"
+ },
+ {
+  "id": "SDM07/SDM07_1B_001_001.bln#5",
+  "modele": "X1x11.DDS",
+  "voix": "SDM07_1B0050",
+  "ja": "{…}なに？|おまえがドリフトして|走るだって？|",
+  "fr": "…Quoi ? Toi, tu vas rouler en drift ?"
+ },
+ {
+  "id": "SDM07/SDM07_1B_001_001.bln#6",
+  "modele": "N2x10.DDS",
+  "voix": "SDM07_1B0060",
+  "ja": "そんなカンタンに|できるわけないだろ{…}|",
+  "fr": "Ça ne s'improvise pas comme ça…"
+ },
+ {
+  "id": "SDM07/SDM07_1B_001_001.bln#7",
+  "modele": "N1x5.DDS",
+  "voix": "NOVOICE",
+  "ja": "お{…}",
+  "fr": "Oh…"
+ },
+ {
+  "id": "SDM07/SDM07_1B_001_001.bln#8",
+  "modele": "X1x8.DDS",
+  "voix": "NOVOICE",
+  "ja": "おーい|聞いてるのかよ{!}",
+  "fr": "Ohé ! Tu m'écoutes ?"
+ },
+ {
+  "id": "SDM71/SDM71_1B_002_001.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "SDM71_1B0010",
+  "ja": "常識にとらわれた|先入観は捨てろよ|油断につながるだけだ{…}|",
+  "fr": "Oublie tes idées reçues. Elles ne mènent qu'à l'imprudence…"
+ },
+ {
+  "id": "SDM71/SDM71_1B_002_001.bln#1",
+  "modele": "N2x13.DDS",
+  "voix": "SDM71_1B0020",
+  "ja": "わかったよ延彦|気をひきしめて走るよ{…}|ヒルクライムはまかせて{…}|",
+  "fr": "Compris, Nobuhiko. Je reste concentrée… Laisse-moi la montée…"
+ },
+ {
+  "id": "SDM71/SDM71_1B_002_001.bln#2",
+  "modele": "N2x10.DDS",
+  "voix": "SDM71_1B0030",
+  "ja": "すごいぞ{…}あの２台は{…}|見てるだけでゾクゾクする|",
+  "fr": "Incroyable… ces deux voitures… Rien qu'à les regarder, j'en ai des frissons."
+ },
+ {
+  "id": "SDM71/SDM71_1B_003_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "SDM71_1B0040",
+  "ja": "今は何も考えずに|このバトルに集中しなきゃ{…}|",
+  "fr": "Pour l'instant, ne pense à rien et concentre-toi sur ce duel…"
+ },
+ {
+  "id": "SDM71/SDM71_1B_003_001.bln#1",
+  "modele": "N1x11.DDS",
+  "voix": "SDM71_1B0050",
+  "ja": "あたしはただ自分の|走りをするだけ{!}|",
+  "fr": "Je vais juste piloter à ma façon !"
+ },
+ {
+  "id": "SDM71/SDM71_1B_004_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "SDM71_1B0060",
+  "ja": "今はヤジウマ根性|１００パーセントの|ピーピングトムだ{…}|",
+  "fr": "Là, je suis un pur badaud, un voyeur à cent pour cent…"
+ },
+ {
+  "id": "SDM71/SDM71_1B_004_001.bln#1",
+  "modele": "N1x11.DDS",
+  "voix": "SDM71_1B0070",
+  "ja": "見つけてみせるぜ|突破口をな{…}{!}|",
+  "fr": "Je vais la trouver… la faille… !"
+ },
+ {
+  "id": "SDM72/SDM72_1B_001_001.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "SDM72_1B0010",
+  "ja": "まいったぜ|ヘビーウェットだな|ハラくくっていくしかねーな|",
+  "fr": "La galère… Route détrempée. Pas le choix, faut y aller."
+ },
+ {
+  "id": "SDM72/SDM72_1B_001_001.bln#1",
+  "modele": "N2x10.DDS",
+  "voix": "SDM72_1B0020",
+  "ja": "むしろ雨は歓迎だぜ{…}|願ってもない展開に|なってきたよ|",
+  "fr": "La pluie, au contraire, je l'accueille… Ça tourne exactement comme je voulais."
+ },
+ {
+  "id": "SDM72/SDM72_1B_002_001.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "SDM72_1B0040",
+  "ja": "この雨がクセもんだ{…}|雨が怖くないなんて言う奴は|話にならないシロウトだ|",
+  "fr": "Cette pluie est piégeuse… Celui qui dit ne pas craindre la pluie n'est qu'un amateur."
+ },
+ {
+  "id": "SDM72/SDM72_1B_002_001.bln#1",
+  "modele": "N2x13.DDS",
+  "voix": "SDM72_1B0050",
+  "ja": "シビアなコンディションで|どこまでマージンを|けずりとっていけるか{…}",
+  "fr": "Dans des conditions aussi dures, jusqu'où peut-on réduire sa marge…"
+ },
+ {
+  "id": "SDM72/SDM72_1B_002_001.bln#2",
+  "modele": "X2x7.DDS",
+  "voix": "NOVOICE",
+  "ja": "これはそんなバトルだぜ{!}",
+  "fr": "Voilà l'enjeu de ce duel !"
+ },
+ {
+  "id": "SDM72/SDM72_1B_003_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "SDM72_1B0060",
+  "ja": "いやだよな　雨は|恐怖心とモチベーションの|葛藤の連続だ{…}|",
+  "fr": "Je déteste la pluie… Un combat permanent entre la peur et la motivation…"
+ },
+ {
+  "id": "SDM72/SDM72_1B_003_001.bln#1",
+  "modele": "N2x10.DDS",
+  "voix": "SDM72_1B0070",
+  "ja": "こいつはドライバーと|ドライバーの勝負だぜ{!}|",
+  "fr": "C'est un duel de pilote à pilote !"
+ },
+ {
+  "id": "SDM72/SDM72_1B_003_001.bln#2",
+  "modele": "X1x11.DDS",
+  "voix": "NOVOICE",
+  "ja": "ストリートファイトは|ハートの強い方が勝つんだ{!}",
+  "fr": "Dans un combat de rue, c'est le plus courageux qui gagne !"
+ },
+ {
+  "id": "TBL01/TBL01_1B_001_001.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "TBL01_1B0010",
+  "ja": "久保さん{…}|ズバリと予想してみなよ|オレを相手に|こいつがどう出てくるか{…}|",
+  "fr": "Kubo-san… Faites-nous un pronostic : comment va-t-il m'affronter… ?"
+ },
+ {
+  "id": "TBL01/TBL01_1B_001_001.bln#1",
+  "modele": "N2x10.DDS",
+  "voix": "TBL01_1B0020",
+  "ja": "しっしっし{…}|オレの読みはこれですわ{…}|",
+  "fr": "Hé hé hé… Voilà ce que j'en pense…"
+ },
+ {
+  "id": "TBL01/TBL01_1B_001_001.bln#2",
+  "modele": "M3x10.DDS",
+  "voix": "TBL01_1B0030",
+  "ja": "わからない{…}|どうしてこんなに|もりあがってるの{…}？|",
+  "fr": "Je ne comprends pas… Pourquoi tout le monde s'excite autant… ?"
+ },
+ {
+  "id": "TBL01/TBL01_1B_001_001.bln#3",
+  "modele": "N2x10.DDS",
+  "voix": "TBL01_1B0040",
+  "ja": "おまえが勝ちめのない|バトルに無策でくるとは|考えにくい{…}|",
+  "fr": "Difficile de croire que tu viennes sans plan à un duel perdu d'avance…"
+ },
+ {
+  "id": "TBL01/TBL01_1B_001_001.bln#4",
+  "modele": "X1x11.DDS",
+  "voix": "TBL01_1B0050",
+  "ja": "どう攻めおとしに|くるのか{…}|じっくりと|見せてもらうぜ{…}{!}|",
+  "fr": "Comment vas-tu essayer de me faire tomber… ? Je vais bien regarder… !"
+ },
+ {
+  "id": "TBL02/TBL02_1B_001_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "TBL02_1B0010",
+  "ja": "以前北条さんがこのヒトと|走っているところを見て|気持ちが動きました{…}|",
+  "fr": "J'ai vu Hojo-san rouler avec cette personne, et ça m'a donné envie…"
+ },
+ {
+  "id": "TBL02/TBL02_1B_001_001.bln#1",
+  "modele": "N1x11.DDS",
+  "voix": "TBL02_1B0020",
+  "ja": "走りたいです|やらせてください|",
+  "fr": "Je veux courir. Laissez-moi faire."
+ },
+ {
+  "id": "TBL02/TBL02_1B_001_001.bln#2",
+  "modele": "N1x11.DDS",
+  "voix": "TBL02_1B0030",
+  "ja": "いいカオつきに|なってるな{…}|",
+  "fr": "Tu as un bon regard…"
+ },
+ {
+  "id": "TBL02/TBL02_1B_001_001.bln#3",
+  "modele": "X1x8.DDS",
+  "voix": "TBL02_1B0040",
+  "ja": "こいつの|ドギモを抜いてやれ{!}|",
+  "fr": "Va lui faire peur !"
+ },
+ {
+  "id": "TBL02/TBL02_1B_001_001.bln#4",
+  "modele": "N1x5.DDS",
+  "voix": "TBL02_1B0050",
+  "ja": "はい|",
+  "fr": "Oui."
+ },
+ {
+  "id": "TBL02/TBL02_1B_001_001.bln#5",
+  "modele": "N2x10.DDS",
+  "voix": "TBL02_1B0060",
+  "ja": "乾信司です|よろしくおねがいします|",
+  "fr": "Je suis Shinji Inui. Enchanté."
+ },
+ {
+  "id": "TBL03/TBL03_1B_001_001.bln#0",
+  "modele": "N1x11.DDS",
+  "voix": "TBL03_1B0010",
+  "ja": "やってみろ{…}|おまえ以外にはいない{…}|",
+  "fr": "Vas-y… Il n'y a que toi…"
+ },
+ {
+  "id": "TBL03/TBL03_1B_001_001.bln#1",
+  "modele": "X1x8.DDS",
+  "voix": "TBL03_1B0020",
+  "ja": "最後の走り込みで|完璧に仕上げてこい{!}|",
+  "fr": "Peaufine tout avec ce dernier entraînement !"
+ },
+ {
+  "id": "TBL03/TBL03_1B_001_001.bln#2",
+  "modele": "N2x10.DDS",
+  "voix": "TBL03_1B0030",
+  "ja": "ケンカでなく|モータースポーツとして|戦えばこちらが上|",
+  "fr": "En sport mécanique, pas en bagarre, nous sommes supérieurs."
+ },
+ {
+  "id": "TBL03/TBL03_1B_001_001.bln#3",
+  "modele": "N2x10.DDS",
+  "voix": "TBL03_1B0040",
+  "ja": "負ける材料はない|圧倒的優位は動かんで{…}{!}|",
+  "fr": "Aucune raison de perdre. Notre avantage est écrasant… !"
+ },
+ {
+  "id": "TBL04/TBL04_1B_001_001.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "TBL04_1B0010",
+  "ja": "いっしょにプラクティス|やってきてるから|啓介さんの状態が|わかるんです{…}|",
+  "fr": "On s'entraîne ensemble, alors je sais dans quel état est Keisuke-san…"
+ },
+ {
+  "id": "TBL04/TBL04_1B_001_001.bln#1",
+  "modele": "K2x13.DDS",
+  "voix": "TBL04_1B0020",
+  "ja": "今の啓介さんは乗れてますよ|ちょっと尋常じゃ|ないくらいに{…}{!}|",
+  "fr": "En ce moment, Keisuke-san est en pleine forme. Presque anormalement… !"
+ },
+ {
+  "id": "TBL04/TBL04_1B_001_001.bln#2",
+  "modele": "N2x10.DDS",
+  "voix": "TBL04_1B0030",
+  "ja": "人事をつくして天命を待つ|そんな心境だぜ{…}|",
+  "fr": "J'ai tout fait, il ne reste qu'à attendre le verdict. Voilà mon état d'esprit…"
+ },
+ {
+  "id": "TBL04/TBL04_1B_001_001.bln#3",
+  "modele": "N1x11.DDS",
+  "voix": "NOVOICE",
+  "ja": "あとはおまえの|思うがままに走れ{…}",
+  "fr": "Pour le reste, roule comme tu le sens…"
+ },
+ {
+  "id": "TBL04/TBL04_1B_001_001.bln#4",
+  "modele": "N2x10.DDS",
+  "voix": "TBL04_1B0040",
+  "ja": "イメージトレーニングは|もうやりあきてるんだ{…}{!}|",
+  "fr": "Je me suis assez entraîné dans ma tête… !"
+ },
+ {
+  "id": "TBL04/TBL04_1B_001_001.bln#5",
+  "modele": "X2x7.DDS",
+  "voix": "TBL04_1B0050",
+  "ja": "せいぜいおがませてやるぜ|北関東最強のプロジェクトＤ|のスタイルを{!}|",
+  "fr": "Admirez donc le style du Project D, le plus fort du nord du Kanto !"
+ },
+ {
+  "id": "TBL05/TBL05_1B_001_001.bln#0",
+  "modele": "N3x10.DDS",
+  "voix": "TBL05_1B0010",
+  "ja": "戦いに挑む者は{…}|自らの汗で築きあげた|バックボーンにしか|最後はたよれない{…}|",
+  "fr": "Celui qui se bat… ne peut compter, au final, que sur ce qu'il a bâti à la sueur de son front…"
+ },
+ {
+  "id": "TBL05/TBL05_1B_001_001.bln#1",
+  "modele": "N2x10.DDS",
+  "voix": "TBL05_1B0020",
+  "ja": "悔いが残らないように|このコースを徹底的に|走りこんでこい{!}|",
+  "fr": "Roule sur ce tracé jusqu'à n'avoir aucun regret !"
+ },
+ {
+  "id": "TBL05/TBL05_1B_001_001.bln#2",
+  "modele": "N1x8.DDS",
+  "voix": "TBL05_1B0030",
+  "ja": "大将は少し|変わりましたな{…}|",
+  "fr": "Le chef a un peu changé…"
+ },
+ {
+  "id": "TBL05/TBL05_1B_001_001.bln#3",
+  "modele": "N2x13.DDS",
+  "voix": "TBL05_1B0040",
+  "ja": "戦いに勝つことだけではなく|成長させることを|同時に考えていらっしゃる|",
+  "fr": "Il ne pense plus seulement à gagner, mais aussi à le faire progresser."
+ },
+ {
+  "id": "TBL05/TBL05_1B_001_001.bln#4",
+  "modele": "N2x13.DDS",
+  "voix": "TBL05_1B0050",
+  "ja": "あいつは気がついていない|かもしれないけど{…}|心の中には強い走りへの|情熱があるんだ{…}{!}|",
+  "fr": "Il ne s'en rend peut-être pas compte… mais il a une vraie passion pour le pilotage… !"
+ },
+ {
+  "id": "TBL05/TBL05_1B_001_001.bln#5",
+  "modele": "N3x10.DDS",
+  "voix": "TBL05_1B0060",
+  "ja": "それを自覚すれば{…}|積み重ねたキャリアが|意志をもって走りだす{!}|",
+  "fr": "S'il en prend conscience… toute son expérience prendra vie !"
+ },
+ {
+  "id": "TBL06/TBL06_1B_001_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "TBL06_1B0010",
+  "ja": "トリはまかせた|たのんだぜ|北関東最速の下り屋{…}{!}|",
+  "fr": "Je te laisse la dernière manche. Compte sur toi, le roi de la descente du nord du Kanto… !"
+ },
+ {
+  "id": "TBL06/TBL06_1B_001_001.bln#1",
+  "modele": "N1x11.DDS",
+  "voix": "TBL06_1B0020",
+  "ja": "手強いぜ　やつは|タイヤを使いきって|でもくらいつけ{…}{!}|",
+  "fr": "Il est coriace. Accroche-toi, quitte à user tes pneus… !"
+ },
+ {
+  "id": "TBL06/TBL06_1B_001_001.bln#2",
+  "modele": "N1x11.DDS",
+  "voix": "TBL06_1B0030",
+  "ja": "わかりました|全力でやってみます|",
+  "fr": "Compris. Je vais tout donner."
+ },
+ {
+  "id": "TBL06/TBL06_1B_001_001.bln#3",
+  "modele": "N1x11.DDS",
+  "voix": "TBL06_1B0040",
+  "ja": "役者はそろった{…}|最高のドラマが|動き出すぜ{!}|",
+  "fr": "Tous les acteurs sont là… Le plus beau des drames commence !"
+ },
+ {
+  "id": "TBL06/TBL06_1B_001_001.bln#4",
+  "modele": "N1x11.DDS",
+  "voix": "TBL06_1B0050",
+  "ja": "藤原拓海です{…}|よろしく{…}お願いします|",
+  "fr": "Takumi Fujiwara… Enchanté…"
+ },
+ {
+  "id": "TBL71/TBL71_1B_001_001.bln#0",
+  "modele": "N3x10.DDS",
+  "voix": "TBL71_1B0010",
+  "ja": "データ集積と解析の結果{…}|１５秒のアドバンテージを|作りました{…}|",
+  "fr": "Après collecte et analyse des données… je vous ai obtenu 15 secondes d'avance…"
+ },
+ {
+  "id": "TBL71/TBL71_1B_001_001.bln#1",
+  "modele": "N2x7.DDS",
+  "voix": "TBL71_1B0020",
+  "ja": "不満ですかな？|",
+  "fr": "Pas satisfait ?"
+ },
+ {
+  "id": "TBL71/TBL71_1B_001_001.bln#2",
+  "modele": "N3x10.DDS",
+  "voix": "TBL71_1B0030",
+  "ja": "十分だろう{…}|オレを誰だと思っている{…}|久保さん|",
+  "fr": "Largement assez… Pour qui me prenez-vous… Kubo-san."
+ },
+ {
+  "id": "TBL71/TBL71_1B_001_001.bln#3",
+  "modele": "N2x10.DDS",
+  "voix": "TBL71_1B0040",
+  "ja": "ドタン場に来て登場か{…}|困ったガキだぜ{…}|",
+  "fr": "Il arrive au dernier moment… Sale gosse…"
+ },
+ {
+  "id": "TBL71/TBL71_1B_002_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "TBL71_1B0050",
+  "ja": "ベタベタしやがって{…}|オレから見れば|おまえらキモい{…}|",
+  "fr": "Toujours collés… Franchement, vous me dégoûtez…"
+ },
+ {
+  "id": "TBL71/TBL71_1B_002_001.bln#1",
+  "modele": "X2x12.DDS",
+  "voix": "TBL71_1B0060",
+  "ja": "仲が良くてもそんなもんじゃ|勝てねえってことを{…}|思い知らせてやる{!}|",
+  "fr": "Être copains ne suffit pas pour gagner… Je vais vous le faire comprendre !"
+ },
+ {
+  "id": "TBL71/TBL71_1B_003_001.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "TBL71_1B0070",
+  "ja": "なんとなくだけどわかるんだ{…}|みんながあこがれるわけが{…}|",
+  "fr": "Je crois que je comprends… pourquoi tout le monde vous admire…"
+ },
+ {
+  "id": "TBL71/TBL71_1B_003_001.bln#1",
+  "modele": "N2x13.DDS",
+  "voix": "TBL71_1B0080",
+  "ja": "走りたい{…}{!}|ボクもあなた達のような|ヒーローになれるかどうか{!}|",
+  "fr": "Je veux courir… ! Pour savoir si je peux devenir un héros comme vous !"
+ },
+ {
+  "id": "TBL72/TBL72_1B_001_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "TBL72_1B0010",
+  "ja": "おまえ達　Ｄのダブルエースは|もうオレを超えている{…}|",
+  "fr": "Vous deux, la double ace du D, vous m'avez déjà dépassé…"
+ },
+ {
+  "id": "TBL72/TBL72_1B_001_001.bln#1",
+  "modele": "N2x13.DDS",
+  "voix": "TBL72_1B0020",
+  "ja": "啓介　藤原　このバトル{…}|今まで培ってきたもの|すべてを総動員して戦うんだ{!}|",
+  "fr": "Keisuke, Fujiwara : dans ce duel, mettez tout ce que vous avez appris !"
+ },
+ {
+  "id": "TBL72/TBL72_1B_001_001.bln#2",
+  "modele": "N2x7.DDS",
+  "voix": "TBL72_1B0030",
+  "ja": "まかせてくれ{…}|",
+  "fr": "Compte sur moi…"
+ },
+ {
+  "id": "TBL72/TBL72_1B_002_001.bln#0",
+  "modele": "N1x11.DDS",
+  "voix": "TBL72_1B0040",
+  "ja": "オレは自分の得意分野で|輝くしかないんだ|",
+  "fr": "Je ne peux briller que dans mon domaine."
+ },
+ {
+  "id": "TBL72/TBL72_1B_002_001.bln#1",
+  "modele": "N2x13.DDS",
+  "voix": "TBL72_1B0050",
+  "ja": "プロジェクトＤの一員として{…}|せいいっぱいの走りをする{!}|",
+  "fr": "En tant que membre du Project D… je vais donner le maximum !"
+ },
+ {
+  "id": "TBL72/TBL72_1B_003_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "TBL72_1B0070",
+  "ja": "プロＤが始まってから|一番今がうれしいかも{…}|",
+  "fr": "Depuis le début du Project D, c'est peut-être le moment le plus heureux…"
+ },
+ {
+  "id": "TBL72/TBL72_1B_003_001.bln#1",
+  "modele": "X1x8.DDS",
+  "voix": "NOVOICE",
+  "ja": "オレは今までの|オレを超えて勝つ{!}",
+  "fr": "Je vais me surpasser pour gagner !"
+ },
+ {
+  "id": "TKB01/TKB01_1B_001_001.bln#0",
+  "modele": "N1x8.DDS",
+  "voix": "TKB01_1B0010",
+  "ja": "星野好造だ{…}|",
+  "fr": "Kozo Hoshino…"
+ },
+ {
+  "id": "TKB01/TKB01_1B_001_001.bln#1",
+  "modele": "N2x10.DDS",
+  "voix": "NOVOICE",
+  "ja": "パープルシャドウで|実力を試したいってのは|君のことか？",
+  "fr": "C'est toi qui veux tester ton niveau chez les Purple Shadow ?"
+ },
+ {
+  "id": "TKB01/TKB01_1B_001_001.bln#2",
+  "modele": "N2x13.DDS",
+  "voix": "TKB01_1B0020",
+  "ja": "なかなか|いい顔してるじゃないか{…}|気に入ったよ|",
+  "fr": "Tu as une bonne tête… Tu me plais."
+ },
+ {
+  "id": "TKB01/TKB01_1B_001_001.bln#3",
+  "modele": "N2x13.DDS",
+  "voix": "TKB01_1B0030",
+  "ja": "久しぶりに楽しい夜に|なるんじゃないか{…}？|好ちゃん|",
+  "fr": "Ça faisait longtemps… La soirée va être sympa… ? Ko-chan."
+ },
+ {
+  "id": "TKB01/TKB01_1B_001_001.bln#4",
+  "modele": "N2x10.DDS",
+  "voix": "TKB01_1B0040",
+  "ja": "一刻も早く|走り出したい気分だよ",
+  "fr": "J'ai hâte de prendre la route."
+ },
+ {
+  "id": "TKB01/TKB01_1B_001_001.bln#5",
+  "modele": "X1x11.DDS",
+  "voix": "NOVOICE",
+  "ja": "さあて{…}|はじめるとするか{!}",
+  "fr": "Bien… On commence !"
+ },
+ {
+  "id": "TKB02/TKB02_1B_001_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "TKB02_1B0010",
+  "ja": "今日の交流戦は|君に走ってもらうよ|",
+  "fr": "C'est toi qui cours dans le duel d'aujourd'hui."
+ },
+ {
+  "id": "TKB02/TKB02_1B_001_001.bln#1",
+  "modele": "N3x13.DDS",
+  "voix": "TKB02_1B0020",
+  "ja": "相手もわざわざ出ばって|来てくれたんだ|こちらもベストを尽くすのが|礼儀ってもんだろう|",
+  "fr": "Ils se sont déplacés jusqu'ici. Donner le meilleur de nous-mêmes, c'est une question de respect."
+ },
+ {
+  "id": "TKB02/TKB02_1B_001_001.bln#2",
+  "modele": "N2x10.DDS",
+  "voix": "TKB02_1B0030",
+  "ja": "今までたっぷりと|見せてもらっているからな|",
+  "fr": "On t'a déjà bien observé jusqu'ici."
+ },
+ {
+  "id": "TKB02/TKB02_1B_001_001.bln#3",
+  "modele": "N3x10.DDS",
+  "voix": "TKB02_1B0040",
+  "ja": "クルマの戦闘力も{…}|ドライバーの実力も{…}|すべてお見通しなんだよ|",
+  "fr": "La puissance de ta voiture… ton niveau de pilote… on sait tout."
+ },
+ {
+  "id": "TKB02/TKB02_1B_001_001.bln#4",
+  "modele": "X2x7.DDS",
+  "voix": "NOVOICE",
+  "ja": "一瞬で終わらせてやるぜ{!}",
+  "fr": "Je vais régler ça en un instant !"
+ },
+ {
+  "id": "TKB03/TKB03_1B_001_001.bln#1",
+  "modele": "N2x13.DDS",
+  "voix": "TKB03_1B0010",
+  "ja": "オレが出るのも|悪くないんだが{…}|ここは若いヤツに譲るよ|",
+  "fr": "J'aurais bien couru moi-même… mais je laisse la place aux jeunes."
+ },
+ {
+  "id": "TKB03/TKB03_1B_001_001.bln#2",
+  "modele": "N2x13.DDS",
+  "voix": "TKB03_1B0020",
+  "ja": "この交流戦にふさわしい|バトルになると思うぜ|気ばって走ってこい{!}|",
+  "fr": "Ce sera un duel digne de cette rencontre. Donne tout !"
+ },
+ {
+  "id": "TKB03/TKB03_1B_001_001.bln#3",
+  "modele": "N2x13.DDS",
+  "voix": "TKB03_1B0030",
+  "ja": "今はパープルで技術を|磨いてるってわけか|おまえらしいな{…}|",
+  "fr": "Alors tu peaufines ta technique chez les Purple, maintenant ? Ça te ressemble…"
+ },
+ {
+  "id": "TKB03/TKB03_1B_001_001.bln#4",
+  "modele": "X1x11.DDS",
+  "voix": "TKB03_1B0040",
+  "ja": "いったい何を学んだのか|キチッと走りで|証明してもらうぜ{!}|",
+  "fr": "Prouve-moi sur la route ce que tu as appris !"
+ },
+ {
+  "id": "TKB04/TKB04_1B_001_001.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "TKB04_1B0010",
+  "ja": "今の君と互角にわたりあえる|ほどのドライバーは|そういるもんじゃないよ|",
+  "fr": "Peu de pilotes peuvent rivaliser avec toi aujourd'hui."
+ },
+ {
+  "id": "TKB04/TKB04_1B_001_001.bln#1",
+  "modele": "N2x10.DDS",
+  "voix": "TKB04_1B0020",
+  "ja": "だが{…}君ならば|さらに上を|めざしていけるはずだ{…}|",
+  "fr": "Mais… toi, tu peux viser encore plus haut…"
+ },
+ {
+  "id": "TKB04/TKB04_1B_001_001.bln#3",
+  "modele": "N1x11.DDS",
+  "voix": "TKB04_1B0030",
+  "ja": "任せたぜ　城ちゃん|",
+  "fr": "Je compte sur toi, Jo-chan."
+ },
+ {
+  "id": "TKB04/TKB04_1B_001_001.bln#4",
+  "modele": "N2x13.DDS",
+  "voix": "TKB04_1B0040",
+  "ja": "これから一本だけ見せよう|レコードラインアタックと|いうやつをな{…}|",
+  "fr": "Je vais te montrer une seule fois ce qu'on appelle une attaque sur la trajectoire record…"
+ },
+ {
+  "id": "TKB04/TKB04_1B_001_001.bln#5",
+  "modele": "X1x11.DDS",
+  "voix": "NOVOICE",
+  "ja": "じゃあ始めようか{…}{!}",
+  "fr": "Bon, on commence… !"
+ },
+ {
+  "id": "TKB71/TKB71_1B_001_001.bln#0",
+  "modele": "N1x11.DDS",
+  "voix": "TKB71_1B0010",
+  "ja": "礼儀正しい|いい若者達じゃないか|",
+  "fr": "Des jeunes bien polis, dis donc."
+ },
+ {
+  "id": "TKB71/TKB71_1B_001_001.bln#1",
+  "modele": "N3x10.DDS",
+  "voix": "TKB71_1B0020",
+  "ja": "そうとわかれば|こちらもきちんと|礼をつくした対応を|させてもらおう{…}|",
+  "fr": "Dans ce cas, nous aussi, accueillons-les avec tous les égards…"
+ },
+ {
+  "id": "TKB71/TKB71_1B_001_001.bln#2",
+  "modele": "X1x8.DDS",
+  "voix": "TKB71_1B0030",
+  "ja": "気ばって走れよ|城ちゃん|",
+  "fr": "Donne tout, Jo-chan."
+ },
+ {
+  "id": "TKB71/TKB71_1B_001_001.bln#3",
+  "modele": "N2x13.DDS",
+  "voix": "TKB71_1B0040",
+  "ja": "おまえさんこそ|油断して気を抜く悪いクセ|だすんじゃないよ|",
+  "fr": "Toi plutôt, ne te relâche pas comme d'habitude."
+ },
+ {
+  "id": "TKB71/TKB71_1B_002_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "TKB71_1B0050",
+  "ja": "好ちゃんは決めるところは|決めてくれる男だからね{…}|",
+  "fr": "Ko-chan est un homme qui assure quand il le faut…"
+ },
+ {
+  "id": "TKB71/TKB71_1B_002_001.bln#1",
+  "modele": "N3x10.DDS",
+  "voix": "TKB71_1B0060",
+  "ja": "私もそれにならって|最後はキッチリと|勝たせてもらおう{…}{!}|",
+  "fr": "Je vais suivre son exemple et gagner proprement à la fin… !"
+ },
+ {
+  "id": "TKB71/TKB71_1B_003_001.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "TKB71_1B0070",
+  "ja": "オレはあの男とちがって|相手をじっくり観察したりは|しないからさ{…}|",
+  "fr": "Moi, contrairement à lui, je ne prends pas le temps d'observer l'adversaire…"
+ },
+ {
+  "id": "TKB71/TKB71_1B_003_001.bln#1",
+  "modele": "X3x10.DDS",
+  "voix": "TKB71_1B0080",
+  "ja": "遠慮なんかしねえ{…}|最初から勝負かけていくぞ{!}|",
+  "fr": "Pas de quartier… J'attaque dès le départ !"
+ },
+ {
+  "id": "TSK01/TSK01_1B_001_001.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "TSK01_1B0010",
+  "ja": "なるほど{…}オレらの|チームに入りたいっていう|そっちの言いぶんはわかった|",
+  "fr": "Bon… J'ai compris : tu veux entrer dans notre équipe."
+ },
+ {
+  "id": "TSK01/TSK01_1B_001_001.bln#1",
+  "modele": "N2x7.DDS",
+  "voix": "TSK01_1B0020",
+  "ja": "{0c0030fb}{080030fb}{080030fb}{180030fb}が|答えはＮＯだ|",
+  "fr": "Mais… la réponse est NON."
+ },
+ {
+  "id": "TSK01/TSK01_1B_001_001.bln#2",
+  "modele": "N2x10.DDS",
+  "voix": "NOVOICE",
+  "ja": "新入りの面倒みるほど|ヒマじゃねーんだよ",
+  "fr": "On n'a pas le temps de s'occuper des nouveaux."
+ },
+ {
+  "id": "TSK01/TSK01_1B_001_001.bln#3",
+  "modele": "N2x10.DDS",
+  "voix": "TSK01_1B0030",
+  "ja": "まあ待て{…}|せっかく来てくれたんだ|ちょっと遊んでやろうぜ{…}|",
+  "fr": "Attends… Il s'est déplacé, amusons-nous un peu avec lui…"
+ },
+ {
+  "id": "TSK01/TSK01_1B_001_001.bln#4",
+  "modele": "N2x10.DDS",
+  "voix": "TSK01_1B0040",
+  "ja": "それもおもしれえな|おい{…}このオレと|バトルしてみるかァ{…}？|",
+  "fr": "Pas bête… Hé… Tu veux te mesurer à moi… ?"
+ },
+ {
+  "id": "TSK01/TSK01_1B_001_001.bln#5",
+  "modele": "X1x11.DDS",
+  "voix": "TSK01_1B0050",
+  "ja": "てめえごときに|負けるわけねえだろう|楽勝だぜ{!}|",
+  "fr": "Je ne vais pas perdre contre un type comme toi. Les doigts dans le nez !"
+ },
+ {
+  "id": "TSK02/TSK02_1B_001_001.bln#1",
+  "modele": "N2x10.DDS",
+  "voix": "TSK02_1B0010",
+  "ja": "飽きもせずに|まーだここで走ってんのか？|",
+  "fr": "Tu roules encore ici, sans jamais te lasser ?"
+ },
+ {
+  "id": "TSK02/TSK02_1B_001_001.bln#2",
+  "modele": "N1x11.DDS",
+  "voix": "TSK02_1B0020",
+  "ja": "バッカじゃねーの|たかが公道に何ムキに|なってんだか{…}|",
+  "fr": "T'es bête ou quoi ? S'énerver comme ça pour une simple route…"
+ },
+ {
+  "id": "TSK02/TSK02_1B_001_001.bln#3",
+  "modele": "M3x13.DDS",
+  "voix": "TSK02_1B0030",
+  "ja": "ひっひっひ|いい気になっていられるのも|今のうちだ{…}|",
+  "fr": "Hi hi hi… Profite tant que tu peux…"
+ },
+ {
+  "id": "TSK02/TSK02_1B_001_001.bln#4",
+  "modele": "M3x10.DDS",
+  "voix": "TSK02_1B0040",
+  "ja": "オイル踏んで|顔面蒼白になるのが|目に浮かぶぜ{…}|",
+  "fr": "Je le vois déjà blêmir en roulant sur l'huile…"
+ },
+ {
+  "id": "TSK03/TSK03_1B_001_001.bln#0",
+  "modele": "N3x10.DDS",
+  "voix": "TSK03_1B0010",
+  "ja": "まったくよォ{…}|どっかの誰かが|負けやがるから{…}|",
+  "fr": "Franchement… Parce qu'un certain quelqu'un a perdu…"
+ },
+ {
+  "id": "TSK03/TSK03_1B_001_001.bln#1",
+  "modele": "N1x11.DDS",
+  "voix": "NOVOICE",
+  "ja": "しわよせがこっちにくるぜ",
+  "fr": "c'est nous qui trinquons."
+ },
+ {
+  "id": "TSK03/TSK03_1B_001_001.bln#3",
+  "modele": "N2x10.DDS",
+  "voix": "TSK03_1B0030",
+  "ja": "あいつがさ{…}|ちょっとキレちまっててなァ|",
+  "fr": "Il est un peu à cran…"
+ },
+ {
+  "id": "TSK03/TSK03_1B_001_001.bln#4",
+  "modele": "N2x10.DDS",
+  "voix": "TSK03_1B0040",
+  "ja": "悪い仲間を|大勢呼び集めてるんだ{…}|",
+  "fr": "Il a rameuté plein de sales types…"
+ },
+ {
+  "id": "TSK03/TSK03_1B_001_001.bln#5",
+  "modele": "N2x10.DDS",
+  "voix": "TSK03_1B0050",
+  "ja": "へっへ{…}|まあ　そうにらむなって{…}|",
+  "fr": "Hé hé… Allons, me regarde pas comme ça…"
+ },
+ {
+  "id": "TSK03/TSK03_1B_001_001.bln#6",
+  "modele": "N2x10.DDS",
+  "voix": "NOVOICE",
+  "ja": "このバトル{…}|よーく考えて走るんだな{…}",
+  "fr": "Ce duel… réfléchis bien avant de rouler…"
+ },
+ {
+  "id": "TSK71/TSK71_1B_001_001.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "TSK71_1B0010",
+  "ja": "馬力は出てるし足まわりも|クセがない仕上がりだ{…}|",
+  "fr": "Du répondant, et des suspensions bien saines…"
+ },
+ {
+  "id": "TSK71/TSK71_1B_001_001.bln#1",
+  "modele": "X3x10.DDS",
+  "voix": "TSK71_1B0020",
+  "ja": "借りもののクルマだけど{…}|これなら{…}|ハンデは感じないぜ{!}|",
+  "fr": "C'est une voiture prêtée… mais avec ça… je ne me sens pas handicapé !"
+ },
+ {
+  "id": "TSK71/TSK71_1B_001_001.bln#2",
+  "modele": "N3x10.DDS",
+  "voix": "TSK71_1B0030",
+  "ja": "すごい執念だ{…}|こっちも負けるわけには|いかない{…}{!}|",
+  "fr": "Quelle obstination… Je ne peux pas perdre non plus… !"
+ },
+ {
+  "id": "TSK71/TSK71_1B_002_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "TSK71_1B0040",
+  "ja": "遠征先をねらわれるなんて{…}|どんな時でも気がぬけないな|",
+  "fr": "Se faire attaquer en expédition… On ne peut jamais se relâcher."
+ },
+ {
+  "id": "TSK71/TSK71_1B_002_001.bln#1",
+  "modele": "N3x10.DDS",
+  "voix": "TSK71_1B0050",
+  "ja": "啓介さんの気持ちを|ムダにしないためにも{…}|精一杯の集中力で走るぞ{!}|",
+  "fr": "Pour ne pas gâcher ce que ressent Keisuke-san… je vais rouler totalement concentré !"
+ },
+ {
+  "id": "TSK71/TSK71_1B_003_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "TSK71_1B0060",
+  "ja": "挑戦されたら受けるのが|走り屋のプライドってもんだ|",
+  "fr": "Relever un défi, c'est la fierté d'un pilote."
+ },
+ {
+  "id": "TSK71/TSK71_1B_003_001.bln#1",
+  "modele": "X2x7.DDS",
+  "voix": "TSK71_1B0070",
+  "ja": "おまえも全開で来い|ひょうしぬけさせんなよ{!}|",
+  "fr": "Viens à fond, toi aussi. Ne me déçois pas !"
+ },
+ {
+  "id": "TSK72/TSK72_1B_001_001.bln#0",
+  "modele": "N1x11.DDS",
+  "voix": "TSK72_1B0010",
+  "ja": "オレにむかってニラミ|かましやがったな{…}|",
+  "fr": "Il m'a fusillé du regard…"
+ },
+ {
+  "id": "TSK72/TSK72_1B_001_001.bln#1",
+  "modele": "X1x5.DDS",
+  "voix": "TSK72_1B0020",
+  "ja": "ふっしゅるる",
+  "fr": "Grrr…"
+ },
+ {
+  "id": "TSK72/TSK72_1B_001_001.bln#2",
+  "modele": "N2x10.DDS",
+  "voix": "NOVOICE",
+  "ja": "クソなまいきなガキは|泣かしてやりてえ気分だぜ",
+  "fr": "J'ai bien envie de faire pleurer ce sale morveux."
+ },
+ {
+  "id": "TSK72/TSK72_1B_001_001.bln#3",
+  "modele": "N1x11.DDS",
+  "voix": "TSK72_1B0030",
+  "ja": "まあ待てよ{…}|オレだって野蛮な事は|好きじゃないんだ|",
+  "fr": "Attends… Moi non plus, je n'aime pas la violence."
+ },
+ {
+  "id": "TSK72/TSK72_1B_001_001.bln#4",
+  "modele": "N2x13.DDS",
+  "voix": "TSK72_1B0040",
+  "ja": "わかるだろ{…}？|痛い目にあいたくなかったら|このバトル{…}あんまり|がんばらない方がいいぜ{…}|",
+  "fr": "Tu comprends… ? Si tu ne veux pas d'ennuis, ne te donne pas trop à fond dans ce duel…"
+ },
+ {
+  "id": "TSK72/TSK72_1B_002_001.bln#1",
+  "modele": "N1x11.DDS",
+  "voix": "NOVOICE",
+  "ja": "そのひらき直った態度が|ムカつくぜ{…}",
+  "fr": "Ton air détaché m'énerve…"
+ },
+ {
+  "id": "TSK72/TSK72_1B_002_001.bln#2",
+  "modele": "X1x11.DDS",
+  "voix": "TSK72_1B0060",
+  "ja": "オレらをなめると|どんな目にあうか|思い知らせてやる{!}|",
+  "fr": "Je vais te montrer ce qui arrive quand on nous prend de haut !"
+ },
+ {
+  "id": "TSK72/TSK72_1B_003_001.bln#0",
+  "modele": "N1x11.DDS",
+  "voix": "TSK72_1B0070",
+  "ja": "何もめんどうなことは|言っちゃいない{…}|",
+  "fr": "Je ne te demande rien de compliqué…"
+ },
+ {
+  "id": "TSK72/TSK72_1B_003_001.bln#1",
+  "modele": "N1x11.DDS",
+  "voix": "TSK72_1B0080",
+  "ja": "ただちょっとぬるく|走ってくれりゃいいんだ|",
+  "fr": "Roule juste un peu mollement."
+ },
+ {
+  "id": "TSK72/TSK72_1B_003_001.bln#2",
+  "modele": "X1x8.DDS",
+  "voix": "NOVOICE",
+  "ja": "あとはオレが|勝手に逃げるし{!}",
+  "fr": "Moi, je m'échappe tout seul !"
+ },
+ {
+  "id": "USI01/USI01_1B_001_001.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "USI01_1B0010",
+  "ja": "ここが碓氷峠かァ{…}|オレも実は初めてなんだけど{…}|",
+  "fr": "Voilà le col d'Usui… En fait, c'est aussi ma première fois…"
+ },
+ {
+  "id": "USI01/USI01_1B_001_001.bln#1",
+  "modele": "N2x13.DDS",
+  "voix": "USI01_1B0020",
+  "ja": "想像してたよりも|ずっとハードな|ワインディングロードだなァ|",
+  "fr": "C'est une route sinueuse bien plus dure que je l'imaginais."
+ },
+ {
+  "id": "USI01/USI01_1B_001_001.bln#2",
+  "modele": "N2x13.DDS",
+  "voix": "USI01_1B0030",
+  "ja": "せっかく走り屋になったんだ|見てるだけじゃなくて|一緒に走ってみないか？|",
+  "fr": "Maintenant que tu es pilote, au lieu de regarder, tu ne veux pas rouler avec moi ?"
+ },
+ {
+  "id": "USI01/USI01_1B_001_001.bln#3",
+  "modele": "X1x11.DDS",
+  "voix": "USI01_1B0040",
+  "ja": "先輩らしくやる時はやるって|とこを見せるぜ{!}|",
+  "fr": "Je vais te montrer que ton aîné sait assurer quand il faut !"
+ },
+ {
+  "id": "USI02/USI02_1B_001_001.bln#0",
+  "modele": "K2x13.DDS",
+  "voix": "USI02_1B0010",
+  "ja": "くいついてくるわね{…}{!}|クルマの性能なのか|それともテクニックか{…}|",
+  "fr": "Il s'accroche… ! C'est la voiture, ou la technique… ?"
+ },
+ {
+  "id": "USI02/USI02_1B_001_001.bln#1",
+  "modele": "N1x11.DDS",
+  "voix": "USI02_1B0020",
+  "ja": "ガツンと一発|かましてやろうよ|",
+  "fr": "Allez, on lui met une claque."
+ },
+ {
+  "id": "USI02/USI02_1B_001_001.bln#2",
+  "modele": "N3x10.DDS",
+  "voix": "USI02_1B0030",
+  "ja": "見せつけてやるわ|入り口から出口まで|ふりっぱなしで{!}|",
+  "fr": "Je vais lui montrer : en glisse de l'entrée à la sortie !"
+ },
+ {
+  "id": "USI02/USI02_1B_001_001.bln#3",
+  "modele": "K2x13.DDS",
+  "voix": "USI02_1B0040",
+  "ja": "あたしと同じスピードで|突っこんでクリアできた奴は|",
+  "fr": "Personne n'a encore réussi à entrer et passer ce virage aussi vite que moi…"
+ },
+ {
+  "id": "USI02/USI02_1B_001_001.bln#4",
+  "modele": "X1x8.DDS",
+  "voix": "NOVOICE",
+  "ja": "まだいないからね{!}",
+  "fr": "Personne, tu m'entends !"
+ },
+ {
+  "id": "USI03/USI03_1B_001_001.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "USI03_1B0010",
+  "ja": "久しぶりじゃん{…}|あんた　あのエンペラーに|入ったんだね{…}|正直おどろいたわ|",
+  "fr": "Ça faisait longtemps… Tu es entré chez les Emperor… Franchement, ça m'a surprise."
+ },
+ {
+  "id": "USI03/USI03_1B_001_001.bln#1",
+  "modele": "N2x10.DDS",
+  "voix": "USI03_1B0020",
+  "ja": "でもまぁ{…}|どこの誰が来ても|あたしらは逃げないよ{!}|",
+  "fr": "Mais bon… Peu importe qui vient, on ne fuit pas !"
+ },
+ {
+  "id": "USI03/USI03_1B_001_001.bln#2",
+  "modele": "N1x8.DDS",
+  "voix": "USI03_1B0030",
+  "ja": "あなたが相手でも|",
+  "fr": "Même contre toi,"
+ },
+ {
+  "id": "USI03/USI03_1B_001_001.bln#3",
+  "modele": "N1x11.DDS",
+  "voix": "NOVOICE",
+  "ja": "悔いだけは残さない",
+  "fr": "je ne veux aucun regret."
+ },
+ {
+  "id": "USI03/USI03_1B_001_001.bln#4",
+  "modele": "X2x7.DDS",
+  "voix": "USI03_1B0040",
+  "ja": "攻めて攻めまくるよ{…}|地元最速のプライドに|かけても{!}|",
+  "fr": "J'attaque, j'attaque encore… Sur l'honneur des plus rapides du coin !"
+ },
+ {
+  "id": "USI71/USI71_1B_001_001.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "USI71_1B0010",
+  "ja": "あんたここで|頼りになるところを見せれば|真子なんてイチコロよ{…}|",
+  "fr": "Si tu te montres à la hauteur ici, Mako tombera dans tes bras…"
+ },
+ {
+  "id": "USI71/USI71_1B_001_001.bln#1",
+  "modele": "M2x12.DDS",
+  "voix": "USI71_1B0020",
+  "ja": "やっとあの日のことを|あやまれたんだ{…}|",
+  "fr": "J'ai enfin pu m'excuser pour ce jour-là…"
+ },
+ {
+  "id": "USI71/USI71_1B_001_001.bln#2",
+  "modele": "M2x12.DDS",
+  "voix": "USI71_1B0030",
+  "ja": "今度こそ決めるぜ|オレは真子ちゃんに|勝負をかける{!}|",
+  "fr": "Cette fois, je me lance. Je joue le tout pour le tout avec Mako !"
+ },
+ {
+  "id": "USI71/USI71_1B_002_001.bln#0",
+  "modele": "N2x10.DDS",
+  "voix": "USI71_1B0040",
+  "ja": "池谷さんと|何話してたの沙雪{…}？|",
+  "fr": "De quoi tu parlais avec Iketani-san, Sayuki… ?"
+ },
+ {
+  "id": "USI71/USI71_1B_002_001.bln#1",
+  "modele": "N2x13.DDS",
+  "voix": "USI71_1B0050",
+  "ja": "まあ　あたしらと一蓮托生だって|ちょっと気合入れてやっただけ{…}|",
+  "fr": "Oh, je l'ai juste un peu motivé : on est dans le même bateau…"
+ },
+ {
+  "id": "USI71/USI71_1B_003_001.bln#0",
+  "modele": "N2x13.DDS",
+  "voix": "USI71_1B0060",
+  "ja": "インパクトブルーは|碓氷峠を誰よりも速く走るよ|",
+  "fr": "Impact Blue roule plus vite que personne sur le col d'Usui."
+ },
+ {
+  "id": "USI71/USI71_1B_003_001.bln#1",
+  "modele": "N1x11.DDS",
+  "voix": "USI71_1B0070",
+  "ja": "あたし達は２人で|ひとつだからね{…}{!}|",
+  "fr": "Parce qu'à nous deux, on ne fait qu'un… !"
+ },
+ {
+  "id": "USI71/USI71_1B_004_001.bln#0",
+  "modele": "N3x10.DDS",
+  "voix": "USI71_1B0080",
+  "ja": "これは御先祖様が|与えてくれた|ラストチャンス{…}|",
+  "fr": "C'est une dernière chance que m'offrent mes ancêtres…"
+ },
+ {
+  "id": "USI71/USI71_1B_004_001.bln#1",
+  "modele": "X1x11.DDS",
+  "voix": "USI71_1B0090",
+  "ja": "ここはムリしてでも|いいとこ見せてやる{!}",
+  "fr": "Ici, même si je dois forcer, je vais assurer !"
+ }
+]

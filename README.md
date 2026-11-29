@@ -1,0 +1,193 @@
+# Initial D Arcade Stage 8 Infinity — traduction française
+
+Patch de traduction française (non officiel) de la version japonaise d'**Initial D Arcade Stage 8 Infinity** (SBZZ), telle qu'on la lance avec TeknoParrot.
+
+Le patch **ne contient aucune donnée du jeu**. Il ne contient que :
+- des instructions pour reconstruire les fichiers à partir de **vos** fichiers d'origine ;
+- les éléments nouveaux : textes traduits, images retouchées, bulles de dialogue redessinées.
+
+Il faut donc posséder le jeu.
+
+## Installation
+
+### Le plus simple : l'exécutable (Windows ou Linux)
+
+1. Dans les *Releases*, téléchargez :
+   - `id8_fr_patcher.exe` (Windows), ou
+   - `id8_fr_patcher-linux` (Linux).
+
+   Le patch est intégré : rien d'autre à installer.
+2. Copiez-le dans le dossier du jeu, celui qui contient `data\` et l'exécutable du jeu.
+3. Lancez-le :
+   - sous Windows, double-clic ;
+   - sous Linux, `chmod +x id8_fr_patcher-linux && ./id8_fr_patcher-linux`.
+
+Vous pouvez aussi le lancer d'ailleurs, en indiquant le dossier du jeu :
+
+```
+id8_fr_patcher.exe "C:\chemin\vers\Initial D 8"
+```
+
+### Avec Python
+
+1. Installez [Python 3](https://www.python.org/downloads/) (3.8 ou plus récent). Aucune autre dépendance.
+2. Téléchargez `id8_fr_patcher.py` et `id8_fr.id8patch` (dans les *Releases*), et placez-les dans le même dossier.
+3. Lancez :
+
+   ```
+   python id8_fr_patcher.py "C:\chemin\vers\Initial D 8"
+   ```
+
+### Autres commandes
+
+Elles marchent aussi avec l'exécutable :
+
+| Commande | Effet |
+|---|---|
+| `… "<dossier>" --verifier` | affiche l'état de chaque fichier, sans rien modifier |
+| `… "<dossier>" --restaurer` | remet les fichiers japonais d'origine |
+
+**Sécurité :**
+- Chaque fichier modifié est d'abord sauvegardé en `<fichier>.orig`, et cette sauvegarde n'est jamais écrasée.
+- Le patch ne s'applique qu'aux fichiers d'origine reconnus (empreinte SHA-256). Un fichier d'une autre version est laissé tel quel et signalé.
+- L'exécutable est reconnu par son contenu, quel que soit son nom (`InitialD8_GLW_RE_SBZZ_redumped_.exe`, `…_dumped_.exe`).
+
+**Fichiers modifiés :**
+- l'exécutable ;
+- `data/ACROBATA.xaf`, `data/ACROBATA_PATCH.xaf` ;
+- `data/DEMO/balloon.efo` et les bulles `data/DEMO/*/SCENE_*.bln` ;
+- `data/CAR/info_csv/utf8_jp_*_car_tuning_info.txt` ;
+- `data/GAME/utf8_MISSION_DATA.ini`.
+
+## Ce qui est traduit
+
+### Interface et menus
+- Tous les textes d'interface des écrans (≈ 490 textes uniques) : menus, popups, messages, permis, inscription, événements, classements, Factory, garage, résultats…
+- **Titres d'écran** (47) redessinés dans le style d'origine : MODE, PARCOURS, GARAGE, RÉSULTATS, CHOIX DU TITRE, JAUGE MY CHARA, etc.
+- **Écran MODE** :
+  - gros boutons (EN SOLO, EN ÉQUIPE, EN DUEL…) et boutons de mode (Légende des routes, Time Attack, Duel national, Événements…) ;
+  - étiquettes, en-têtes, statut du joueur ;
+  - aides de commandes (Choix, Valider, Retour…) et grille de maîtrise des cols.
+- **Menu Initial D Factory** : MENU FACTORY, PERMIS PROVISOIRE, GARAGE & BOUTIQUE, RECHARGE D COIN, MY SLOT, DONNÉES DE JEU, CONFIG, ACCÈS D.NET, VERS LES MODES.
+- **Écran d'attente** : boutons CLASSEMENT / FACTORY.
+- **Fin d'étape** : boutons FIN, MODES, DUEL SUIVANT, ÉTAPES, REVANCHE, RÉESSAYER, EXPÉDITION, REJOUER et leurs descriptions.
+- **Bandeaux d'avertissement** : « Disponible en ligne ! », « Terminé », « Conditions non remplies »…
+
+### Permis et avatar
+- Création du permis : publicité, boutons CRÉER / PASSER, panneau d'aide (« Flèches pour choisir, START pour valider »).
+- Choix de l'avatar (HOMME / FEMME).
+- **Clavier de saisie du nom** : prononciation (romaji) sur chaque touche de kana, et touches de mode lisibles (hira / kata / ABC / FIN). La page « ABC » permet d'écrire en lettres latines.
+- Cartes des pilotes du choix de voiture (noms en romaji, « Sa voiture »).
+
+### Mode histoire (Légende des routes)
+- **Toutes les bulles de dialogue** des scènes (488), redessinées en police style manga (Komika).
+- Noms des 16 chapitres (AKINA SPEEDSTARS, MYOGI NIGHTKIDS, EMPEROR, TEAM SPIRAL, TOFU FUJIWARA…), posés sur la calligraphie d'origine.
+- **Commentaires des rivaux après la course** : 258 commentaires, victoire et défaite.
+- Entraînement technique (ドラテク) : objectifs et conditions, notes SUPER PRO / PRO / AMATEUR, défis affichés en course (RIGOLE !!, RACCOURCI !!…).
+
+### En course
+- Bandeau de présentation : col, sens, météo, moment.
+- Bandeaux de mode, dans la couleur de chaque mode.
+- Temps restant, temps total, temps section / tour, écart avec le rival / le fantôme, scores, records.
+- Bandeau du joueur : préfecture, borne.
+- Tableau des points pilote.
+- Répliques des adversaires en duel (424 répliques).
+
+### Profil du joueur
+- **Titres de pilote** (1 031) et messages d'obtention.
+- Phrases de style (« Cherche des équipiers ! »…).
+- Écran « mission réussie » et missions Projet D.
+
+### Garage
+- Atelier de tuning : catégories (PUISSANCE, SUSPENSIONS, CARROSSERIE, ÉLECTRICITÉ), noms et descriptions des 64 préparations pour toutes les voitures.
+
+## Limites connues
+
+- **Pas d'accents dans certains textes** : les textes stockés dans l'exécutable en Shift-JIS (titres, répliques, commentaires, statut…) n'ont pas de lettres accentuées. Ils sont écrits sans accents.
+- **Pas encore traduit** :
+  - noms des pièces et kits aéro de la boutique, couleurs de carrosserie ;
+  - noms des rivaux (`RIVAL_DATA.ini`) et noms d'événements ;
+  - certains objets My Chara ;
+  - monologues ;
+  - quelques textures isolées (nom du col sur le compteur…).
+- **La démo d'attraction** (attract mode) est volontairement laissée en japonais.
+- Sur PC, le jeu cale sa vitesse sur la fréquence de l'écran : jouez en **60 Hz**, sinon tout va trop vite.
+
+## Signaler un problème
+
+Ouvrez une *issue* avec une capture d'écran du texte non traduit ou mal placé.
+
+---
+
+Traduction non officielle réalisée par des fans, sans lien avec SEGA. Initial D © Shuichi Shigeno / Kodansha. Initial D Arcade Stage © SEGA.
+
+## Pour les mainteneurs : publier une version
+
+1. Générez le patch dans le projet de traduction : `tools/faire_patch.py <jeu> build id8_fr.id8patch`.
+2. Sur GitHub, créez une *Release* (nouveau tag) et joignez-y `id8_fr.id8patch` et `id8_fr_patcher.py`.
+3. Publiez-la.
+
+Le workflow `.github/workflows/executables.yml` construit alors `id8_fr_patcher.exe` (Windows) et `id8_fr_patcher-linux`, patch intégré, et les ajoute à la Release.
+
+Le workflow peut aussi être relancé à la main depuis l'onglet *Actions* (« Run workflow », avec le tag).
+
+## Sources et outils
+
+Le dossier `src/` contient le code des outils de traduction : lecture et écriture des formats du jeu, textures, exécutable, bulles, fabrication du patch. Il ne contient aucune donnée du jeu.
+
+Pour travailler dessus, ré-extrayez les écrans depuis **votre** copie du jeu (Python 3 et Pillow : `pip install pillow`) :
+
+```
+python src/extraire.py "<dossier du jeu>"          # écrans d'interface -> src/extracted/
+python src/extraire.py "<dossier du jeu>" --png    # + toutes les textures en PNG -> src/textures/
+```
+
+- L'extraction lit les archives d'origine : les sauvegardes `.orig` si le jeu est déjà patché.
+- Elle vérifie qu'il s'agit bien de la version SBZZ.
+- Les dossiers extraits sont exclus du dépôt (`.gitignore`) et ne doivent pas être publiés.
+
+### Régénérer la traduction et le patch
+
+Les fichiers de traduction sont dans `src/` :
+
+| Fichier | Contenu |
+|---|---|
+| `ui_fr.json` | textes des écrans |
+| `exe_fr.json` | textes UTF-16 de l'exécutable |
+| `titres_*` | titres de pilote |
+| `appels_*` | répliques de duel |
+| `commentaires_*` | commentaires des rivaux |
+| `bulles_fr.json` | bulles du mode histoire |
+| `csv_fr.json` | tuning |
+| `ini_fr.json` | missions |
+
+Les textures traduites sont décrites dans `tools/tex_titres.py` et `tools/tex_etiquettes.py`.
+
+Après une modification :
+
+```
+python src/generer.py "<dossier du jeu>"
+```
+
+Ce script :
+1. extrait les archives si besoin ;
+2. redessine les textures (`src/tex_fr/`) ;
+3. reconstruit les archives, l'exécutable, les bulles, les fichiers des voitures et les missions (`src/build/`) ;
+4. fabrique `src/id8_fr.id8patch`.
+
+Il ne fait que **lire** le dossier du jeu. Pour l'essayer, appliquez ensuite le patch avec `id8_fr_patcher.py`.
+
+### Outils
+
+Exemples d'outils (à lancer depuis `src/`) :
+
+| Outil | Rôle |
+|---|---|
+| `tools/tex_extraire.py liste <motif>` | chercher une texture par son nom (taille, format, écrans où elle apparaît) |
+| `tools/tex_extraire.py png <nom> <sortie.png>` | exporter une texture |
+| `tools/xaf.py <archive.xaf> files` | lister le contenu d'une archive |
+| `tools/faire_patch.py <jeu> <build> <sortie.id8patch>` | fabriquer le patch (différences seulement, sans contenu du jeu) |
+
+Polices utilisées pour les textures (non fournies) : Komika dans `src/fonts/`, Montserrat dans `src/fonts/` ou installée sur le système.
+- [Komika Axis et Komika Text](https://www.dafont.com/komika-axis.font) ;
+- [Montserrat](https://fonts.google.com/specimen/Montserrat).

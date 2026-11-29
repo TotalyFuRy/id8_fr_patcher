@@ -1,0 +1,59 @@
+{
+ "utf8_MISSION_DATA.ini": {
+  "cles": [
+   "Text01",
+   "Text02"
+  ],
+  "textes": {
+   "超一流": "SUPER PRO",
+   "勝利数": "Victoires",
+   "対戦回数": "Duels joués",
+   "ニューパートナー": "Nouveaux partenaires",
+   "ニューライバル": "Nouveaux rivaux",
+   "ライバルタッグ": "Tags rivaux",
+   "1回 入賞": "1 podium",
+   "3回 入賞": "3 podiums",
+   "2回クリア": "Réussi 2 fois",
+   "3回クリア": "Réussi 3 fois",
+   "1ステージクリア": "1 étape finie",
+   "1コース獲得": "1 parcours obtenu",
+   "1個獲得": "1 obtenu",
+   "1回達成": "1 fois",
+   "100ランク到達": "Rang 100 atteint"
+  },
+  "regles": [
+   [
+    "(\\d+)ステージクリア",
+    "\\1 étapes finies"
+   ],
+   [
+    "(\\d+)コース獲得",
+    "\\1 parcours obtenus"
+   ],
+   [
+    "(\\d+)個獲得",
+    "\\1 obtenus"
+   ],
+   [
+    "(\\d+)勝",
+    "\\1 victoires"
+   ],
+   [
+    "(\\d+)名達成",
+    "\\1 atteints"
+   ],
+   [
+    "(\\d+)回達成",
+    "\\1 fois"
+   ],
+   [
+    "(\\d+)組撃破",
+    "\\1 duos battus"
+   ],
+   [
+    "(\\d+)達成",
+    "\\1 atteints"
+   ]
+  ]
+ }
+}

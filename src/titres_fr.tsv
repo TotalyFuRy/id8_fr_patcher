@@ -1,0 +1,1031 @@
+0	National%s%d victoires
+1	National%s%d de suite
+2	En salle%s%d parties !
+3	En salle%s%d de suite
+4	TA tous cols%s accompli !
+5	%s SPECIALIST obtenu !
+6	Premier duel en Tag national !%s
+7	Mode Tag%s%d victoires
+8	Projet Kanto : tout fini !%s
+9	Niveau Tag%s%d atteint !
+10	Rivaux :%s%d atteint !
+11	Partenaires :%s%d atteint
+12	Kilométrage%s%d km atteint !
+13	Pro D Mission terminée !%s
+14	%s couru %d fois !
+15	Classe de pilote Infinity atteinte !%s
+16	Classement général%s%s : 1er !!
+17	Classement général%s%s : 1er !!
+18	1er par modèle%s
+19	%s%d modèles préparés !
+20	%s%d modèles préparés EX !
+21	Classe héritée de D7%s
+22	Points pilote%s%d0 000 pts !
+23	Premier duel national !%s
+24	Premier duel en salle !%s
+25	%s couru %d+ fois !
+26	%s : toutes en EX !
+27	Toutes voitures achetées !%s
+28	%s : tout en EX !
+29	"ACE officiel SEGA" vaincu !!%s
+30	%s Team Side : final fini !
+31	8 parcours
+32	Tous parcours
+33	Initial D
+34	Voiture complète
+35	Les 4WD
+36	Hachiroku
+37	Impreza
+38	Lancer Evo
+39	FF
+40	MR
+41	FR
+42	Rotatives
+43	Roi sens gauche (Lac)
+44	Roi sens gauche (Usui)
+45	Roi mondial descente (Myogi)
+46	Roi mondial descente (Akagi)
+47	Roi mondial descente (Akina)
+48	Roi mondial descente (Iroha)
+49	Roi mondial descente (Hakone)
+50	Roi mondial descente (Tsukuba)
+51	Roi mondial descente (Sadamine)
+52	Roi mondial descente (Tsuchi)
+53	Roi mondial descente (Momiji)
+54	Roi mondial descente (Happo)
+55	Roi mondial descente (Shichi)
+56	Roi mondial descente (Nagao)
+57	Roi mondial descente (Tsubaki)
+58	Roi mondial descente (Neige)
+59	Roi sens droit (Lac)
+60	Roi sens droit (Usui)
+61	Roi mondial montée (Myogi)
+62	Roi mondial montée (Akagi)
+63	Roi mondial montée (Akina)
+64	Roi mondial montée (Iroha)
+65	Roi mondial montée (Hakone)
+66	Roi mondial montée (Tsukuba)
+67	Roi mondial montée (Sadamine)
+68	Roi mondial montée (Tsuchi)
+69	Roi mondial montée (Momiji)
+70	Roi mondial montée (Happo)
+71	Roi mondial montée (Shichi)
+72	Roi mondial montée (Nagao)
+73	Roi mondial montée (Tsubaki)
+74	Roi mondial montée (Neige)
+75	J'ai joué à Initial D7
+76	Pilote aguerri
+77	Pilote expert
+78	Pilote raffiné
+79	Pilote d'élite
+80	Pilote divin
+81	Foudroyant
+82	Bourgeoisie
+83	Riche à millions
+84	Majestueux
+85	Début de pilote
+86	K.O. en 3 virages
+87	Roi d'Akina
+88	Maître du poids
+89	Défi du Kanto
+90	Mode ultra dangereux
+91	La pluie, ça me va
+92	Performeur TA
+93	Esprit solitaire
+94	Ligne locale interdite
+95	À l'assaut du pays !!
+96	Joker capricieux
+97	Rite d'adieu
+98	Chasseur ultime
+99	Duel de motivation
+100	Pilote frimeur
+101	Volant à une main
+102	Drifter, trop facile
+103	Dandinement
+104	Unique au monde
+105	Esprit zéro
+106	Pur talent
+107	Maître col
+108	Roi de la neige
+109	Le R invaincu
+110	Roi du col
+111	Empereur d'Irohazaka
+112	Turbo de 400 chevaux
+113	Esprit Todo
+114	Attaque à l'aveugle
+115	N.1 mondial route
+116	Dieu du col
+117	Contrôle infaillible
+118	Vitesse folle
+119	Pro du sprint
+120	Miracle surnaturel
+121	Kaori
+122	Ombre Akina
+123	Pégase céleste
+124	Début national
+125	Jeune loup
+126	Duelliste
+127	Professionnel du duel
+128	Charisme de la rue
+129	Arès
+130	Invaincu
+131	3 de suite, hop !
+132	10 de suite
+133	50 d'affilée !
+134	100 d'affilée !!
+135	Roi à domicile
+136	Rival
+137	Challenger
+138	Au sommet à 2
+139	Rival du destin
+140	Zone inconnue
+141	Meilleure ambiance
+142	Attaque à bout de nerfs
+143	Vent d'Akagi furieux!!
+144	Super technicien légendaire
+145	Trajectoire locale spéciale
+146	Zone limite
+147	Réflexes naturels
+148	Illumination divine
+149	Freinage polygonal !!
+150	Rigole sans couvercle
+151	Tactique ninja
+152	Performance inimaginable
+153	Rythme miraculeux
+154	Joyau d'art
+155	Vent sec de Joshu
+156	Fou de Time Attack
+157	Forme ultime
+158	Zone divine
+159	J'ai des amis
+160	Pilote très entouré
+161	Pilote connu
+162	Pilote rassembleur
+163	Lien infini
+164	Début Tag national
+165	L'as, c'est moi
+166	Duo dragon
+167	Victoire entre amis
+168	Bon duo
+169	Duo synchronisé
+170	Âmes en résonance
+171	Double as ultime
+172	Duo légendaire Kanto
+173	Initial D8 Infinity
+174	Premier rodage
+175	Longue distance
+176	Tokyo-Osaka fait
+177	The Thousand
+178	Japon N-S
+179	Aller-retour USA !?
+180	Tour du monde
+181	Pilote d'Akina
+182	Pilote d'Irohazaka
+183	Pilote de Momiji Line
+184	Pilote d'Usui
+185	Pilote Shichi
+186	Pilote Akina neige
+187	Pilote Akinako
+188	Pilote d'Akagi
+189	Pilote Tsukuba
+190	Pilote de Nagao
+191	Pilote Tsubaki Line
+192	Pilote Sadamine
+193	Pilote Tsuchi
+194	Pilote d'Hakone
+195	Pilote Happogahara
+196	Pilote de Myogi
+197	As d'Akina
+198	As d'Irohazaka
+199	As de Momiji Line
+200	As d'Usui
+201	As Shichimagari
+202	As d'Akina neige
+203	As d'Akinako
+204	As d'Akagi
+205	As Tsukuba
+206	As de Nagao
+207	As Tsubaki Line
+208	As Sadamine
+209	As Tsuchi
+210	As d'Hakone
+211	As Happogahara
+212	As de Myogi
+213	Spécialiste d'Akina
+214	Spécialiste Irohazaka
+215	Spécialiste Momiji Line
+216	Spécialiste d'Usui
+217	Spéc. Shichimagari
+218	Spécialiste Akina neige
+219	Spécialiste Akinako
+220	Spécialiste d'Akagi
+221	Spécialiste Tsukuba
+222	Spécialiste de Nagao
+223	Spécialiste Tsubaki Line
+224	Spécialiste Sadamine
+225	Spécialiste Tsuchisaka
+226	Spécialiste d'Hakone
+227	Spécialiste Happogahara
+228	Spécialiste de Myogi
+229	Légende d'Akina
+230	Légende d'Irohazaka
+231	Légende de Momiji Line
+232	Légende d'Usui
+233	Légende Shichi
+234	Légende Akina neige
+235	Légende d'Akinako
+236	Légende d'Akagi
+237	Légende de Tsukuba
+238	Légende de Nagao
+239	Légende Tsubaki Line
+240	Légende Sadamine
+241	Légende Tsuchisaka
+242	Légende d'Hakone
+243	Légende Happogahara
+244	Légende de Myogi
+245	Légende du col
+246	Garage au complet
+247	Ma fierté
+248	Sans limite
+249	Fan d'EX FULL SPEC
+250	Artisan EX FULL SPEC
+251	Mécano hors pair
+252	Préparateur suprême
+253	Maître Hachiroku
+254	Maître Impreza
+255	Maître Lancer Evo
+256	Maître 4WD
+257	Maître FF
+258	Maître MR
+259	Maître FR
+260	Maître rotatif
+261	Frisson des hauts régimes
+262	Fier et brillant, tel Subaru
+263	Lancier aux 3 diamants
+264	Soleil noble et nuage fier
+265	Six étoiles sur terre
+266	Guidé par les cercles croisés
+267	Petit mais piquant
+268	Bête étrange
+269	Équipe la + rapide TA
+270	Équipe la + forte VS
+271	Meilleur attaquant
+272	Homme de vertu
+273	Pilotes autour du charisme
+274	N.1 de la galaxie
+275	N.1 sur terre
+276	Au-delà du visible
+277	Aimé des cols et autos
+278	Vitesse divine
+279	Vitesse lumière
+280	Vitesse du son
+281	Aimé des cols
+282	Sérénité
+283	As du quiz Ini D
+284	Producteur charisme
+285	Élève Todo
+286	Drift King
+287	Fan d'Initial D
+288	Grand frère
+289	Sergent
+290	Maître légende
+291	N.1 de la planète
+292	Roi vitesse
+293	Éclair vif
+294	Imparable
+295	Héritier du gène D
+296	SEGA Speed Stars
+297	Rage lion
+298	Vœu de D exaucé
+299	Foudre céleste
+300	Météore nocturne
+301	Dieu de la légende
+302	Éclair du soir
+303	Phénix des cols
+304	Dit le plus rapide
+305	Prince du contrôle
+306	Esprit sans limites
+307	Tisseur de légende
+308	Zone zéro éclatante
+309	Éclat de pilote
+310	Roi radieux du col
+311	Vitesse interdite !
+312	Arme fatale
+313	Empereur des cols
+314	Maître de l'instant
+315	Vent éternel
+316	Sans égal
+317	Lion caché
+318	Rafale
+319	Vrai n.1 absolu
+320	Rugissement fou
+321	Infini possible
+322	Accélérateur 10 crans
+323	Démon S1
+324	1 mm plus bas
+325	Général S2
+326	3 vestes en 2 jours
+327	Pas de 2e run
+328	Duo vedette
+329	Sur 2 roues
+330	Stratège S3
+331	Complexe du 4WD
+332	Empereur S4
+333	Permis auto
+334	Amour COMPLETE
+335	DREAM (rêve)
+336	I LOVE Initial D
+337	Mr. Sous-virage
+338	Technicien BVM
+339	Super lycéen de S
+340	Priorité à l'identité
+341	Hors de ma vue
+342	As de l'accélérateur
+343	Plein gaz !
+344	Danseur d'asphalte
+345	Renverseur d'avantage
+346	Machine à adrénaline
+347	Pas perdre contre lui
+348	Zéro absolu
+349	Retour de flamme
+350	Amateur
+351	Pilote ultime
+352	Toujours sous-vireur
+353	Chapeau, chef !
+354	Expert en tête-à-queue
+355	Oui-oui
+356	Tricheur
+357	Toujours sérieux !
+358	Discret pro
+359	Voyou d'Irohazaka
+360	Singe d'Iroha
+361	Plus à l'intérieur
+362	Position int.
+363	Drifteur dont on parle
+364	Juste après l'as
+365	Pilote de rang as
+366	Excité
+367	Extase
+368	Ligne vicieuse
+369	Mode éco
+370	Écologiste
+371	Pilote éternel
+372	Evo sans faille
+373	Moteur à fond !
+374	Showman
+375	Maître de la BVA
+376	Survitesse
+377	Dépasseur
+378	Polyvalent
+379	Espiègle
+380	Mon esthétique à moi
+381	Ma proie
+382	Je file !
+383	Car is my life
+384	Contre-attaque
+385	Customiseur
+386	Bande de pilotes durs
+387	Mode sérieux
+388	Pour de vrai !
+389	Montée à fond
+390	Descente kamikaze
+391	Duel au gaffer
+392	Charisme
+393	Vieux têtu
+394	Zone danger
+395	Ça vient !
+396	Galaxie
+397	Roi des rois
+398	Kyurururu !!
+399	Gwaaaaah !
+400	Doggyaaaah !!!
+401	Pan ! Pan !
+402	Vroooom !
+403	Pshhhh !!
+404	Paf !
+405	Fan de chicanes
+406	Rival fair-play
+407	Créateur
+408	Amoureux autos et cols
+409	Fou d'autos
+410	Nauséeux
+411	Coureur de route malin
+412	Habitué d'arcade
+413	Largué en 2 virages
+414	Performance en virage
+415	Exigeant
+416	Bras divin
+417	Pied divin
+418	Loup solo
+419	Venu du circuit
+420	Serviable
+421	Pilote du dimanche
+422	Dieu du baquet
+423	Classe et fin
+424	Bande de bleus
+425	Simple is best
+426	Super technique
+427	Super cadence
+428	Crissement diabolique
+429	Sans faille
+430	Virtuose
+431	Danseur des étoiles
+432	Élégant
+433	As du volant
+434	Magicien du volant
+435	Spécialiste de la rue
+436	Pilote de rue
+437	Rapide en droite
+438	Speed King
+439	Vit dans la vitesse
+440	Essence du sprint
+441	Tout inconnu (alors bof)
+442	Sport Civic
+443	Amour manqué
+444	Démarre lentement
+445	Hors théorie
+446	Technicien semi-pro
+447	Drift sans contre
+448	Zéro sur-interprété
+449	Incarne le zéro
+450	Allez, au col !
+451	Dangereux à faire peur
+452	L'homme turbo
+453	Chéri génial
+454	Au régime
+455	Dynamique
+456	Descente raide folle
+457	Maître de la gomme
+458	Attaquant descente
+459	Spécialiste descente
+460	Taxi gratuit
+461	Simple spectateur
+462	Dur à cuire
+463	Double as
+464	Charisme absolu
+465	Pilote en chef
+466	Chef mécano
+467	Genre 3e de l'équipe
+468	Venu à vélo
+469	Goût du défi
+470	Tuning
+471	Un peu espiègle
+472	Un peu coquette
+473	Vif quand il veut
+474	Descente profonde
+475	Collecteur data
+476	Collé au train
+477	Glisse arrière
+478	Technicien
+479	Spécialiste death match
+480	Tension max
+481	Mode tension à fond
+482	Tension critique
+483	Turbo brutal
+484	Dogfighter
+485	Combat serré
+486	Sommet de la rue
+487	Coureur de tête
+488	Très rapide
+489	Fauteur de troubles
+490	Farceur
+491	Artiste du drift
+492	Reine du drift
+493	Sait imiter un drift
+494	Drift incarné
+495	Fleur du drift
+496	Avatar du drift
+497	Dieu du drift
+498	Maître du drift
+499	Drifteur
+500	Accro drift
+501	Senpai drift
+502	Caïd du drift
+503	Chef du drift
+504	Fan de tunnels
+505	Volé sur le fil
+506	Bleu
+507	Massif
+508	Du cran !!
+509	Naturaliste
+510	Pilote nouveau genre
+511	Équipe culte du web
+512	Aucune chance
+513	Victoire sans turbo
+514	No future
+515	Sans freiner
+516	Partenariat
+517	Freinage violent
+518	Il sème des cœurs
+519	Elle sème des cœurs
+520	Victoire parfaite !!
+521	Pilier Purple Shadow
+522	Moyenne élevée
+523	Le plein de super!
+524	Accro à la vitesse
+525	Ultra-vite
+526	Venu en bus
+527	En voiture!
+528	Venu à pied
+529	Nul en recul
+530	Pas besoin de rétro !
+531	Pure passion
+532	Happy Boy
+533	Frappeur de panneau
+534	Casseur de panneau
+535	Performeur
+536	Paradis rose
+537	Gars motivé
+538	Saint-Valentin
+539	Puissance !
+540	Talon-pointe
+541	Héros
+542	Premier contact
+543	Gars funky
+544	Fantasista
+545	Pilote fantasmagorique
+546	Fièvre
+547	Joueur fair-play
+548	Champion écrasant
+549	Franchement, débutant
+550	À l'aveugle
+551	Pleins gaz
+552	Playboy
+553	As du freinage
+554	Craque sous la pression
+555	Faiseur de pression
+556	Pro gamer
+557	Groupie du Projet D
+558	Professionnel
+559	Plus pro que les pros
+560	Pilote pro
+561	Meneur d'allure
+562	Pilote de papier
+563	Fan du plancher
+564	Vétéran
+565	Akina, mon fief
+566	Placement d'abord
+567	Commissaire
+568	Vraie bête
+569	Le look d'abord
+570	Maître de la BVM
+571	Expert des rigoles
+572	Coureur de minuit
+573	Civic miracle
+574	Descendeur miracle
+575	Miracle Boy
+576	Super ultra rapide
+577	Plus de place
+578	Moraliste
+579	Stratège loué
+580	Fou de ramen
+581	Veinard
+582	Rallyman
+583	Tueur d'Evo
+584	Pro de Lancer Evo
+585	Evo au top
+586	Je me vengerai
+587	Freinage tardif
+588	Pro de la pluie
+589	Pilote de course
+590	Ex-coureur
+591	Détenteur record
+592	Titulaire Redsuns
+593	Drapeau rouge
+594	Rotary Brothers
+595	Fusée rotative
+596	Bien lancé
+597	Départ canon
+598	Loup solitaire
+599	Pilote solitaire
+600	Magicien des lacets
+601	Ami de tous les durs
+602	Bolide
+603	Joker cauchemar
+604	Bolide maudit
+605	Plie devant ma force!
+606	Prudence
+607	Brise la loi tacite
+608	Fend la nuit
+609	Grand artiste du drift
+610	Bras de fer
+611	Errant
+612	Chance d'une vie
+613	Aucun compromis
+614	Monte à 11 000 tr/min
+615	Descente pluie
+616	Cheval d'Usui
+617	Ange d'Usui
+618	Célèbre
+619	Bon pilote
+620	Intouchable
+621	Gloire finale
+622	Pilotage noble
+623	Éternel second
+624	Nomade
+625	Aura de roi
+626	Moi aussi je veux gagner!
+627	Ma loi
+628	J'ai la baraka !!
+629	Je suis vivant !!
+630	J'en rajoute !!
+631	Y a déjà plus fort que moi
+632	Pro de la descente
+633	T'es à combien ?!
+634	Béni
+635	Duel de feu
+636	Boule de feu
+637	Artiste du poids
+638	Drift splendide
+639	Loup
+640	Fou vitesse
+641	Extérieur grand ouvert
+642	Pilotage franc
+643	Dos au mur
+644	Éveil
+645	Fun d'abord
+646	Maîtrise
+647	Maniaque
+648	Feeling
+649	De peu
+650	Banal comme se laver
+651	Sulfureux
+652	Show miraculeux
+653	Bon imprévu
+654	Toujours 3 de suite
+655	Retournement mental
+656	Virages démoniaques
+657	Sergent
+658	Drift ultime du tofu
+659	Coach
+660	Pilote fou
+661	Descendeur fou
+662	Échappement sonore
+663	Gestion du rythme
+664	Loup de l'aube
+665	Le maître
+666	Pilote extrême
+667	Duel limite
+668	Kamikaze
+669	Ligne dans les airs
+670	Expérimenté
+671	Fan de keicar
+672	Foncé
+673	Super fonceur
+674	Pilote déchaîné
+675	Ex-rallyman
+676	Pilote hypnotique
+677	Pilote actif
+678	N.1 actuel
+679	Toujours là
+680	Freinage à la limite
+681	La zone grise des limites
+682	Défi hors limites
+683	Aux limites
+684	Coureur solo
+685	Pilote isolé
+686	Génie seul
+687	Cœur solitaire
+688	Coureur isolé
+689	Se surpasse
+690	Amoureux du lac
+691	À l'affût
+692	Roi routier
+693	Star du bitume
+694	Spécialiste routier
+695	Tacticien
+696	Dieu bitume
+697	Fantôme
+698	Maître routier
+699	Bonheur au sommet
+700	Style brutal
+701	Le zen de Kaori
+702	Haute concentration
+703	Goûts chics
+704	Niv. Takahashi
+705	As virages rapides
+706	Costaud
+707	Rugissement rotatif
+708	Chaos seul
+709	Homme à surveiller
+710	Machine à virages ultime
+711	Rival ultime
+712	Pire ennemi
+713	Mur ultime
+714	Équipe max
+715	Descente folle furieuse
+716	Bastion
+717	Jamais abandonner !
+718	Meilleur rival
+719	Meilleur ami
+720	Trop bon !!
+721	Combinaison ultime
+722	Le roi
+723	Voyou Saitama
+724	Pris au piège
+725	Tempête
+726	Juste un flou !
+727	Après taf
+728	Performeur 4D
+729	Cœur gamin, budget pro
+730	Impossible d'arrêter
+731	Tu veux mourir?
+732	Fantôme de pilote
+733	Mort
+734	Cerf-volant fou
+735	Artiste suprême du drift
+736	Fierté suprême
+737	Tâtonnement
+738	Hors dimension
+739	Très affirmé
+740	Soi-disant expert
+741	Le + fort ?
+742	Le + vite ?
+743	Largué
+744	Rouge filant
+745	N.1 en talent
+746	Pistonné
+747	Parle à sa voiture
+748	Le fond compte !
+749	Jeune lion
+750	Jeune génie descente
+751	Folle jeunesse
+752	Apprenti
+753	Zéro faiblesse
+754	Pur bijou
+755	Le boss
+756	Monstre d'Akina
+757	Voyou d'Akina
+758	Clan Akina
+759	Vœux unis
+760	Rival fatal
+761	Rencontre, adieu
+762	Esprit pur
+763	Pilote pur
+764	Tout roule
+765	À fond d'entrée
+766	Novice
+767	Pari risqué
+768	Fille, mais pas battue !
+769	20 % de chances
+770	Tout en 1 run !
+771	Clé du succès
+772	0 % de victoires
+773	Prometteur
+774	Roi de l'usure
+775	Pilote choc
+776	Éclair choc
+777	Pro berline
+778	Pilotage hors norme
+779	Fan passionné
+780	Métier pur
+781	Ne touchez pas!
+782	Airbag du cœur
+783	Corps, esprit, art
+784	Néo-légende
+785	Nouveau rival
+786	Néo Hachiroku
+787	Prodige
+788	En route pour la plage
+789	Cauchemar nuit
+790	Panthère nuit
+791	Un truc divin
+792	Mon Dieu, c'est pas juste
+793	Élu des dieux
+794	Accélère divin
+795	Miracle
+796	Aile sacrée
+797	Gaga
+798	Père, fils
+799	Auto d'ami
+800	Génie évolutif
+801	Sang chaud
+802	Ordinateur humain
+803	Banc d'essai humain
+804	Fait corps
+805	La vie à fond !!
+806	C'est la vie
+807	Vie à demi-gaz
+808	Un choc qui change la vie
+809	Pilote sans foi
+810	À l'aise
+811	Anti-nauséeux
+812	Grimpeur excentrique
+813	Embrayage au millimètre
+814	Le n.1 mondial, le n.1 !!
+815	Le 1600 ultime
+816	Soleil
+817	Le vrai de vrai
+818	Puriste
+819	Douce fille
+820	Précision folle
+821	Kanagawa
+822	En pleine jeunesse
+823	Pilote silencieux
+824	Pied lourd
+825	Éclair rouge
+826	Voyou d'Akagi
+827	Comète d'Akagi
+828	Désespéré
+829	Contrôle parfait
+830	Mène du début
+831	Œil de lynx
+832	Humain élu
+833	À fond
+834	Fonce à fond
+835	Montée pleins gaz
+836	Conquérant
+837	Corps, âme
+838	Marche en crabe
+839	Imprévu
+840	Herbivore
+841	Mon col familier
+842	Aucune faille
+843	Ego pilote
+844	Vrai talent
+845	Essence
+846	Le sommet
+847	Pilote (réel)
+848	Fierté pilote
+849	Pote pilote
+850	Légende lancée
+851	Plaisir
+852	Connaît la joie
+853	À bas l'AE86 !!
+854	Goût adulte
+855	Intrépide
+856	Divin
+857	Sens du pilotage hors pair
+858	Sprinteur obus
+859	Décision
+860	Avantage local
+861	Orgueil
+862	Habitué
+863	N.1 local
+864	Sauvé !
+865	Expédition
+866	Comme Iketani
+867	Voyou Tsukuba
+868	Titan
+869	Fougueux
+870	Jaune canari en chasse
+871	Boxeur fun
+872	De passage
+873	Roi virages lents
+874	Pas de disciples !
+875	Acier
+876	Unificateur
+877	Aile divine
+878	Pilote de génie
+879	Sens du pilotage génial
+880	Génie
+881	Moi avant tout
+882	Sens inné
+883	Naturel
+884	Charme les papys
+885	Étourdi
+886	Pilote mythique
+887	Le mythe
+888	Témoin du mythe
+889	Entre deux époques
+890	Volant éclair
+891	Ultra-vif
+892	L'effort paie
+893	Bosseur
+894	Gros culot
+895	Montée furieuse
+896	Cri de rage
+897	Finish furieux
+898	Roi de l'hiver
+899	Ancien Todo
+900	As de Todo
+901	Zone Fuji
+902	Tofu Fujiwara
+903	Fils du tofu
+904	Accro à Initial D
+905	Pro du sync
+906	Miracle né du col
+907	Né pour les cols
+908	Prince des cols
+909	Prince col
+910	Monarque
+911	Accro kamameshi
+912	Sakura
+913	Magicien
+914	Chasseur
+915	Déesse col
+916	Ange déchu
+917	Caïd du col
+918	Ermite
+919	Chef assaut
+920	Harceleur
+921	Charge!
+922	Inconnu X
+923	As mystère
+924	Carnivore
+925	Sur le podium
+926	Chatons
+927	Âme feu
+928	Après livr.
+929	Ailes blanches
+930	Éclair panda
+931	Duel neige
+932	Masse d'acier
+933	Explosif
+934	Grimpeur brûlant
+935	Boum !
+936	Voyou d'Hakone
+937	Amende 1 M
+938	Tôlerie 70 000 yens
+939	Contrôle solide
+940	Cherche lui
+941	Jamais eu de copine
+942	Veut une copine à tout prix
+943	Veut copine
+944	Arme cachée
+945	Rare talent
+946	Side press fatal
+947	Aguerri
+948	Pilote errant
+949	Incertain
+950	Éveil partiel
+951	Sérieux et maladroit
+952	Combatif
+953	Étrange destin
+954	Pilote immortel
+955	Phénix
+956	Génie rarissime
+957	Mauvais perdant
+958	Pilote invaincu
+959	Combat à ne pas perdre !
+960	Sceau brisé
+961	Feuille au vent
+962	Charisme revenu
+963	Autre monde
+964	Accélère en mutant
+965	Pilote du crépuscule
+966	Tel tofu...
+967	Vrai drift
+968	Jour J fort
+969	Lambda
+970	Démoniaque
+971	Sorcier
+972	Enfin là !
+973	Inexploré
+974	Ligne du futur
+975	Voyou de Myogi
+976	Diable de Myogi
+977	On parle de rêves
+978	Zen
+979	Réflexe inconscient
+980	Vainqueur!
+981	Force infinie
+982	Zéro accident
+983	Unique
+984	Descendeur invaincu
+985	Chasseur ultime
+986	Invaincu
+987	Pilote anonyme
+988	Pilote modèle
+989	Les yeux enfin ouverts
+990	Terreur
+991	Éclair dans la nuit
+992	Attaque audacieuse
+993	Amitié !
+994	Dit et fait
+995	Drifteur célèbre
+996	Aile -WING-
+997	A des ailes
+998	Ligne idéale
+999	Logique
+1000	Météore
+1001	Drift gracieux
+1002	Dragon
+1003	Démon
+1004	Fan de Ryosuke
+1005	Joli drift
+1006	Drift rarissime
+1007	Gaz tout en sang-froid
+1008	Sang-froid
+1009	Stratège froid
+1010	Descente à corps perdu
+1011	Bête féroce
+1012	Même plumage
+1013	Genèse
+1014	Diplômé
+1015	Démon blanc
+1016	Ligne fantôme
+1017	Dead or Alive
+1018	Grand tourisme
+1019	Spécialiste moteur central
+1020	Aux sources
+1021	Destin croisé
+1022	Qui est le vrai ?!
+1023	N.1 cosmique en AE86 !
+1024	Performance routière ultime
+1025	Technique au top
+1026	La FC reine
+1027	Artisan d'élite
+1028	Pilote d'élite
+1029	Le retour
+1030	Tueur de mythe

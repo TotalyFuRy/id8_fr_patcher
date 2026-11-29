@@ -1,0 +1,59 @@
+# Construit les patchers autonomes (patch intégré) pour Windows et Linux et les ajoute à la
+# Release. Le fichier id8_fr.id8patch n'est pas dans le dépôt : il doit être joint à la
+# Release (glisser-déposer sur la page de la Release) AVANT de la publier.
+name: Exécutables
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Tag de la Release (qui contient déjà id8_fr.id8patch)"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    strategy:
+      matrix:
+        include:
+          - os: windows-latest
+            nom: id8_fr_patcher.exe
+          - os: ubuntu-22.04          # glibc ancienne = compatible avec plus de distributions
+            nom: id8_fr_patcher-linux
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: ${{ github.event.release.tag_name || inputs.tag }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Récupérer le patch joint à la Release
+        run: gh release download "$TAG" --pattern "id8_fr.id8patch" --dir .
+
+      - name: Vérifier le patch
+        run: python -c "import zipfile,json; m=json.loads(zipfile.ZipFile('id8_fr.id8patch').read('manifest.json')); print(len(m['fichiers']), 'fichiers')"
+
+      - name: Construire l'exécutable
+        run: |
+          pip install pyinstaller
+          SEP=$([ "$RUNNER_OS" = Windows ] && echo ";" || echo ":")
+          pyinstaller --onefile --console --name "${{ matrix.nom }}" \
+            --add-data "id8_fr.id8patch${SEP}." id8_fr_patcher.py
+          ls -la dist/
+
+      - name: Tester l'exécutable
+        run: ./dist/${{ matrix.nom }} --help
+
+      - name: Ajouter à la Release
+        run: gh release upload "$TAG" "dist/${{ matrix.nom }}" --clobber
