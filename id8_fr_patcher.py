@@ -221,5 +221,11 @@ if __name__ == '__main__':
     try:
         main()
     finally:
-        if getattr(sys, 'frozen', False) and os.name == 'nt':   # double-clic : garder la fenêtre ouverte
-            input('\nAppuyez sur Entrée pour fermer.')
+        # double-clic sous Windows (exécutable, sans argument, console interactive) :
+        # garder la fenêtre ouverte pour lire le résultat
+        if getattr(sys, 'frozen', False) and os.name == 'nt' and len(sys.argv) == 1 \
+                and sys.stdin and sys.stdin.isatty():
+            try:
+                input('\nAppuyez sur Entrée pour fermer.')
+            except EOFError:
+                pass
