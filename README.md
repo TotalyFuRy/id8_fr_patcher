@@ -8,11 +8,13 @@ Le patch **ne contient aucune donnée du jeu**. Il ne contient que :
 
 Il faut donc posséder le jeu.
 
+**Téléchargement : [page des Releases](https://github.com/TotalyFuRy/id8_fr_patcher/releases)**. Version actuelle : **v0.9** (version de test).
+
 ## Installation
 
 ### Le plus simple : l'exécutable (Windows ou Linux)
 
-1. Dans les *Releases*, téléchargez :
+1. Dans les [Releases](https://github.com/TotalyFuRy/id8_fr_patcher/releases), téléchargez :
    - `id8_fr_patcher.exe` (Windows), ou
    - `id8_fr_patcher-linux` (Linux).
 
@@ -21,6 +23,10 @@ Il faut donc posséder le jeu.
 3. Lancez-le :
    - sous Windows, double-clic ;
    - sous Linux, `chmod +x id8_fr_patcher-linux && ./id8_fr_patcher-linux`.
+
+Le patcher indique chaque fichier traduit. Sous Windows, il attend un appui sur Entrée avant de fermer la fenêtre.
+
+Windows peut afficher un avertissement SmartScreen (« Windows a protégé votre ordinateur »), car l'exécutable n'est pas signé. Cliquez sur *Informations complémentaires* puis *Exécuter quand même*. Si vous préférez, utilisez la version Python ci-dessous : son code est lisible.
 
 Vous pouvez aussi le lancer d'ailleurs, en indiquant le dossier du jeu :
 
@@ -115,21 +121,7 @@ Elles marchent aussi avec l'exécutable :
 
 ## Signaler un problème
 
-Ouvrez une *issue* avec une capture d'écran du texte non traduit ou mal placé.
-
----
-
-Traduction non officielle réalisée par des fans, sans lien avec SEGA. Initial D © Shuichi Shigeno / Kodansha. Initial D Arcade Stage © SEGA.
-
-## Pour les mainteneurs : publier une version
-
-1. Générez le patch dans le projet de traduction : `tools/faire_patch.py <jeu> build id8_fr.id8patch`.
-2. Sur GitHub, créez une *Release* (nouveau tag) et joignez-y `id8_fr.id8patch` et `id8_fr_patcher.py`.
-3. Publiez-la.
-
-Le workflow `.github/workflows/executables.yml` construit alors `id8_fr_patcher.exe` (Windows) et `id8_fr_patcher-linux`, patch intégré, et les ajoute à la Release.
-
-Le workflow peut aussi être relancé à la main depuis l'onglet *Actions* (« Run workflow », avec le tag).
+Ouvrez une [*issue*](https://github.com/TotalyFuRy/id8_fr_patcher/issues) avec une capture d'écran du texte non traduit ou mal placé.
 
 ## Sources et outils
 
@@ -191,3 +183,28 @@ Exemples d'outils (à lancer depuis `src/`) :
 Polices utilisées pour les textures (non fournies) : Komika dans `src/fonts/`, Montserrat dans `src/fonts/` ou installée sur le système.
 - [Komika Axis et Komika Text](https://www.dafont.com/komika-axis.font) ;
 - [Montserrat](https://fonts.google.com/specimen/Montserrat).
+
+## Publier une version (mainteneurs)
+
+1. Régénérez le patch : `python src/generer.py "<dossier du jeu>"` (produit `src/id8_fr.id8patch`).
+2. Mettez à jour la liste « Ce qui est traduit » ci-dessus et la version en haut de ce fichier, puis poussez.
+3. Créez la Release **en y joignant `id8_fr.id8patch` avant de la publier**. Par exemple, avec `gh` :
+
+   ```
+   gh release create v1.0 src/id8_fr.id8patch id8_fr_patcher.py --title "Traduction FR v1.0" --notes "…"
+   ```
+
+À la publication, le workflow `.github/workflows/executables.yml` construit `id8_fr_patcher.exe` (Windows) et `id8_fr_patcher-linux` (Ubuntu 22.04, compatible avec la plupart des distributions), patch intégré. Il teste ensuite chaque exécutable et les ajoute à la Release.
+
+Si la Release a été publiée sans le patch, le workflow échoue (« no assets to download »). Joignez alors le fichier, puis relancez :
+
+```
+gh release upload v1.0 src/id8_fr.id8patch
+gh workflow run executables.yml -f tag=v1.0
+```
+
+ou, dans l'onglet *Actions* : *Exécutables* → *Run workflow*, avec le tag.
+
+---
+
+Traduction non officielle réalisée par des fans, sans lien avec SEGA. Initial D © Shuichi Shigeno / Kodansha. Initial D Arcade Stage © SEGA.
